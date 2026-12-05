@@ -6,7 +6,7 @@ The original Pixel theme and artwork are by **Eric Hettervik (Rookervik)**, with
 
 ## Installation
 
-Copy the complete `es-theme-pixel` folder to `/userdata/themes/`, then restart EmulationStation and select it in **User Interface Settings → Theme Set**. Keep any existing Pixel installation backed up separately.
+Copy the complete `es-theme-pixel` folder to `/userdata/themes/`, then in EmulationStation select it in **User Interface Settings → Theme Set**.
 
 In **Theme Configuration → 240p**, **Automatic** selects the compact layout at 320×240. **Enabled** lets you select it explicitly. The standard layout is used automatically at other resolutions.
 
