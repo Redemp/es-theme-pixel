@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Color TV-Game</systemLabel>
+    <systemDescription>The first Nintendo Color TV-Game, Color TV-Game 6, released June 1, 1977. It displays about 30x43 pixels.</systemDescription>
+    <systemDescription240p>Color TV-Game
+1977</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

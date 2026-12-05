@@ -1,0 +1,568 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 32,
+  "captures": 151,
+  "defaultHdFont": "A: Original Pixel (SF Pixelate Regular)",
+  "default240pFont": "C: Pixel Operator Regular",
+  "changedRuntimeFiles": [
+    "subsets/hd-game-font.xml",
+    "subsets/hd-game-font/operator.xml",
+    "subsets/hd-game-font/operatorbold.xml",
+    "subsets/hd-game-font/original.xml",
+    "subsets/hd-game-font/pixelate.xml",
+    "subsets/hd-game-font/readable.xml",
+    "theme.xml"
+  ],
+  "originalAssetsPreserved": 238,
+  "pixelChecks": [
+    {
+      "check": "Original HD default retained classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Explicit A matches unset HD default classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Original HD default retained guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Explicit A matches unset HD default guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Original HD default retained santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Explicit A matches unset HD default santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Original HD default retained characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Explicit A matches unset HD default characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD readable classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD readable guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD readable santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD readable characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable detailed classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable detailed guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable detailed santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable detailed characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable video classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable video guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable video santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged readable video characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD pixelate classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD pixelate guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD pixelate santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD pixelate characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate detailed classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate detailed guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate detailed santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate detailed characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate video classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate video guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate video santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged pixelate video characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operator classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operator guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operator santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operator characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator detailed classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator detailed guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator detailed santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator detailed characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator video classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator video guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator video santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operator video characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operatorbold classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operatorbold guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operatorbold santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "240p ignores HD operatorbold characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold detailed classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold detailed guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold detailed santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold detailed characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold video classic",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold video guncon",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold video santa",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD metadata unchanged operatorbold video characters",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "HD alternative is rendered readable",
+      "equal": false,
+      "expectedEqual": false
+    },
+    {
+      "check": "HD alternative is rendered operator",
+      "equal": false,
+      "expectedEqual": false
+    },
+    {
+      "check": "HD alternative is rendered operatorbold",
+      "equal": false,
+      "expectedEqual": false
+    },
+    {
+      "check": "Menu applies a",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies b",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies c",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies d",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies e",
+      "equal": true,
+      "expectedEqual": true
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r9-default",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-menu",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-original-basic",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-original-detailed",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-original-video",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-original-grid",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-readable-basic",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-readable-detailed",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-readable-video",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-readable-grid",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-pixelate-basic",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-pixelate-detailed",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-pixelate-video",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-pixelate-grid",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operator-basic",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operator-detailed",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operator-video",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operator-grid",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operatorbold-basic",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operatorbold-detailed",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operatorbold-video",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-operatorbold-grid",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-hd1080-original",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-hd1080-readable",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-hd1080-operator",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-hd1080-operatorbold",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-compact-readable",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-compact-pixelate",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-compact-operator",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-compact-operatorbold",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-explicit",
+      "captures": 5,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    },
+    {
+      "case": "pixel-r9-live-menu",
+      "captures": 10,
+      "cleanExit": true,
+      "diagnostics": [],
+      "missing": []
+    }
+  ],
+  "menuChooserRendered": true,
+  "liveHdMenuSaveCycle": "B, C, D, E and A selected through the menu; saved preferences and unchanged 240p choice verified"
+}

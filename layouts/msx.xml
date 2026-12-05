@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>939497</themeColor>
+    <selectColor>f26c84</selectColor>
+    <select240pColor>4D222A</select240pColor>
+    <systemLabel>MSX</systemLabel>
+    <systemDescription>Microsoft MSX. 1983. Half-computer, half-console. 256 colors @256x212</systemDescription>
+    <systemDescription240p>MSX</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>939497</helpAccent>
+  </variables>
+</theme>

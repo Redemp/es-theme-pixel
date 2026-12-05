@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>628b4c</themeColor>
+    <selectColor>68ff16</selectColor>
+    <select240pColor>215107</select240pColor>
+    <systemLabel>ZMACHINE</systemLabel>
+    <systemDescription>Infocom and other text-based adventures emulator.</systemDescription>
+    <systemDescription240p>ZMACHINE</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808B80</helpAccent>
+  </variables>
+</theme>

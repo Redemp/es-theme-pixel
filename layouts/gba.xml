@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8f85ff</themeColor>
+    <selectColor>bc9fff</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Game Boy Advance</systemLabel>
+    <systemDescription>Nintendo Game Boy Advance. 2001. 15-bit color @ 240x160 pixels.</systemDescription>
+    <systemDescription240p>Game Boy Advance
+2001</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8F85FF</helpAccent>
+  </variables>
+</theme>

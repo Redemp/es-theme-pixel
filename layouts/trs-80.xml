@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>636363</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>TRS 80</systemLabel>
+    <systemDescription>The TRS-80 was a home computer originally released by the Tandy Corporation in 1977.</systemDescription>
+    <systemDescription240p>TRS 80</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Taito G-Net</systemLabel>
+    <systemDescription>Taito G-Net - Taito - 1998</systemDescription>
+    <systemDescription240p>Taito G-Net
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

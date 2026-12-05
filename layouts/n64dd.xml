@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>5f5f5f</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Nintendo 64 Disk Drive</systemLabel>
+    <systemDescription>The Nintendo 64DD released December 13, 1999. It displays up to 720x576 pixels.</systemDescription>
+    <systemDescription240p>Nintendo 64 Disk Drive
+1999</systemDescription240p>
+    <systemRelease>1999</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

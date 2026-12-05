@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>f79226</themeColor>
+    <selectColor>d5e14d</selectColor>
+    <select240pColor>444818</select240pColor>
+    <systemLabel>PC Engine</systemLabel>
+    <systemDescription>NEC PC Engine. 1987. 482 colors, at 256x239 pixels.</systemDescription>
+    <systemDescription240p>PC Engine
+1987</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>F79280</helpAccent>
+  </variables>
+</theme>

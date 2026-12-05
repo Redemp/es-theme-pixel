@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ddc3b8</themeColor>
+    <selectColor>7BB1F7</selectColor>
+    <select240pColor>27384F</select240pColor>
+    <systemLabel>AMIGA</systemLabel>
+    <systemDescription>Commodore Amiga. 1985. Up to 1024x1024 32-bit color.</systemDescription>
+    <systemDescription240p>AMIGA</systemDescription240p>
+    <systemRelease>1985</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>DDC3B8</helpAccent>
+  </variables>
+</theme>

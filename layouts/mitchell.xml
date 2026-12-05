@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>MITCHELL</systemLabel>
+    <systemDescription>MITCHELL</systemDescription>
+    <systemDescription240p>MITCHELL</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

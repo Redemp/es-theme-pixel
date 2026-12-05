@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8a6fa8</themeColor>
+    <selectColor>ad63ff</selectColor>
+    <select240pColor>371F51</select240pColor>
+    <systemLabel>Vectrex</systemLabel>
+    <systemDescription>General Consumer Electronics Vectrex. 1983. Vector graphics.</systemDescription>
+    <systemDescription240p>Vectrex
+1982</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8A80A8</helpAccent>
+  </variables>
+</theme>

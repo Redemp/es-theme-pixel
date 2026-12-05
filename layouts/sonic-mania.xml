@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Sonic Mania</systemLabel>
+    <systemDescription>Sonic Mania - Sega - 2017</systemDescription>
+    <systemDescription240p>Sonic Mania
+2017</systemDescription240p>
+    <systemRelease>2017</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

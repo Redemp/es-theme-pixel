@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>32DE84</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>ANDROID</systemLabel>
+    <systemDescription>Android is a mobile operating system based on a modified version of the Linux kernel.</systemDescription>
+    <systemDescription240p>ANDROID</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80DE84</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cf582a</themeColor>
+    <selectColor>ff6c00</selectColor>
+    <select240pColor>512200</select240pColor>
+    <systemLabel>Final Burn Neo</systemLabel>
+    <systemDescription>Final Burn Alpha. Capcom System and Neo Geo Emulator.</systemDescription>
+    <systemDescription240p>Final Burn Neo
+2019</systemDescription240p>
+    <systemRelease>2019</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CF8080</helpAccent>
+  </variables>
+</theme>

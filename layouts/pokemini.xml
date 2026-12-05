@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8f6250</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Pokemon Mini</systemLabel>
+    <systemDescription>The Pokémon Mini released November 16, 2001. It displays up to 96×64 pixels.</systemDescription>
+    <systemDescription240p>Pokemon Mini
+2001</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8F8080</helpAccent>
+  </variables>
+</theme>

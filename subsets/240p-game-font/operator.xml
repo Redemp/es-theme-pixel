@@ -1,0 +1,8 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelGameFont>${themePath}/art/fonts/PixelOperator.ttf</pixelGameFont>
+    <pixelGameFontSize>0.06875 / ${pixelFontScale}</pixelGameFontSize>
+    <pixelGameLineSpacing>1.25</pixelGameLineSpacing>
+  </variables>
+</theme>

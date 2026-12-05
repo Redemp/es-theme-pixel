@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a0e8</themeColor>
+    <selectColor>c5d0ff</selectColor>
+    <select240pColor>3F4251</select240pColor>
+    <systemLabel>SYSTEM</systemLabel>
+    <systemDescription>SYSTEM</systemDescription>
+    <systemDescription240p>SYSTEM</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>80A0E8</helpAccent>
+  </variables>
+</theme>

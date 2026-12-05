@@ -1,0 +1,38 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system,basic,detailed,video,grid">
+    <helpsystem name="help">
+      <iconColor>FFFFFF</iconColor>
+      <iconColor ifSubset="helpsystem:colored">${helpAccent}</iconColor>
+      <iconA>${themePath}/art/buttons/240p-help-a.svg</iconA>
+      <iconB>${themePath}/art/buttons/240p-help-b.svg</iconB>
+      <iconX>${themePath}/art/buttons/240p-help-x.svg</iconX>
+      <iconY>${themePath}/art/buttons/240p-help-y.svg</iconY>
+      <iconA ifSubset="helpsystem:xboxbuttons">${themePath}/art/buttons/240p-help-b.svg</iconA>
+      <iconB ifSubset="helpsystem:xboxbuttons">${themePath}/art/buttons/240p-help-a.svg</iconB>
+      <iconX ifSubset="helpsystem:xboxbuttons">${themePath}/art/buttons/240p-help-y.svg</iconX>
+      <iconY ifSubset="helpsystem:xboxbuttons">${themePath}/art/buttons/240p-help-x.svg</iconY>
+      <iconA ifSubset="helpsystem:psxbuttons">${themePath}/art/buttons/240p-help-circle.svg</iconA>
+      <iconB ifSubset="helpsystem:psxbuttons">${themePath}/art/buttons/240p-help-cross.svg</iconB>
+      <iconX ifSubset="helpsystem:psxbuttons">${themePath}/art/buttons/240p-help-triangle.svg</iconX>
+      <iconY ifSubset="helpsystem:psxbuttons">${themePath}/art/buttons/240p-help-square.svg</iconY>
+      <iconA ifSubset="helpsystem:buttons">${themePath}/art/buttons/240p-help-position-east.svg</iconA>
+      <iconB ifSubset="helpsystem:buttons">${themePath}/art/buttons/240p-help-position-south.svg</iconB>
+      <iconX ifSubset="helpsystem:buttons">${themePath}/art/buttons/240p-help-position-north.svg</iconX>
+      <iconY ifSubset="helpsystem:buttons">${themePath}/art/buttons/240p-help-position-west.svg</iconY>
+      <iconA ifSubset="helpsystem:6buttons">${themePath}/art/buttons/240p-help-6buttons-east.svg</iconA>
+      <iconB ifSubset="helpsystem:6buttons">${themePath}/art/buttons/240p-help-6buttons-south.svg</iconB>
+      <iconX ifSubset="helpsystem:6buttons">${themePath}/art/buttons/240p-help-6buttons-north.svg</iconX>
+      <iconY ifSubset="helpsystem:6buttons">${themePath}/art/buttons/240p-help-6buttons-west.svg</iconY>
+      <iconA ifSubset="helpsystem:8buttons">${themePath}/art/buttons/240p-help-8buttons-east.svg</iconA>
+      <iconB ifSubset="helpsystem:8buttons">${themePath}/art/buttons/240p-help-8buttons-south.svg</iconB>
+      <iconX ifSubset="helpsystem:8buttons">${themePath}/art/buttons/240p-help-8buttons-north.svg</iconX>
+      <iconY ifSubset="helpsystem:8buttons">${themePath}/art/buttons/240p-help-8buttons-west.svg</iconY>
+      <iconStart>${themePath}/art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>${themePath}/art/buttons/240p-help-select.svg</iconSelect>
+      <iconUpDown>${themePath}/art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>${themePath}/art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>${themePath}/art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+  </view>
+</theme>

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "apple2e",
+    "name": "Apple IIe",
+    "generate": true,
+    "note": "Model-specific Apple IIe; Carbon's existing reference image shows an Apple IIc."
+  },
+  {
+    "id": "cps",
+    "name": "Capcom Play System",
+    "note": "Use the existing Pixel CPS cabinet and logo."
+  },
+  {
+    "id": "dos",
+    "name": "DOS",
+    "family": "pc",
+    "note": "Classic PC platform illustration."
+  },
+  {
+    "id": "fba_libretro",
+    "name": "FinalBurn Alpha",
+    "family": "fba",
+    "note": "Legacy frontend name for the arcade emulator family."
+  },
+  {
+    "id": "gw",
+    "name": "Game & Watch",
+    "family": "gameandwatch",
+    "note": "Legacy Game & Watch name."
+  },
+  {
+    "id": "lutris",
+    "name": "Lutris",
+    "generate": true,
+    "note": "Software-library joystick emblem."
+  },
+  {
+    "id": "megadrivemsu1",
+    "name": "Mega Drive MSU",
+    "family": "msumd",
+    "note": "Mega Drive hardware family."
+  },
+  {
+    "id": "neogeomini",
+    "name": "NEO GEO Mini",
+    "generate": true
+  },
+  {
+    "id": "neogeox",
+    "name": "NEO GEO X",
+    "generate": true
+  },
+  {
+    "id": "nesmini",
+    "name": "NES Classic Mini",
+    "generate": true
+  },
+  {
+    "id": "pce-gt",
+    "name": "PC Engine GT",
+    "generate": true
+  },
+  {
+    "id": "pinball",
+    "name": "Pinball",
+    "family": "vpinball",
+    "note": "Share the new Pixel pinball cabinet."
+  },
+  {
+    "id": "plugplay",
+    "name": "Plug and Play TV Games",
+    "family": "tvgames"
+  },
+  {
+    "id": "pos",
+    "name": "Palm OS",
+    "generate": true,
+    "note": "Sony CLIE Palm OS handheld."
+  },
+  {
+    "id": "prbomm",
+    "name": "PrBoom",
+    "family": "doom",
+    "note": "Legacy misspelling retained as an explicit alias."
+  },
+  {
+    "id": "psxmini",
+    "name": "PlayStation Classic",
+    "generate": true
+  },
+  {
+    "id": "retroachievements",
+    "name": "RetroAchievements",
+    "generate": true,
+    "note": "Pixel trophy category illustration."
+  },
+  {
+    "id": "snescd",
+    "name": "Super NES CD-ROM",
+    "generate": true,
+    "note": "Sony/Nintendo Play Station prototype, not an SNES MSU console."
+  },
+  {
+    "id": "snesmini",
+    "name": "SNES Classic Mini",
+    "generate": true
+  },
+  {
+    "id": "tg-express",
+    "name": "TurboExpress",
+    "family": "pce-gt",
+    "note": "PC Engine GT/TurboExpress share the handheld hardware family."
+  },
+  {
+    "id": "wiiware",
+    "name": "WiiWare",
+    "family": "wii"
+  },
+  {
+    "id": "yeno",
+    "name": "Yeno Super Cassette Vision",
+    "family": "scv"
+  },
+  {
+    "id": "dinothawr",
+    "name": "Dinothawr",
+    "family": "ports"
+  },
+  {
+    "id": "favorites",
+    "name": "Favorites",
+    "family": "auto-favorites"
+  },
+  {
+    "id": "freej2me",
+    "name": "FreeJ2ME",
+    "family": "ports",
+    "note": "Legacy FreeJ2ME name; shares the Pixel software illustration used by freejdme."
+  },
+  {
+    "id": "gottieb",
+    "name": "Gottlieb",
+    "family": "arcade"
+  },
+  {
+    "id": "windows",
+    "name": "Windows",
+    "generate": true,
+    "replaceImported": true,
+    "note": "Replace imported photo with Pixel-style desktop hardware."
+  },
+  {
+    "id": "uzebox",
+    "name": "Uzebox",
+    "generate": true,
+    "replaceImported": true,
+    "note": "Replace imported board photo with Pixel-style hardware."
+  },
+  {
+    "id": "palm",
+    "name": "Palm OS",
+    "family": "pos",
+    "replaceImported": true,
+    "note": "Use the new CLIE illustration instead of the imported smooth icon."
+  },
+  {
+    "id": "lcdgames",
+    "name": "LCD Games",
+    "family": "gameandwatch",
+    "replaceImported": true,
+    "note": "Use Pixel LCD handheld art instead of the imported toy icon."
+  },
+  {
+    "id": "lutro",
+    "name": "Lutro",
+    "family": "ports",
+    "replaceImported": true,
+    "note": "Software framework; use Pixel software artwork instead of a game screenshot."
+  },
+  {
+    "id": "auto-retroachievements",
+    "name": "RetroAchievements",
+    "family": "retroachievements",
+    "replaceImported": true,
+    "note": "Use the Pixel trophy illustration."
+  }
+]

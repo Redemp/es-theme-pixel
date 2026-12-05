@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>85ACCA</themeColor>
+    <selectColor>727fff</selectColor>
+    <select240pColor>242851</select240pColor>
+    <systemLabel>Oric Atmos</systemLabel>
+    <systemDescription>Tangerene Computer Systems 'Oric' series. From 1983.</systemDescription>
+    <systemDescription240p>Oric Atmos
+1984</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>85ACCA</helpAccent>
+  </variables>
+</theme>

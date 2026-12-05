@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>2EA8DD</themeColor>
+    <selectColor>2EA8DD</selectColor>
+    <select240pColor>0E3546</select240pColor>
+    <systemLabel>Steam</systemLabel>
+    <systemDescription>Steam - Valve</systemDescription>
+    <systemDescription240p>Steam</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>80A8DD</helpAccent>
+  </variables>
+</theme>

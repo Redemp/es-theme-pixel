@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>019ade</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Archimedes</systemLabel>
+    <systemDescription>The Acorn Archimedes released June 1987. It displays up to 640x512 pixels.</systemDescription>
+    <systemDescription240p>Archimedes
+1987</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>809ADE</helpAccent>
+  </variables>
+</theme>

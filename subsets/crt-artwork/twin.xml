@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelConsole>${themePath}/art/consoles/variants/CRT-twin.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/variants/CRT-twin.png</pixelLogo>
+  </variables>
+</theme>

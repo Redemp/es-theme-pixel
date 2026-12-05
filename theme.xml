@@ -1,0 +1,44 @@
+<!-- Pixel by Eric Hettervik (Rookervik). Batocera port and 240p additions for Redemp.
+     Artwork additions retain their individual credits in CREDITS.md
+     and docs/artwork-manifest.json.
+     License: Creative Commons Attribution-NonCommercial-ShareAlike. -->
+<theme defaultView="detailed">
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor><selectColor>BC9FFF</selectColor><select240pColor>3C3351</select240pColor><helpAccent>C0C0FF</helpAccent>
+    <systemLabel>${system.fullName}</systemLabel><systemDescription>${system.fullName}</systemDescription><systemDescription240p>${system.fullName}</systemDescription240p><systemRelease/><pixelShowGameDescription>0</pixelShowGameDescription>
+    <pixelFont>${themePath}/art/fonts/font.ttf</pixelFont>
+    <pixelConsole>${themePath}/art/consoles/${system.theme}.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/${system.theme}.png</pixelLogo>
+  </variables>
+  <subset name="240p" displayName="240p">
+    <include name="auto" displayName="Automatic"/><include name="on" displayName="Enabled"/>
+  </subset>
+  <include>./240p-layout.xml</include>
+  <include>./layouts/${system.theme}.xml</include>
+  <include>./views/shared.xml</include>
+  <include>./views/system.xml</include>
+  <include>./views/basic.xml</include>
+  <include>./views/detailed.xml</include>
+  <include>./views/video.xml</include>
+  <include>./views/grid.xml</include>
+  <subset name="systemview" displayName="System View">
+    <include name="horizontal" displayName="Horizontal"/>
+    <include name="vertical" displayName="Vertical">./subsets/systemview/vertical.xml</include>
+    <include name="wheel" displayName="Wheel">./subsets/systemview/wheel.xml</include>
+    <include name="grid" displayName="Grid">./subsets/systemview/grid.xml</include>
+    <include name="textlist" displayName="Text List">./subsets/systemview/textlist.xml</include>
+  </subset>
+  <subset name="helpsystem" displayName="Help Icons">
+    <include name="standard" displayName="Letters"/>
+    <include name="colored" displayName="Colorful"/>
+    <include name="buttons" displayName="Positions"/>
+    <include name="xboxbuttons" displayName="Xbox"/>
+    <include name="psxbuttons" displayName="PlayStation"/>
+    <include name="6buttons" displayName="6 Buttons"/>
+    <include name="8buttons" displayName="8 Buttons"/>
+  </subset>
+  <include if="${layout240pEnabled} == 1">./240p-320x240.xml</include>
+  <include if="${layout240pEnabled} == 0">./subsets/hd-game-font.xml</include>
+  <include>./subsets/help.xml</include>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>3d92e2</themeColor>
+    <selectColor>44bbff</selectColor>
+    <select240pColor>153B51</select240pColor>
+    <systemLabel>KODI</systemLabel>
+    <systemDescription>Originally XBMC "XBox Media Center" for Xbox.</systemDescription>
+    <systemDescription240p>KODI</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8092E2</helpAccent>
+  </variables>
+</theme>

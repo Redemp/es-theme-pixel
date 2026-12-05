@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>002255</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Amiga AGA</systemLabel>
+    <systemDescription>The Amiga 1200 released July 23, 1985. It displays up to 1280×512 pixels.</systemDescription>
+    <systemDescription240p>Amiga AGA
+1992</systemDescription240p>
+    <systemRelease>1985</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

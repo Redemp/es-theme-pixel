@@ -1,0 +1,280 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 6,
+  "captures": 42,
+  "sampledVideoFrames": 100,
+  "overflowFrames": 0,
+  "initialPauseMs": 5000,
+  "scrollIntervalMs": 200,
+  "records": [
+    {
+      "case": "pixel-r12-scroll-240-detailed",
+      "role": "timing",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.818766,
+        5.222818500000001
+      ],
+      "pixelsPerSecond": 4.985140790844728,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0071461999999993,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.0107461,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.413964099999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.818766,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.222818500000001,
+          "pixelsMoved": 2,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.628606899999999,
+          "pixelsMoved": 4,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.2371625,
+          "pixelsMoved": 7,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.2431239,
+          "pixelsMoved": 17,
+          "matchingError": 0.0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r12-scroll-240-video",
+      "role": "timing",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.819053,
+        5.223941999999997
+      ],
+      "pixelsPerSecond": 4.985962769716267,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.006665699999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.011229400000001,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.415292000000001,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.819053,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.223941999999997,
+          "pixelsMoved": 2,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.628125700000002,
+          "pixelsMoved": 4,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.233790699999997,
+          "pixelsMoved": 7,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.239421400000001,
+          "pixelsMoved": 17,
+          "matchingError": 0.0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r12-scroll-720-detailed",
+      "role": "timing",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.883327399999999,
+        5.310243100000001
+      ],
+      "pixelsPerSecond": 4.974375499489491,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0249986999999976,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.059146999999996,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.474587999999997,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.883327399999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.310243100000001,
+          "pixelsMoved": 3,
+          "matchingError": 0.003134796238244514
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.764142999999997,
+          "pixelsMoved": 5,
+          "matchingError": 0.0034059945504087193
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.3730481999999995,
+          "pixelsMoved": 8,
+          "matchingError": 0.0030423589983618066
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.383350799999995,
+          "pixelsMoved": 18,
+          "matchingError": 0.0025131942699170647
+        }
+      ]
+    },
+    {
+      "case": "pixel-r12-scroll-720-video",
+      "role": "timing",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.896907000000006,
+        5.348211299999996
+      ],
+      "pixelsPerSecond": 5.455173475756372,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0222348999999937,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.062410199999995,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.4794669999999925,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.896907000000006,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.348211299999996,
+          "pixelsMoved": 3,
+          "matchingError": 0.003134796238244514
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.995500799999995,
+          "pixelsMoved": 4,
+          "matchingError": 0.002704530087897228
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.652273400000006,
+          "pixelsMoved": 8,
+          "matchingError": 0.0030423589983618066
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.668707899999994,
+          "pixelsMoved": 19,
+          "matchingError": 0.0030349013657056147
+        }
+      ]
+    },
+    {
+      "case": "pixel-r12-playback-240",
+      "role": "playback",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "sampledFrames": 50,
+      "activeMarkerFrames": 50,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r12-playback-720",
+      "role": "playback",
+      "captures": 3,
+      "cleanExit": true,
+      "diagnostics": [],
+      "sampledFrames": 50,
+      "activeMarkerFrames": 50,
+      "overflowFrames": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<theme><formatVersion>7</formatVersion>
+<variables>
+  <!-- Match the frontend's automatic font scaling, then honour a valid
+       explicit setting. Enlarged text retains the roomier count row. -->
+  <pixelHdCountAutoScale>1</pixelHdCountAutoScale>
+  <pixelHdCountAutoScale if="${screen.width} &lt; 720 || ${screen.height} &lt; 720">1.31</pixelHdCountAutoScale>
+  <pixelHdCountAutoScale if="${screen.width} &lt; 320 || ${screen.height} &lt; 320">1.5</pixelHdCountAutoScale>
+  <pixelHdCountSetting>${settings.FontScale}</pixelHdCountSetting>
+  <pixelHdCountScale>${pixelHdCountAutoScale}</pixelHdCountScale>
+  <pixelHdCountScale if="${pixelHdCountSetting} &gt;= '0' &amp;&amp; ${pixelHdCountSetting} &lt; '4'">${pixelHdCountSetting} * 1.0</pixelHdCountScale>
+  <pixelHdCountScale if="${pixelHdCountScale} &lt;= 0 || ${pixelHdCountScale} &gt;= 4">${pixelHdCountAutoScale}</pixelHdCountScale>
+</variables>
+<view name="system">
+  <image name="background" extra="true"><path>${themePath}/art/background/systems_select.png</path><size>1 1</size><color>${themeColor}</color><linearSmooth>false</linearSmooth><zIndex>0</zIndex></image>
+  <image name="pixel-bottom-fill" extra="true" if="${layout240pEnabled} == 0 &amp;&amp; ${pixelHdCountScale} &gt; 1"><path>${themePath}/art/background/systemback.png</path><pos>0 0</pos><origin>0 0</origin><size>1 1</size><clipRect>0 0.882352941 1 0.117647059</clipRect><color>${themeColor}</color><linearSmooth>false</linearSmooth><zIndex>1</zIndex></image>
+  <image name="console_overlay" extra="true"><path>${themePath}/art/consoles/_default.png</path><path>${pixelConsole}</path><pos>0.5 0.31</pos><origin>0.5 0.5</origin><maxSize>0.45 0.45</maxSize><linearSmooth>false</linearSmooth><zIndex>10</zIndex></image>
+  <image name="system_front" extra="true"><path>${themePath}/art/background/systemfront.png</path><size>1 1</size><linearSmooth>false</linearSmooth><zIndex>15</zIndex></image>
+  <carousel name="systemcarousel"><type>horizontal</type><pos>0 0.62</pos><size>1 0.22</size><color>00000000</color><logoSize>0.23 0.12</logoSize><logoScale>1.45</logoScale><maxLogoCount>3</maxLogoCount><zIndex>30</zIndex><defaultTransition>fade</defaultTransition></carousel>
+  <text name="systemInfo"><pos>0.025 0.875</pos><size>0.95 0.04</size><origin>0 0</origin><alignment>center</alignment><fontPath>${pixelFont}</fontPath><fontSize>0.027</fontSize><color>FFFFFF</color><zIndex>40</zIndex></text>
+  <!-- Original 128x8 inset on Pixel's 480x272 background. The compact
+       layout and enlarged HD text retain their established positions. -->
+  <text name="systemInfo" if="${layout240pEnabled} == 0 &amp;&amp; ${pixelHdCountScale} &lt;= 1"><pos>0.366666667 0.911764706</pos><size>0.266666667 0.029411765</size><verticalAlignment>center</verticalAlignment><multiLine>false</multiLine></text>
+</view></theme>

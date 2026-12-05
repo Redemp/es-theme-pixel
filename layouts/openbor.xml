@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>85ACCA</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>OpenBOR</systemLabel>
+    <systemDescription>OpenBOR is a royalty free sprite-based side scrolling gaming engine released in 2004.</systemDescription>
+    <systemDescription240p>OpenBOR</systemDescription240p>
+    <systemRelease>2004</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>85ACCA</helpAccent>
+  </variables>
+</theme>

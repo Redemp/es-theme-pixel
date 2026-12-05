@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>006BB7</themeColor>
+    <selectColor>0099FF</selectColor>
+    <select240pColor>003051</select240pColor>
+    <systemLabel>PSPMINIS</systemLabel>
+    <systemDescription>PSPMINIS</systemDescription>
+    <systemDescription240p>PSPMINIS</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B7</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>004b78</themeColor>
+    <selectColor>33abff</selectColor>
+    <select240pColor>103651</select240pColor>
+    <systemLabel>RESIDUALVM</systemLabel>
+    <systemDescription>Residual VM. Emulates 3D adventure games of old.</systemDescription>
+    <systemDescription240p>RESIDUALVM</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

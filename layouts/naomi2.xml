@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>FF8300</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Naomi 2</systemLabel>
+    <systemDescription>The NAOMI 2 released in 2000. It displays up to 800×608 pixels.</systemDescription>
+    <systemDescription240p>Naomi 2
+2000</systemDescription240p>
+    <systemRelease>2000</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF8380</helpAccent>
+  </variables>
+</theme>

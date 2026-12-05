@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" shape-rendering="crispEdges">
+<path d="M10 22H160V24H162V26H164V56H162V58H160V60H10V58H8V56H6V26H8V24H10Z" fill="#b0b0b0"/>
+<rect x="8" y="24" width="154" height="34" fill="#5d5d5d"/>
+<path d="M10 26H160V56H10Z" fill="#202020"/>
+<path d="M8 58H162V24" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+<path d="M10 60H160V62H162V64H164V212H162V214H160V216H10V214H8V212H6V64H8V62H10Z" fill="#b0b0b0"/>
+<rect x="8" y="62" width="154" height="152" fill="#5d5d5d"/>
+<path d="M10 64H160V212H10Z" fill="#202020"/>
+<path d="M8 214H162V62" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+<path d="M178 22H310V24H312V26H314V130H312V132H310V134H178V132H176V130H174V26H176V24H178Z" fill="#b0b0b0"/>
+<rect x="176" y="24" width="136" height="108" fill="#5d5d5d"/>
+<path d="M178 26H310V130H178Z" fill="#202020"/>
+<path d="M176 132H312V24" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+<path d="M178 142H310V144H312V146H314V212H312V214H310V216H178V214H176V212H174V146H176V144H178Z" fill="#b0b0b0"/>
+<rect x="176" y="144" width="136" height="70" fill="#5d5d5d"/>
+<path d="M178 146H310V212H178Z" fill="#202020"/>
+<path d="M176 214H312V144" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+</svg>

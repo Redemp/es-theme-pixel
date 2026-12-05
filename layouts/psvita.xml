@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>003287</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>PlayStation Vita</systemLabel>
+    <systemDescription>The Sony Playstation Vita released December 17, 2011. It displays up to 960x544 pixels.</systemDescription>
+    <systemDescription240p>PlayStation Vita
+2012</systemDescription240p>
+    <systemRelease>2011</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808087</helpAccent>
+  </variables>
+</theme>

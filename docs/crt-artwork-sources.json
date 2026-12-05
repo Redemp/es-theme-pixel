@@ -1,0 +1,77 @@
+[
+  {
+    "id": "twin",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create ONE coordinated two-asset set for the EmulationStation Pixel theme. Input 1 is the user's CRT hardware reference; inputs 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their small hand-placed isometric hardware-sprite style: limited 12\u201320 flat colors, one dark grey pixel outline, broad simple flat surfaces, sparse details, no gradients, no glow, no photoreal textures, no smoothing. Use a consistent coarse logical pixel grid, with each logical pixel enlarged exactly 8x nearest-neighbour. Layout on a transparent 1024x1024 canvas: the UPPER 640 pixels contain ONE isolated hardware sprite centered with all edges visible, corresponding to about 110x75 logical pixels; leave at least 80px of fully transparent separation; the LOWER 280 pixels contain ONE separate wide pixel-art wordmark, exact text 'CRT', C R T only, clearly readable blocky white/cream pixel letters with a dark grey one-pixel outline, with three simple red green blue upright bars to its right, inspired by the supplied logo design. The lower logo is about 100x24 logical pixels. No other text, no labels, no ground shadow, no backdrops. IMPORTANT: pure sprite assets, not a decorated illustration sheet or an actual theme screenshot. The two sprites must have separate transparent bounding boxes. Hardware variant: Closest to the supplied image: two overlapping small late-1970s/1980s CRT televisions, main front cabinet muted cyan-blue, second cabinet offset behind in muted magenta; dark blue rounded glass screen; two simple round channel knobs and lower speaker grille on the right. Keep the Pixel references' slightly top-down isometric angle and restrained palette. No neon glow or gloss.",
+    "sourceSha256": "e0d278db733f7611ea235e1bf8a0c57b488976188d6997b8082253fc38f8ebf7",
+    "inputReferences": [
+      "User-supplied CRT.png and CRT.svg",
+      "Original Pixel Amiga and C64 console sprites"
+    ],
+    "files": {
+      "art/consoles/variants/CRT-twin.png": "657caa417eaf0b98e2609020bf29a567ad2e4b1407dd18c34371ab8d53b00e86",
+      "art/logos/variants/CRT-twin.png": "d1e079397c003f15518fb35ee161072b325afa9db21196e31b14191c174b464c"
+    },
+    "export": "Native pixel grid, maximum 125x96 console / 160x40 logo, 20 colours and binary alpha"
+  },
+  {
+    "id": "beige",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create ONE coordinated two-asset set for the EmulationStation Pixel theme. Input 1 is the user's CRT hardware reference; inputs 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their small hand-placed isometric hardware-sprite style: limited 12\u201320 flat colors, one dark grey pixel outline, broad simple flat surfaces, sparse details, no gradients, no glow, no photoreal textures, no smoothing. Use a consistent coarse logical pixel grid, with each logical pixel enlarged exactly 8x nearest-neighbour. Layout on a transparent 1024x1024 canvas: the UPPER 640 pixels contain ONE isolated hardware sprite centered with all edges visible, corresponding to about 110x75 logical pixels; leave at least 80px of fully transparent separation; the LOWER 280 pixels contain ONE separate wide pixel-art wordmark, exact text 'CRT', C R T only, clearly readable blocky white/cream pixel letters with a dark grey one-pixel outline, with three simple red green blue upright bars to its right, inspired by the supplied logo design. The lower logo is about 100x24 logical pixels. No other text, no labels, no ground shadow, no backdrops. IMPORTANT: pure sprite assets, not a decorated illustration sheet or an actual theme screenshot. The two sprites must have separate transparent bounding boxes. Hardware variant: A single compact cream/beige late-1980s consumer CRT television, sloped grey screen bezel and muted charcoal-blue curved glass, two round channel knobs and a rectangular speaker on the right, simple top and right cabinet planes in the same isometric angle as the Pixel hardware references. The lettermark uses the same warm cream neutral palette, plus the small RGB bars.",
+    "sourceSha256": "a097989566fec56ac744961b42ce0b2d3715c0f684cdfb66d715a826c805a98a",
+    "inputReferences": [
+      "User-supplied CRT.png and CRT.svg",
+      "Original Pixel Amiga and C64 console sprites"
+    ],
+    "files": {
+      "art/consoles/variants/CRT-beige.png": "4c607e50e0a9b47666ac06b76c91584f4136bd4368f7d60f1f2bb9b42d3f5242",
+      "art/logos/variants/CRT-beige.png": "2a2a85977dab1acc45ef655c4f7b7c965b402b9bde1237969f72b2f008bc40f1"
+    },
+    "export": "Native pixel grid, maximum 125x96 console / 160x40 logo, 20 colours and binary alpha"
+  },
+  {
+    "id": "colorbars",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create ONE coordinated two-asset set for the EmulationStation Pixel theme. Input 1 is the user's CRT hardware reference; inputs 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their small hand-placed isometric hardware-sprite style: limited 12\u201320 flat colors, one dark grey pixel outline, broad simple flat surfaces, sparse details, no gradients, no glow, no photoreal textures, no smoothing. Use a consistent coarse logical pixel grid, with each logical pixel enlarged exactly 8x nearest-neighbour. Layout on a transparent 1024x1024 canvas: the UPPER 640 pixels contain ONE isolated hardware sprite centered with all edges visible, corresponding to about 110x75 logical pixels; leave at least 80px of fully transparent separation; the LOWER 280 pixels contain ONE separate wide pixel-art wordmark, exact text 'CRT', C R T only, clearly readable blocky white/cream pixel letters with a dark grey one-pixel outline, with three simple red green blue upright bars to its right, inspired by the supplied logo design. The lower logo is about 100x24 logical pixels. No other text, no labels, no ground shadow, no backdrops. IMPORTANT: pure sprite assets, not a decorated illustration sheet or an actual theme screenshot. The two sprites must have separate transparent bounding boxes. Hardware variant: A single charcoal/dark-grey 1990s consumer CRT television with a broad curved screen, slim dark bezel, small row of front controls below. Screen has just six broad muted test-color vertical bars, no small detail or labels. Same isometric angle as the Pixel references. Lettermark white/light grey with RGB bars.",
+    "sourceSha256": "81c8b250700bccc40df6e66b68fce30c2f11f7147a3185b79f9e402695e04cd7",
+    "inputReferences": [
+      "User-supplied CRT.png and CRT.svg",
+      "Original Pixel Amiga and C64 console sprites"
+    ],
+    "files": {
+      "art/consoles/variants/CRT-colorbars.png": "e9837af817272832bfed07455f75d8a1ff98a490ad154b987302178192d2e53c",
+      "art/logos/variants/CRT-colorbars.png": "f15d20297f73de65713d91e81bbbc568f36e0cdaee85b67a80fca1b26ced1d82"
+    },
+    "export": "Native pixel grid, maximum 125x96 console / 160x40 logo, 20 colours and binary alpha"
+  },
+  {
+    "id": "broadcast",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create ONE coordinated two-asset set for the EmulationStation Pixel theme. Input 1 is the user's CRT hardware reference; inputs 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their small hand-placed isometric hardware-sprite style: limited 12\u201320 flat colors, one dark grey pixel outline, broad simple flat surfaces, sparse details, no gradients, no glow, no photoreal textures, no smoothing. Use a consistent coarse logical pixel grid, with each logical pixel enlarged exactly 8x nearest-neighbour. Layout on a transparent 1024x1024 canvas: the UPPER 640 pixels contain ONE isolated hardware sprite centered with all edges visible, corresponding to about 110x75 logical pixels; leave at least 80px of fully transparent separation; the LOWER 280 pixels contain ONE separate wide pixel-art wordmark, exact text 'CRT', C R T only, clearly readable blocky white/cream pixel letters with a dark grey one-pixel outline, with three simple red green blue upright bars to its right, inspired by the supplied logo design. The lower logo is about 100x24 logical pixels. No other text, no labels, no ground shadow, no backdrops. IMPORTANT: pure sprite assets, not a decorated illustration sheet or an actual theme screenshot. The two sprites must have separate transparent bounding boxes. Hardware variant: A single compact grey broadcast CRT video monitor, squared metal cabinet, subtly visible top/right planes, front handles suggested by simple dark pixel brackets, curved dark glass displaying a very simple green geometry rectangle and crosshair; a few large front controls below the screen. No invented brand names, no tiny writing. Same Pixel hardware perspective. Lettermark light grey with RGB bars.",
+    "sourceSha256": "4e30b8f2e37b139e668734cb5e488805bf0e1c571b131d9f239fe4cda5e9426c",
+    "inputReferences": [
+      "User-supplied CRT.png and CRT.svg",
+      "Original Pixel Amiga and C64 console sprites"
+    ],
+    "files": {
+      "art/consoles/variants/CRT-broadcast.png": "9875e3df5e996d83a761b62bba0307d19d31b5c6fa86f0cf62db11c7ec7d7e75",
+      "art/logos/variants/CRT-broadcast.png": "49a51ad94c6e4fde81ff8661e43f572d9d1698420e91f82533b255543437f76f"
+    },
+    "export": "Native pixel grid, maximum 125x96 console / 160x40 logo, 20 colours and binary alpha"
+  },
+  {
+    "id": "wood",
+    "mode": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. Create ONE coordinated two-asset set for the EmulationStation Pixel theme. Input 1 is the user's CRT hardware reference; inputs 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their small hand-placed isometric hardware-sprite style: limited 12\u201320 flat colors, one dark grey pixel outline, broad simple flat surfaces, sparse details, no gradients, no glow, no photoreal textures, no smoothing. Use a consistent coarse logical pixel grid, with each logical pixel enlarged exactly 8x nearest-neighbour. Layout on a transparent 1024x1024 canvas: the UPPER 640 pixels contain ONE isolated hardware sprite centered with all edges visible, corresponding to about 110x75 logical pixels; leave at least 80px of fully transparent separation; the LOWER 280 pixels contain ONE separate wide pixel-art wordmark, exact text 'CRT', C R T only, clearly readable blocky white/cream pixel letters with a dark grey one-pixel outline, with three simple red green blue upright bars to its right, inspired by the supplied logo design. The lower logo is about 100x24 logical pixels. No other text, no labels, no ground shadow, no backdrops. IMPORTANT: pure sprite assets, not a decorated illustration sheet or an actual theme screenshot. The two sprites must have separate transparent bounding boxes. Hardware variant: A single classic brown wood-sided 1970s CRT television, cream front bezel, dark muted blue curved screen, two stacked large silver knobs on the right and a broad speaker grille beneath them, short feet. Simple flat brown side plane rather than wood grain texture. Same isometric perspective and restrained palette as Pixel C64/Amiga references. Lettermark warm ivory with RGB bars.",
+    "sourceSha256": "8cf109b5197854c2a827c3bdfdb3e7f4fc6eb59841d1d7fdd0b18a4969713e9c",
+    "inputReferences": [
+      "User-supplied CRT.png and CRT.svg",
+      "Original Pixel Amiga and C64 console sprites"
+    ],
+    "files": {
+      "art/consoles/variants/CRT-wood.png": "4d0fade07d1146d88d5093c2e26061938531f4e4ae3de71175dab391de155695",
+      "art/logos/variants/CRT-wood.png": "deb10535e27644812908d3ac5729367a656872248c47926ee39c6224a3e8d7e1"
+    },
+    "export": "Native pixel grid, maximum 125x96 console / 160x40 logo, 20 colours and binary alpha"
+  }
+]

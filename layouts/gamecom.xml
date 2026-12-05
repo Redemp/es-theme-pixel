@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>58ACB4</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Game.com</systemLabel>
+    <systemDescription>The Game.com released August 1997. It displays up to 200x160 pixels.</systemDescription>
+    <systemDescription240p>Game.com
+1997</systemDescription240p>
+    <systemRelease>1997</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80ACB4</helpAccent>
+  </variables>
+</theme>

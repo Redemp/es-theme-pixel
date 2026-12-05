@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4b1e1e</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>NEOGEOMVS</systemLabel>
+    <systemDescription>SNK NEOGEO MVS. First released in 1990. An arcade cabinet with up to 6 games.</systemDescription>
+    <systemDescription240p>NEOGEOMVS</systemDescription240p>
+    <systemRelease>1990</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>F2A602</themeColor>
+    <selectColor>F2A602</selectColor>
+    <select240pColor>4D3500</select240pColor>
+    <systemLabel>Atari Lynx</systemLabel>
+    <systemDescription>Atari Lynx. Hand-held Released in 1989. Displays 16 colors at 160x102 pixels.</systemDescription>
+    <systemDescription240p>Atari Lynx
+1989</systemDescription240p>
+    <systemRelease>1989</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>F2A680</helpAccent>
+  </variables>
+</theme>

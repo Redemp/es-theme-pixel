@@ -1,0 +1,10 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <subset name="crtart" displayName="CRT Artwork">
+    <include name="twin" displayName="Twin TV">./crt-artwork/twin.xml</include>
+    <include name="beige" displayName="Beige TV">./crt-artwork/beige.xml</include>
+    <include name="colorbars" displayName="Colour Bars">./crt-artwork/colorbars.xml</include>
+    <include name="broadcast" displayName="Broadcast Monitor">./crt-artwork/broadcast.xml</include>
+    <include name="wood" displayName="Wood Cabinet">./crt-artwork/wood.xml</include>
+  </subset>
+</theme>

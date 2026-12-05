@@ -1,0 +1,329 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 12,
+  "captures": 148,
+  "originalAssetsPreserved": 238,
+  "backgroundSlotPixels": 1024,
+  "backgroundFillUsesOriginalTexture": true,
+  "horizontalChangesOnlyIn240p": true,
+  "standardSystemViewUnchanged": true,
+  "records": [
+    {
+      "case": "pixel-r4-horizontal-snes",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-horizontal-nes",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-vertical",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-wheel",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-grid",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-textlist",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-video",
+      "captures": 14,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true,
+      "videoFramesAdvance": true,
+      "videoLetterboxingClean": true,
+      "missingMediaHardwareVisible": true
+    },
+    {
+      "case": "pixel-r4-tools",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-collection",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true,
+      "menuCorners": [
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ],
+        [
+          36,
+          36,
+          36
+        ]
+      ],
+      "menuCoversScreen": true,
+      "metadataChangesWithSelection": true
+    },
+    {
+      "case": "pixel-r4-720",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true
+    },
+    {
+      "case": "pixel-r4-1080-video",
+      "captures": 14,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true
+    },
+    {
+      "case": "pixel-r4-explicit",
+      "captures": 12,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "navigationAdvancedAndReturned": true
+    }
+  ],
+  "scope": "Native local frontend rendering with synthetic metadata/video; user display testing still applies."
+}

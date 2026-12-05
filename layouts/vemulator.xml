@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8BC9AA</themeColor>
+    <selectColor>57B184</selectColor>
+    <select240pColor>1B382A</select240pColor>
+    <systemLabel>Dreamcast VMU</systemLabel>
+    <systemDescription>Dreamcast VMU - Sega - 1998</systemDescription>
+    <systemDescription240p>Dreamcast VMU
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8BC9AA</helpAccent>
+  </variables>
+</theme>

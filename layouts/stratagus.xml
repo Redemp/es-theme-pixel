@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>5793b7</themeColor>
+    <selectColor>ff7e00</selectColor>
+    <select240pColor>512800</select240pColor>
+    <systemLabel>STRATAGUS</systemLabel>
+    <systemDescription>STRATAGUS</systemDescription>
+    <systemDescription240p>STRATAGUS</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8093B7</helpAccent>
+  </variables>
+</theme>

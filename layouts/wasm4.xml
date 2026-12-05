@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>wasm4</systemLabel>
+    <systemDescription>wasm4 - Fantasy - 2021</systemDescription>
+    <systemDescription240p>wasm4
+2021</systemDescription240p>
+    <systemRelease>2021</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

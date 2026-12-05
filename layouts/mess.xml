@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>a4a4a4</themeColor>
+    <selectColor>F49E05</selectColor>
+    <select240pColor>4E3201</select240pColor>
+    <systemLabel>MESS</systemLabel>
+    <systemDescription>Multi Emulator Super System.</systemDescription>
+    <systemDescription240p>MESS</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>A4A4A4</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>SNESMSU1</systemLabel>
+    <systemDescription>SNESMSU1</systemDescription>
+    <systemDescription240p>SNESMSU1</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

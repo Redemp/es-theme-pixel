@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>DA4A3B</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>GX4000</systemLabel>
+    <systemDescription>The Amstrad GX4000 released September 1, 1990. It displays up to 640x200 pixels.</systemDescription>
+    <systemDescription240p>GX4000
+1991</systemDescription240p>
+    <systemRelease>1990</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>DA8080</helpAccent>
+  </variables>
+</theme>

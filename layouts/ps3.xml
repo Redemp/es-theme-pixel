@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>eac704</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>PlayStation 3</systemLabel>
+    <systemDescription>The Sony Playstation 3 released November 11, 2006. It displays up to 1920x1080 pixels.</systemDescription>
+    <systemDescription240p>PlayStation 3
+2006</systemDescription240p>
+    <systemRelease>2006</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>EAC780</helpAccent>
+  </variables>
+</theme>

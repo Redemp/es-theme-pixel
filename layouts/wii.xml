@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a59f</themeColor>
+    <selectColor>00fdf4</selectColor>
+    <select240pColor>00504E</select240pColor>
+    <systemLabel>Wii</systemLabel>
+    <systemDescription>Nintendo Wii. 2006. 24-bit color at 480p.</systemDescription>
+    <systemDescription240p>Wii
+2006</systemDescription240p>
+    <systemRelease>2006</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A59F</helpAccent>
+  </variables>
+</theme>

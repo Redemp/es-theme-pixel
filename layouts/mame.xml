@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>004688</themeColor>
+    <selectColor>E82105</selectColor>
+    <select240pColor>4A0A01</select240pColor>
+    <systemLabel>Mame</systemLabel>
+    <systemDescription>Multiple Arcade Machine Emulator. First released in 1997.</systemDescription>
+    <systemDescription240p>Mame
+1997</systemDescription240p>
+    <systemRelease>1997</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808088</helpAccent>
+  </variables>
+</theme>

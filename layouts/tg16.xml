@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>f79226</themeColor>
+    <selectColor>d5e14d</selectColor>
+    <select240pColor>444818</select240pColor>
+    <systemLabel>TG16</systemLabel>
+    <systemDescription>NEC Turbo Grafx 16. 1987. 482 colors, at 256x239 pixels.</systemDescription>
+    <systemDescription240p>TG16</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>F79280</helpAccent>
+  </variables>
+</theme>

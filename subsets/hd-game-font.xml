@@ -1,0 +1,10 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <subset name="hdgamefont" displayName="HD Game Font">
+    <include name="original" displayName="A: Original Pixel">./hd-game-font/original.xml</include>
+    <include name="readable" displayName="B: Ubuntu Condensed">./hd-game-font/readable.xml</include>
+    <include name="pixelate" displayName="C: SF Pixelate">./hd-game-font/pixelate.xml</include>
+    <include name="operator" displayName="D: Pixel Operator">./hd-game-font/operator.xml</include>
+    <include name="operatorbold" displayName="E: Pixel Op. Bold">./hd-game-font/operatorbold.xml</include>
+  </subset>
+</theme>

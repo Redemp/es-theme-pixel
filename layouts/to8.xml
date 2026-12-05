@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4a47c4</themeColor>
+    <selectColor>bc14ff</selectColor>
+    <select240pColor>3C0651</select240pColor>
+    <systemLabel>TO8</systemLabel>
+    <systemDescription>TO8</systemDescription>
+    <systemDescription240p>TO8</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C4</helpAccent>
+  </variables>
+</theme>

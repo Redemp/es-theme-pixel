@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>B91911</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Nintendo 64</systemLabel>
+    <systemDescription>Nintendo 64. 1996. 24-bit color at 720x576 pixels.</systemDescription>
+    <systemDescription240p>Nintendo 64
+1996</systemDescription240p>
+    <systemRelease>1996</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>B98080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>d69a3c</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Collections</systemLabel>
+    <systemDescription>Organize your games into custom collections.</systemDescription>
+    <systemDescription240p>Collections</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>D69A80</helpAccent>
+  </variables>
+</theme>

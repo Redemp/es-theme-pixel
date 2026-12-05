@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>3F9B5B</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Electron</systemLabel>
+    <systemDescription>The Acorn Electron released August 25, 1983. It displays up to 640x256 pixels.</systemDescription>
+    <systemDescription240p>Electron
+1983</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>809B80</helpAccent>
+  </variables>
+</theme>

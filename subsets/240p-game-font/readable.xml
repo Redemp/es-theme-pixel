@@ -1,0 +1,8 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelGameFont>:/ubuntu_condensed.ttf</pixelGameFont>
+    <pixelGameFontSize>0.066667 / ${pixelFontScale}</pixelGameFontSize>
+    <pixelGameLineSpacing>1.25</pixelGameLineSpacing>
+  </variables>
+</theme>

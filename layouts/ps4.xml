@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>01b9d5</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>PlayStation 4</systemLabel>
+    <systemDescription>The Sony Playstation 4 released November 15, 2013. It displays up to 3840x2160 pixels.</systemDescription>
+    <systemDescription240p>PlayStation 4
+2013</systemDescription240p>
+    <systemRelease>2013</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80B9D5</helpAccent>
+  </variables>
+</theme>

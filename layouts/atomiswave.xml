@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>E24612</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Atomiswave</systemLabel>
+    <systemDescription>The Atomiswave released January 1, 2003. It displays up to 640x480 pixels.</systemDescription>
+    <systemDescription240p>Atomiswave
+2003</systemDescription240p>
+    <systemRelease>2003</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>E28080</helpAccent>
+  </variables>
+</theme>

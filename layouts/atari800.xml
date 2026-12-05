@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>c38f47</themeColor>
+    <selectColor>d5721c</selectColor>
+    <select240pColor>442408</select240pColor>
+    <systemLabel>Atari 800</systemLabel>
+    <systemDescription>Atari 800 computer. 1979. Multiple resolutions, 16 max colors.</systemDescription>
+    <systemDescription240p>Atari 800
+1979</systemDescription240p>
+    <systemRelease>1979</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>C38F80</helpAccent>
+  </variables>
+</theme>

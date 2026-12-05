@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>957e74</themeColor>
+    <selectColor>95c2ed</selectColor>
+    <select240pColor>2F3E4B</select240pColor>
+    <systemLabel>MACINTOSHPLUS</systemLabel>
+    <systemDescription>Mac Plus. 3rd Model in the Macintosh line. Released on January 16, 1986.</systemDescription>
+    <systemDescription240p>MACINTOSHPLUS</systemDescription240p>
+    <systemRelease>1986</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>958080</helpAccent>
+  </variables>
+</theme>

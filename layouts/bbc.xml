@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>f67c00</themeColor>
+    <selectColor>F86000</selectColor>
+    <select240pColor>4F1E00</select240pColor>
+    <systemLabel>BBC</systemLabel>
+    <systemDescription>BBC Micro. Designed and built by the Acorn Computer company for the BBC Computer Literacy Project.</systemDescription>
+    <systemDescription240p>BBC</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>F68080</helpAccent>
+  </variables>
+</theme>

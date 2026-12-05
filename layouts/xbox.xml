@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>1b251c</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Xbox</systemLabel>
+    <systemDescription>The Microsoft Xbox released November 15, 2001. It displays up to 1920x1080 pixels.</systemDescription>
+    <systemDescription240p>Xbox
+2003</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

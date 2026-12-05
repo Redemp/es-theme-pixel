@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>004688</themeColor>
+    <selectColor>ffce08</selectColor>
+    <select240pColor>514102</select240pColor>
+    <systemLabel>ARCADE</systemLabel>
+    <systemDescription>Did you know the first arcade game was 'Computer Space,' released in 1971?</systemDescription>
+    <systemDescription240p>ARCADE</systemDescription240p>
+    <systemRelease>1971</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808088</helpAccent>
+  </variables>
+</theme>

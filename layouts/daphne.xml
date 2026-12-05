@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>fda504</themeColor>
+    <selectColor>F6E772</selectColor>
+    <select240pColor>4E4924</select240pColor>
+    <systemLabel>Daphne</systemLabel>
+    <systemDescription>Laser Disc games. First appearing in 1983.</systemDescription>
+    <systemDescription240p>Daphne
+1983</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FDA580</helpAccent>
+  </variables>
+</theme>

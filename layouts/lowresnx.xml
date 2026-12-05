@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>d6c8c8</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Lowres NX</systemLabel>
+    <systemDescription>The LowRes NX engine released in 2017. It displays up to 160x128 pixels.</systemDescription>
+    <systemDescription240p>Lowres NX
+2018</systemDescription240p>
+    <systemRelease>2017</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>D6C8C8</helpAccent>
+  </variables>
+</theme>

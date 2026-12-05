@@ -1,0 +1,5 @@
+<theme><formatVersion>7</formatVersion><view name="system">
+  <carousel name="systemcarousel"><type>vertical</type><pos>0.035 0.12</pos><size>0.44 0.7</size><logoSize>0.35 0.14</logoSize><logoScale>1.25</logoScale><maxLogoCount>5</maxLogoCount><logoRotation>0</logoRotation><logoRotationOrigin>-1.4 0.5</logoRotationOrigin></carousel>
+  <image name="console_overlay"><pos>0.74 0.43</pos><maxSize>0.42 0.55</maxSize></image>
+  <image name="system_front"><visible>false</visible></image>
+</view></theme>

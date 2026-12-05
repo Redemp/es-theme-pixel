@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>2e3cc9</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>MSU-MD</systemLabel>
+    <systemDescription>MSU-MD - Sega - 2020</systemDescription>
+    <systemDescription240p>MSU-MD
+2020</systemDescription240p>
+    <systemRelease>2020</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C9</helpAccent>
+  </variables>
+</theme>

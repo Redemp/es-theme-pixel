@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>1E1197</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>SuFami Turbo</systemLabel>
+    <systemDescription>The SuFami Turbo released June 28, 1996. It displays up to 256x224 pixels.</systemDescription>
+    <systemDescription240p>SuFami Turbo
+1996</systemDescription240p>
+    <systemRelease>1996</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808097</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>BB0305</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Jaguar</systemLabel>
+    <systemDescription>Released: 1993. Originally, 67 Cartridge games and 15 CD-based.</systemDescription>
+    <systemDescription240p>Jaguar
+1993</systemDescription240p>
+    <systemRelease>1993</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>BB8080</helpAccent>
+  </variables>
+</theme>

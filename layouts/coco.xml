@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>bedbf9</themeColor>
+    <selectColor>3c8cf9</selectColor>
+    <select240pColor>132C4F</select240pColor>
+    <systemLabel>Color Computer</systemLabel>
+    <systemDescription>TRS-80 Color Computer. 1980. Up to 640x225 with 16 colors.</systemDescription>
+    <systemDescription240p>Color Computer
+1980</systemDescription240p>
+    <systemRelease>1980</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>BEDBF9</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,25 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <image name="console_overlay,system_front">
+      <visible>false</visible>
+    </image>
+    <imagegrid name="imagegrid">
+      <pos>0.035 0.10</pos>
+      <size>0.93 0.72</size>
+      <autoLayout>3 2</autoLayout>
+      <margin>0.02 0.025</margin>
+      <padding>0.01 0.01</padding>
+      <scrollDirection>horizontal</scrollDirection>
+      <animate>false</animate>
+      <zIndex>30</zIndex>
+      <itemTemplate>
+        <container name="pixel-card" pos="0 0" size="1 1">
+          <rectangle name="card" pos="0 0" size="1 1" color="00000090" />
+          <image name="console" path="{system:theme} == &quot;CRT&quot; ? firstfile(&quot;${themePath}/art/consoles/variants/CRT-&quot; + trim(!empty(&quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot;) &amp;&amp; &quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot; != &quot;0&quot; ? &quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot; : &quot;&quot; + {settings:subset.crtart} + &quot;&quot;) + &quot;.png&quot;, &quot;${themePath}/art/consoles/variants/CRT-twin.png&quot;, &quot;${themePath}/art/consoles/CRT.png&quot;) : firstfile(&quot;${themePath}/art/consoles/&quot; + {system:theme} + &quot;.png&quot;, &quot;${themePath}/art/consoles/_default.png&quot;)" pos="0.5 0.37" origin="0.5 0.5" maxSize="0.88 0.60" linearSmooth="false" />
+          <image name="logo" path="{system:theme} == &quot;CRT&quot; ? firstfile(&quot;${themePath}/art/logos/variants/CRT-&quot; + trim(!empty(&quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot;) &amp;&amp; &quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot; != &quot;0&quot; ? &quot;&quot; + {settings:subset.CRT.crtart} + &quot;&quot; : &quot;&quot; + {settings:subset.crtart} + &quot;&quot;) + &quot;.png&quot;, &quot;${themePath}/art/logos/variants/CRT-twin.png&quot;, &quot;${themePath}/art/logos/CRT.png&quot;) : firstfile(&quot;${themePath}/art/logos/&quot; + {system:theme} + &quot;.png&quot;, &quot;&quot;)" pos="0.5 0.84" origin="0.5 0.5" maxSize="0.9 0.25" linearSmooth="false" />
+        </container>
+      </itemTemplate>
+    </imagegrid>
+  </view>
+</theme>

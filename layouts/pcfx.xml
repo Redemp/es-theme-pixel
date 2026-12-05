@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffffff</themeColor>
+    <selectColor>fe1711</selectColor>
+    <select240pColor>510705</select240pColor>
+    <systemLabel>PC-FX</systemLabel>
+    <systemDescription>NEC PC-FX. 1994. Successor to the PC Engine.</systemDescription>
+    <systemDescription240p>PC-FX
+1994</systemDescription240p>
+    <systemRelease>1994</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFFFFF</helpAccent>
+  </variables>
+</theme>

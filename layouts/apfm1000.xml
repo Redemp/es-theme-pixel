@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>M-1000</systemLabel>
+    <systemDescription>M-1000 - APF Electronics - 1978</systemDescription>
+    <systemDescription240p>M-1000
+1978</systemDescription240p>
+    <systemRelease>1978</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,9 @@
+<theme><formatVersion>7</formatVersion><view name="video">
+  <!-- md_video owns snapshots as well as playback. Keeping md_image
+       underneath it leaks a second aspect ratio into letterboxing. -->
+  <image name="md_image"><visible>false</visible></image>
+  <image name="pixel-video-fallback" extra="true"><path>${themePath}/art/consoles/_default.png</path><path>${pixelConsole}</path><visible>!exists({game:image}) &amp;&amp; !exists({game:video})</visible><pos>0.766 0.32</pos><maxSize>0.36 0.47</maxSize><origin>0.5 0.5</origin><linearSmooth>false</linearSmooth><zIndex>20</zIndex><storyboard event="activate"><animation property="opacity" to="1" duration="0"/></storyboard></image>
+  <!-- The frontend's default bump briefly exceeds the fitted rectangle.
+       Keep the still/video crossfade inside Pixel's fixed preview. -->
+  <video name="md_video"><pos>0.766 0.32</pos><maxSize>0.36 0.47</maxSize><clipRect>0.585 0.084 0.362 0.472</clipRect><origin>0.5 0.5</origin><effect>none</effect><delay>1</delay><showSnapshotNoVideo>true</showSnapshotNoVideo><showSnapshotDelay>true</showSnapshotDelay><zIndex>30</zIndex></video>
+</view></theme>

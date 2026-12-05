@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>SAM Coupé</systemLabel>
+    <systemDescription>SAM Coupé - Miles Gordon Technology - 1989</systemDescription>
+    <systemDescription240p>SAM Coupé
+1989</systemDescription240p>
+    <systemRelease>1989</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>d6c8c8</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>NESJ</systemLabel>
+    <systemDescription>Nintendo Family Computer. 1983. 25 colors @ 256x240 pixels.</systemDescription>
+    <systemDescription240p>NESJ</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>D6C8C8</helpAccent>
+  </variables>
+</theme>

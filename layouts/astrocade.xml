@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Astrocade</systemLabel>
+    <systemDescription>The Bally Astrocade released December 1, 1977. It displays up to 160×102 pixels.</systemDescription>
+    <systemDescription240p>Astrocade
+1978</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8eb493</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Quake</systemLabel>
+    <systemDescription>Quake released June 22, 1996. The original game displayed up to 1280x1024 pixels.</systemDescription>
+    <systemDescription240p>Quake
+1996</systemDescription240p>
+    <systemRelease>1996</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8EB493</helpAccent>
+  </variables>
+</theme>

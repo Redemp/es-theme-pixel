@@ -1,0 +1,71 @@
+[
+  {
+    "repository": "Redemp/es-theme-pixel",
+    "commit": "62f5734dc11deaaa4bc09f16c59acf9c214e2ebe",
+    "role": "Original Pixel archive"
+  },
+  {
+    "repository": "RobZombie9043/pixel-es-de",
+    "commit": "b1b91927a677eeb4c84abc20ced8ec260953ab61",
+    "role": "Additional Pixel artwork"
+  },
+  {
+    "repository": "Jetup13/es-theme-pixel",
+    "commit": "707dfe06243296454bc1c1bf48f36bd2d861f9ff",
+    "role": "Additional Pixel artwork"
+  },
+  {
+    "repository": "TheGemsbok/es-theme-pixel",
+    "commit": "a4eb84e1975436b9d6f282fdc066acf0270b4668",
+    "role": "Additional Pixel artwork"
+  },
+  {
+    "repository": "Rolen47/es-theme-pixel",
+    "commit": "b302a1dd5ea436e22d6f747a4c54308ca73d6761",
+    "role": "Additional Pixel artwork"
+  },
+  {
+    "artist": "u/precursormar",
+    "publication": "https://www.reddit.com/r/emulation/comments/8tlyty/ive_updated_emulationstations_pixel_theme_by/",
+    "downloads": [
+      {
+        "archive": "pixel-20261205T133909Z-1-001.zip",
+        "sha256": "fa98cc292f4086ccf3da530fc58a17c742b4a5ef8a47f8e1d6a8fd6467d21aa9",
+        "url": "https://drive.google.com/drive/folders/1Z6WVm87CJh4GUo4T18UdSVfujdlyuAjU",
+        "files": 265
+      },
+      {
+        "archive": "ps3-3ds-wu-20261205T134108Z-1-001.zip",
+        "sha256": "cce54002e51e5e252e4f9a69a7b502752bcaad2ab69bcc24c5e6711a7f37b869",
+        "url": "https://drive.google.com/drive/folders/1nC-4mZBVtERjnFr3dzQ7YqgmbXTgtIX5",
+        "files": 6
+      }
+    ],
+    "role": "Direct provenance for existing PS3, Wii U and Nintendo 3DS hardware illustrations and logos",
+    "terms": "Author dedicates their own additions/modifications to the public domain in the linked post. Original theme notices remain applicable to the original work."
+  },
+  {
+    "repository": "batocera-linux/batocera.linux",
+    "commit": "e060dca6ac82cd1ab1c85de1d094cd7898eeae20",
+    "url": "https://raw.githubusercontent.com/batocera-linux/batocera.linux/e060dca6ac82cd1ab1c85de1d094cd7898eeae20/package/batocera/emulationstation/batocera-es-system/es_systems.yml",
+    "retrievedDate": "2026-12-05",
+    "role": "Batocera system catalog"
+  },
+  {
+    "repository": "fabricecaruso/es-theme-carbon",
+    "commit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+    "role": "Carbon logo and console coverage reference"
+  },
+  {
+    "author": "Jayvee Enaguas (HarvettFox96)",
+    "publication": "https://www.dafont.com/pixel-operator.font",
+    "download": "https://dl.dafont.com/dl/?f=pixel_operator",
+    "license": "CC0 1.0; bundled LICENSE.txt retained",
+    "archiveSha256": "95b33667e4884f5714db33d8324472df28f9d5ffed49108824c5819c1a217dad",
+    "role": "Selectable HD and 240p game-selection fonts",
+    "files": {
+      "PixelOperator.ttf": "8d805274eaf227855147153182a96a86ff395ddbc7d2d378095af8831b764a3e",
+      "PixelOperator-Bold.ttf": "c1963fa21043a357212e0a9e8ae1986bc375c1759e68bd3533c4f71b164614b0"
+    }
+  }
+]

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>MSX Turbo-R</systemLabel>
+    <systemDescription>MSX Turbo-R - Microsoft - 1990</systemDescription>
+    <systemDescription240p>MSX Turbo-R
+1990</systemDescription240p>
+    <systemRelease>1990</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

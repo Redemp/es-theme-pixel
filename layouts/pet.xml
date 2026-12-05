@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a0e8</themeColor>
+    <selectColor>09c2ff</selectColor>
+    <select240pColor>023E51</select240pColor>
+    <systemLabel>Commodore PET</systemLabel>
+    <systemDescription>Commodore PET - Commodore - 1977</systemDescription>
+    <systemDescription240p>Commodore PET
+1977</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A0E8</helpAccent>
+  </variables>
+</theme>

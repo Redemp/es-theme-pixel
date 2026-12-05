@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ff4d50</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>SWITCH</systemLabel>
+    <systemDescription>The Nintendo Switch released March 3, 2017. It displays up to 1920x1080 pixels.</systemDescription>
+    <systemDescription240p>SWITCH</systemDescription240p>
+    <systemRelease>2017</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF8080</helpAccent>
+  </variables>
+</theme>

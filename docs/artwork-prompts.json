@@ -1,0 +1,662 @@
+[
+  {
+    "id": "apfm1000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE APF M-1000 console sprite for the existing EmulationStation Pixel theme. Image 1 is the hardware photograph; images 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their native tiny hand-placed pixel-art style exactly: a 125x96 logical-pixel sprite, one dark-grey logical-pixel outline, flat limited 12-16-color palette, simplified broad surfaces and sparse tiny details. Three-quarter isometric view from above, same perspective and object scale as the original Pixel sprites. Hardware details: dark brown/black low wedge console, wood-grain brown front edge rendered as a single flat brown strip, central cartridge slot, numeric keypad and short black joystick on the right. Show the separate matching left numeric-keypad joystick controller beside the console, with a simple single-pixel cord. Keep front edge sloping down toward the right. No perspective scene, no ground shadow, no backdrop, no glow, no photoreal textures, no smooth gradients, no anti-aliasing. Do not draw every photo detail: preserve recognisable silhouette and main controls with tiny pixel clusters, like the references. Transparent background. Keep complete object and controller within a tight sprite-sized bounding box. Export enlarged exactly 8x nearest neighbour; every painted edge on that same logical pixel grid. This must look like an original low-resolution Pixel theme console sprite, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: apfm1000",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "atom",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Acorn Atom home computer sprite for the existing EmulationStation Pixel theme. Image 1 is the hardware photograph; images 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their native tiny hand-placed pixel-art style exactly: a 125x96 logical-pixel sprite, one dark-grey logical-pixel outline, flat limited 12-16-color palette, simplified broad surfaces and sparse tiny details. Three-quarter isometric view from above, same perspective and object scale as the original Pixel sprites. Hardware details: cream/beige broad wedge-shaped keyboard computer, tall blank beige rear panel with simple vent lines, black keyboard insert and dark square keys; subtle ACORN ATOM marking. No monitor or extra devices. Front edge slopes down toward the right. No perspective scene, no ground shadow, no backdrop, no glow, no photoreal textures, no smooth gradients, no anti-aliasing. Do not draw every photo detail: preserve recognisable silhouette and main controls with tiny pixel clusters, like the references. Transparent background. Keep complete object and controller within a tight sprite-sized bounding box. Export enlarged exactly 8x nearest neighbour; every painted edge on that same logical pixel grid. This must look like an original low-resolution Pixel theme console sprite, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: atom",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "supracan",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Funtech Super A'Can console sprite for the existing EmulationStation Pixel theme. Image 1 is the hardware photograph; images 2 and 3 are original Pixel-theme STYLE references, not edit targets. Match their native tiny hand-placed pixel-art style exactly: a 125x96 logical-pixel sprite, one dark-grey logical-pixel outline, flat limited 12-16-color palette, simplified broad surfaces and sparse tiny details. Three-quarter isometric view from above, same perspective and object scale as the original Pixel sprites. Hardware details: grey broad rectangular low console, raised central top cartridge slot, two small rectangular front-top buttons; separate grey controller to the left with lavender directional pad and green/red/yellow/blue small round face buttons and a simple single-pixel cord. Front edge slopes down toward the right. Do not draw text on the controller. No perspective scene, no ground shadow, no backdrop, no glow, no photoreal textures, no smooth gradients, no anti-aliasing. Do not draw every photo detail: preserve recognisable silhouette and main controls with tiny pixel clusters, like the references. Transparent background. Keep complete object and controller within a tight sprite-sized bounding box. Export enlarged exactly 8x nearest neighbour; every painted edge on that same logical pixel grid. This must look like an original low-resolution Pixel theme console sprite, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: supracan",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pdp1",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE DEC PDP-1 computer installation sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: a simplified paired historical computer installation: tall teal/grey rack cabinet at right with black upper module, central horizontal open reel-tape area and lower panel of tiny switches; matching low desk at left with round opaque dark green CRT and small typewriter. Complete silhouette, no people or writing. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pdp1",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "tutor",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Tomy Tutor computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: white wedge home computer with bright blue rectangular keyboard panel, tiny off-white keyboard keys, long off-white space bar, white raised rear vented strip, two small matching white controllers with blue circular pads and short simple cords. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: tutor",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "spectravideo",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Spectravideo SV-318 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: white shallow rectangular keyboard computer, black compact keys, integrated black joystick on right with a red ball on top, raised upper white deck with tiny SV-318 mark and vent strip. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: spectravideo",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "vc4000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Interton VC 4000 console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: wide dark charcoal console, two recessed rectangular controller bays at upper left and upper right, raised narrow cartridge recess at center rear, center white brand panel above four black buttons. One separate black wired controller with short top stick, two red controls and small twelve-key black keypad. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: vc4000",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "videopacplus",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Philips Videopac G7400 console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: beige/silver shallow wedge console with small compact keyboard in a black rectangular recess on the front deck, stepped raised rear deck with large red button at left and black cartridge opening near center, one separate dark brown joystick with a small thin black stick and short cord. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: videopacplus",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "vis",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Tandy Memorex VIS console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: dark grey rectangular flat desktop CD console with two large black perforated vent panels on top, wide horizontal black CD tray across front left and narrow buttons/front ports at right; one compact oval black controller with a blue directional pad at left and three tiny red buttons at right. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: vis",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "vpinball",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE generic virtual pinball cabinet sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: one generic blue pinball cabinet on four slender dark legs, angled glass playfield with a few simple red/yellow bumpers and two white flippers, tall upright blue backbox with dark scoreboard and abstract flat coloured shapes; UNBRANDED, no Thunderbirds characters, no film/game art and no written title. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: vpinball",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "sv8000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Bandai Super Vision 8000 console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: grey-green rectangular console with a cartridge slot at center rear and two small center rectangular buttons, two docked controller sections one on each side, each with a twelve-key black numeric keypad above a large round silver paddle knob, broad dark front strip and large empty grey lower/front deck. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Bandaisupervisionconsole.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "gong",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Atari Home Pong console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: small low dark-brown angular home Pong console with a raised center wood-brown ribbed section, black left and right panels each carrying one large black paddle knob with silver cap, tiny center power toggle, simple narrow light label at rear; omit long coiled cable. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Atari_Pong_Games_Console.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pv2000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Casio PV-2000 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream rectangular low keyboard computer, broad navy blue raised rear strip with black cartridge opening at left, flat dark keyboard membrane with small cream keys, large cream eight-direction square pad around a dark GAME center at right of keyboard. Blue upper CASIO mark, no monitor or extra controller. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://www.msx.org/wiki/Casio_PV-2000",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "tvgames",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE plug-and-play TV game category joystick sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: one unbranded standalone plug-and-play TV game joystick: compact bright blue square base, yellow circular button on right, short black stick topped by a red ball on left, short simple black lead terminating in yellow and white RCA plugs. Inspired by the blue/yellow joystick in the hardware photo; no game characters, faces, logos or written title. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: tvgames",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "apple2e",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Apple IIe computer illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: beige wide wedge computer with integrated grey-key keyboard, small rainbow Apple badge above left keyboard, matching CRT monitor resting above the computer and one separate dark grey Disk II floppy drive alongside. Use the actual Apple IIe case and keyboard from the reference, blank opaque dark-green screen; omit the second drive and every cable/background. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "https://americanhistory.si.edu/collections/nmah_1297821",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "neogeomini",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE NEO GEO Mini console illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: one small blue and dark-grey tabletop arcade cabinet with a thick blue header, square blank dark screen, tiny blue joystick and small yellow/green/blue/red buttons on the lower deck; one separate black NEO GEO controller in front, roughly as wide as the cabinet, round control and four coloured face buttons. No game art on marquee. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: neogeomini",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "neogeox",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE NEO GEO X handheld illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: slim wide black handheld, large horizontal blank dark screen with a narrow silver border, left small circular thumb stick and one tiny oval button below it, right four small coloured-ring face buttons and two small lower oval controls; visible thin silver side edge. No dock or controller. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: neogeox",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pce-gt",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE NEC PC Engine GT / TurboExpress handheld illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: black upright portrait handheld with a landscape-format blank dark screen in the broad upper bezel, raised dark shoulder ridge across top, dark D-pad below the screen left and two small round buttons below the screen right, tiny speaker holes lower left and two little oval controls at the bottom. Use neutral tiny brand hints, no game screen. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pce-gt",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "nesmini",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Nintendo NES Classic Mini illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: one small grey rectangular NES Classic console with dark vertical right-hand strip, two small front buttons, small black front controller ports; one full-size rectangular grey NES controller in front with black face panel, dark D-pad and two red buttons. The controller should be about as wide as the small console. Omit the person's hand completely. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: nesmini",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "snesmini",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Nintendo SNES Classic Mini illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: one small US-style pale grey Super Nintendo Classic console with central cartridge slot and purple rectangular top controls, two small dark front controller-port recesses; one matching full-size rounded SNES pad in front, grey body, dark D-pad and four lavender/purple buttons. Pad slightly wider than the miniature console. Omit hand completely. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: snesmini",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "snescd",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sony/Nintendo Play Station SNES CD-ROM prototype illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: use ONLY the prototype hardware shown in the middle of the auction-page reference: off-white rectangular console with shallow recessed Super Famicom cartridge slot at top rear, small round top controls on left and narrow grille on right, black horizontal CD tray across front upper area and two SNES controller ports in a pale yellow lower front band; one matching white SNES-shaped Sony pad with multicolour buttons beside it. Omit the webpage, extra cartridge, coiled cable and all text. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "https://comics.ha.com/itm/video-games/nintendo/nintendo-play-station-super-nes-cd-rom-prototype-sony-and-nintendo-c-1992/a/7224-93060.s",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "psxmini",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sony PlayStation Classic illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: small light-grey PlayStation Classic console with circular top disc lid, small round top controls, tiny multicolour PS mark, and two BLACK RECTANGULAR USB PORTS at the front; one full-size original-style grey PS controller in front with dark D-pad, four coloured symbol buttons and NO analog sticks. Controller about as wide as this miniature console. Omit hand completely. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: psxmini",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "lutris",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Lutris joystick category emblem illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: the existing Lutris emblem translated into Pixel style: small low black square joystick base with one orange circular button and a short black stick, placed above a simple flat orange-gold circular plinth. Small clean isometric composition, no title or text. An emblem, not a photograph of particular console hardware. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: lutris",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "retroachievements",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE RetroAchievements trophy category emblem illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: ONE simple gold trophy cup with two curved side handles on a dark square plinth. Restrained light yellow and ochre planes with a thin dark contour. No PlayStation symbols, no medals, no additional cups, no text; keep it as a clean small category emblem matching Pixel's hardware sprites. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: retroachievements",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pos",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sony CLIE Palm OS handheld illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: one slim silver Palm OS PDA as in the reference, upright portrait rectangular body, large blank pale grey opaque screen with a narrow dark border, small SONY mark at top, a little graffiti/input strip beneath screen, four small silver rectangular front keys and center navigator near bottom, narrow side jog control. No cable, no background or screen icons. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pos",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "uzebox",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Uzebox open-source console board illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: one exposed small orange rectangular PCB with rounded corners, one long central black DIP chip and two smaller black chips, silver rectangular SD-card shield at rear right, small dark cylindrical capacitors and yellow/white RCA jacks across rear left, two large black controller sockets along the front edge. Simplify components into sparse pixel shapes; no controller, no cables. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: uzebox",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "windows",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Windows desktop computer illustration for the existing EmulationStation Pixel theme. First image is an identity/reference image only; discard its background and all surrounding people, web-page text, hands or signage. Images 2 and 3 are the ORIGINAL PIXEL STYLE references. Match those small isometric pixel sprites: thin single dark-grey logical-pixel contour, flat limited 12-16 colours, broad simple planes, only restrained two-tone shading. Identity and composition: a small modern desktop computer setup: one upright plain dark charcoal PC tower at back left with two narrow grey drive bays, flat rectangular black LCD monitor on a silver/grey stand at back right, compact black keyboard in front and one small black mouse alongside. Blank fully opaque muted-blue screen, no wallpaper or user interface. Flat simple case planes, restrained details, no shiny reflections or gradients. Show the complete isolated object(s) from a consistent three-quarter angle above, front edge generally sloping down to the right. Native logical sprite about 125x96 pixels, exported exactly 8x with nearest-neighbour; not a large detailed illustration. No texture, gradients, anti-aliasing, ground shadows or external title. Tiny brand marks can be simple pixel hints. All screens must be fully opaque dark grey, NOT transparent holes; no game characters or screenshots. Genuinely transparent background only outside the object. Keep the original Pixel art's proportions and sparse detail.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: windows",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "camplynx",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Camputers Lynx home computer sprite for the existing EmulationStation Pixel theme. First image: exact hardware reference. Second and third images: original Pixel STYLE references, whose small hand-placed isometric pixel-art style must be matched. Depict the reference hardware accurately, with these identifying features: grey wedge-shaped keyboard computer, straight upper vent slots, small Lynx badge at upper left, grey keys and darker key bed, tiny red accent keys. Change the camera to the same three-quarter angle from above as the Pixel sprites, with front edge sloping downward toward the right. Keep only the hardware visible in reference; no extra monitor or accessory, no human, no scenery. Use a native 125x96 logical pixel grid, flat 12-16-colour palette and a single dark-grey pixel contour, broad flat surfaces, sparse 1-pixel key clusters, no texture, no smooth gradients, no anti-aliasing, no ground shadow. Leave the screen blank green-grey where present. Tight complete silhouette, transparent background, no external label. Export exactly 8x nearest-neighbour so the result reads as a tiny original Pixel console sprite, not a detailed large illustration. Preserve the original Pixel theme's restrained shading and thin outlines.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: camplynx",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "enterprise",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Enterprise 128 home computer sprite for the existing EmulationStation Pixel theme. First image: exact hardware reference. Second and third images: original Pixel STYLE references, whose small hand-placed isometric pixel-art style must be matched. Depict the reference hardware accurately, with these identifying features: charcoal rounded wedge computer, dark grey keys, vivid blue function-key row, green keys at left and right, one small red key at top-right of keyboard, built-in short black joystick at front-right and plain upper rear panel. Change the camera to the same three-quarter angle from above as the Pixel sprites, with front edge sloping downward toward the right. Keep only the hardware visible in reference; no extra monitor or accessory, no human, no scenery. Use a native 125x96 logical pixel grid, flat 12-16-colour palette and a single dark-grey pixel contour, broad flat surfaces, sparse 1-pixel key clusters, no texture, no smooth gradients, no anti-aliasing, no ground shadow. Leave the screen blank green-grey where present. Tight complete silhouette, transparent background, no external label. Export exactly 8x nearest-neighbour so the result reads as a tiny original Pixel console sprite, not a detailed large illustration. Preserve the original Pixel theme's restrained shading and thin outlines.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: enterprise",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "cgenie",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE EACA EG2000 Colour Genie home computer sprite for the existing EmulationStation Pixel theme. First image: exact hardware reference. Second and third images: original Pixel STYLE references, whose small hand-placed isometric pixel-art style must be matched. Depict the reference hardware accurately, with these identifying features: cream/beige broad wedge housing with a tall blank rear deck, dark brown/black keyboard insert with light cream keys, a few right-hand function keys and narrow speaker vents on the rear-right. Change the camera to the same three-quarter angle from above as the Pixel sprites, with front edge sloping downward toward the right. Keep only the hardware visible in reference; no extra monitor or accessory, no human, no scenery. Use a native 125x96 logical pixel grid, flat 12-16-colour palette and a single dark-grey pixel contour, broad flat surfaces, sparse 1-pixel key clusters, no texture, no smooth gradients, no anti-aliasing, no ground shadow. Leave the screen blank green-grey where present. Tight complete silhouette, transparent background, no external label. Export exactly 8x nearest-neighbour so the result reads as a tiny original Pixel console sprite, not a detailed large illustration. Preserve the original Pixel theme's restrained shading and thin outlines.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: cgenie",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "gamepock",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Epoch Game Pocket Computer handheld sprite for the existing EmulationStation Pixel theme. First image: exact hardware reference. Second and third images: original Pixel STYLE references, whose small hand-placed isometric pixel-art style must be matched. Depict the reference hardware accurately, with these identifying features: white/light-grey horizontal handheld, dark rectangular LCD at upper center, black glossy upper surround with small orange lettering, one round dark directional pad at lower-left, four tiny dark rectangular action buttons at lower-right. Change the camera to the same three-quarter angle from above as the Pixel sprites, with front edge sloping downward toward the right. Keep only the hardware visible in reference; no extra monitor or accessory, no human, no scenery. Use a native 125x96 logical pixel grid, flat 12-16-colour palette and a single dark-grey pixel contour, broad flat surfaces, sparse 1-pixel key clusters, no texture, no smooth gradients, no anti-aliasing, no ground shadow. Leave the screen blank green-grey where present. Tight complete silhouette, transparent background, no external label. Export exactly 8x nearest-neighbour so the result reads as a tiny original Pixel console sprite, not a detailed large illustration. Preserve the original Pixel theme's restrained shading and thin outlines.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: gamepock",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "commanderx16",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Commander X16 sprite for the existing EmulationStation Pixel theme. First image is an accurate hardware reference. Second and third images are original Pixel STYLE references, whose exact small hand-placed pixel-art treatment should be matched. Identifying hardware: white low rectangular computer case with visible dark-blue board inside, a separate compact white/light-grey keyboard in front, and a small pale-grey controller with purple buttons beside it; simplify board internals to a few dark rectangular chip clusters. Show the complete reference hardware in an isometric three-quarter view from above; front edges slope slightly down toward the right, like the style references. Use a native logical grid about 125x96 pixels, one dark-grey pixel contour and flat limited 12-16-colour palette with restrained 2-3-tone shading. Broad simple surfaces, sparse tiny pixel key clusters; no textures, soft gradients, anti-aliasing, cast shadow, extra monitor or invented accessories. If a monitor is in the reference, retain it with a blank dark screen. Entire silhouette must remain within the image, transparent background, no external text label. Export exactly 8x nearest-neighbour. The output must read as a tiny original Pixel-theme sprite after reduction, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: commanderx16",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "fmtowns",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Fujitsu FM TOWNS desktop computer sprite for the existing EmulationStation Pixel theme. First image is an accurate hardware reference. Second and third images are original Pixel STYLE references, whose exact small hand-placed pixel-art treatment should be matched. Identifying hardware: dark-grey narrow vertical tower with a prominent circular front CD-ROM section and small drives above it, matching dark-grey CRT monitor beside it, compact dark keyboard in front and a simple small dark controller; blank dark screen, no game screenshot. Show the complete reference hardware in an isometric three-quarter view from above; front edges slope slightly down toward the right, like the style references. Use a native logical grid about 125x96 pixels, one dark-grey pixel contour and flat limited 12-16-colour palette with restrained 2-3-tone shading. Broad simple surfaces, sparse tiny pixel key clusters; no textures, soft gradients, anti-aliasing, cast shadow, extra monitor or invented accessories. If a monitor is in the reference, retain it with a blank dark screen. Entire silhouette must remain within the image, transparent background, no external text label. Export exactly 8x nearest-neighbour. The output must read as a tiny original Pixel-theme sprite after reduction, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: fmtowns",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "gp32",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE GamePark GP32 handheld sprite for the existing EmulationStation Pixel theme. First image is an accurate hardware reference. Second and third images are original Pixel STYLE references, whose exact small hand-placed pixel-art treatment should be matched. Identifying hardware: rounded pale-grey horizontal handheld with a central blank dark screen, grey four-way pad on the left, two diagonal small round grey A/B buttons at the upper right, speaker perforations at the lower left and right, small start/select buttons beside the display. Show the complete reference hardware in an isometric three-quarter view from above; front edges slope slightly down toward the right, like the style references. Use a native logical grid about 125x96 pixels, one dark-grey pixel contour and flat limited 12-16-colour palette with restrained 2-3-tone shading. Broad simple surfaces, sparse tiny pixel key clusters; no textures, soft gradients, anti-aliasing, cast shadow, extra monitor or invented accessories. If a monitor is in the reference, retain it with a blank dark screen. Entire silhouette must remain within the image, transparent background, no external text label. Export exactly 8x nearest-neighbour. The output must read as a tiny original Pixel-theme sprite after reduction, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: gp32",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "laser310",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE VTech Laser 310 colour computer sprite for the existing EmulationStation Pixel theme. First image is an accurate hardware reference. Second and third images are original Pixel STYLE references, whose exact small hand-placed pixel-art treatment should be matched. Identifying hardware: compact pale grey/beige wedge-shaped keyboard computer, narrow raised striped rear section, small orange LASER badge at upper left, dark rectangular keyboard keys and a wide dark space bar; no monitor or other accessory. Show the complete reference hardware in an isometric three-quarter view from above; front edges slope slightly down toward the right, like the style references. Use a native logical grid about 125x96 pixels, one dark-grey pixel contour and flat limited 12-16-colour palette with restrained 2-3-tone shading. Broad simple surfaces, sparse tiny pixel key clusters; no textures, soft gradients, anti-aliasing, cast shadow, extra monitor or invented accessories. If a monitor is in the reference, retain it with a blank dark screen. Entire silhouette must remain within the image, transparent background, no external text label. Export exactly 8x nearest-neighbour. The output must read as a tiny original Pixel-theme sprite after reduction, not a large detailed pixel illustration.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: laser310",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pcw",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Amstrad PCW 8256 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream all-in-one CRT cabinet with a dark green blank screen on the left, vertically stacked drive panels on the right, matching detached cream keyboard in front; omit loose floppy disk and screen text. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pcw",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "loopy",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Casio Loopy console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: lavender/light-grey rounded square console, narrow horizontal cartridge slot on upper left, circular blue eject button below it, one small yellow button at center, dark oval recessed window on upper right, small paper-printer opening at the front; no controllers. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://github.com/Siddy212/canvas-es/blob/main/_inc/systems/carousel-icons-art/loopy.webp",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pico",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sega Pico educational console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: open turquoise/teal plastic clamshell with dark blue upper rim, a simple yellow storybook panel above, yellow drawing tablet below, short yellow stylus with simple white cord, red large round button on left and small red/green/blue/yellow buttons; replace the book illustration with a few flat abstract coloured shapes, no characters. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pico",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "ngage",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Nokia N-Gage handheld phone sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: silver/grey curved horizontal taco-shaped gaming phone, tall blank dark screen at the middle, round directional pad and small call key on the left, small number-key groups on the right, dark textured curved lower chin and tiny red N-GAGE mark. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://github.com/Siddy212/canvas-es/blob/main/_inc/systems/carousel-icons-icons/ngage.webp",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "multivision",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Othello Multivision console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: off-white shallow rectangular keyboard console, dark maroon keyboard keys on the left, built-in small blue joystick on the right, narrow cartridge slot toward the rear top; no external controller. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: multivision",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pv1000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Casio PV-1000 console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: dark navy low rounded console, upper horizontal cartridge opening, contrasting white/grey front panel, separate navy square-base joystick with tall black stick and red tip connected by a short simple dark cord. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: pv1000",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "scv",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Epoch Super Cassette Vision console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream rectangular console with a wide recessed black top/front panel and thin green brand accent, cartridge slot across top center, one detached cream controller with orange buttons and a short black joystick. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: scv",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "socrates",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE VTech Socrates educational console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: white rectangular low console with small blue top button and front cartridge slot, separate wide white keyboard with black keys and red and blue controls at the ends, include the two compact white remote controls only if space allows, no screen. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "Hardware reference from the stock Carbon theme console artwork: socrates",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "bk",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Elektronika BK-0010-01 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: low dark charcoal wedge keyboard case, four rows of cream and pale grey keys with one red function key at upper left, dark broad rear strip, no monitor or cables. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Bk0010-01-sideview.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "ctvboy",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Gakken Compact Vision TV Boy console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream square low console with built-in long grip on left topped by a small blue button, raised horizontal cartridge slot at upper right, built-in dark-grey horizontal T-shaped joystick on a black circular base at lower right, two tiny red controls lower left. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Compact_Vision_TV_Boy,_Gakken_01.png",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "cassettevision",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Epoch Cassette Vision console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: low wide grey rectangular console with black front control panel and raised central black cartridge opening at rear, FOUR built-in black paddle knobs in grey side areas (two on left and two on right), small cream front buttons, no separate controllers. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Epoch-Cassette-Vision-Console.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mc10",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE TRS-80 MC-10 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: compact cream wedge keyboard computer, large flat black keyboard panel, small cream keys and long cream space bar, cream vented upper deck with tiny rectangular Radio Shack badge at upper right. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:TRS-80_MC-10_Microcomputer.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mz2000",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sharp MZ-2000 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: grey all-in-one computer with large blank black CRT at upper left, tall narrow cassette deck at upper right, attached broad grey keyboard deck with white/cream keys, blue function-key strip and orange keys on right, small numeric keypad. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Sharp_MZ-2000.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mz700",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sharp MZ-700 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream wedge computer with upper dark-brown strip holding a cassette deck at right and a narrow paper-printer section at center, white keyboard with blue function-key strip and orange special keys including separate right arrow keys. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Sharp_MZ-700.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mz2500",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sharp MZ-2500 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream rectangular standalone computer unit with wide black cassette deck across lower front left and two stacked black floppy drive openings at front right, separate cream keyboard in front with dark grey/cream keys and numeric keypad; no monitor. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://akiba-pc.watch.impress.co.jp/docs/column/retrohard/1371267.html",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mz800",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sharp MZ-800 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream wedge keyboard computer with large perforated vent area at upper left, integrated cassette deck at upper right with dark window and row of cream tape buttons, grey and white keyboard keys, four-arrow key cluster at lower right. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Sharp_MZ-821.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "mz80k",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sharp MZ-80K computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream integrated computer with large black rectangular CRT bezel and blank dark screen at upper left, integrated tape deck with dark buttons on upper right, dark key panel on attached cream front deck with cream keys on left and bright blue numeric keypad keys on right; one complete all-in-one unit. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Sharp_MZ-80K_computer.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pc60",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE NEC PC-6001 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream/beige wedge keyboard computer, compact dark grey keys including large red special keys, narrow tall cartridge openings on the rear right upper deck, front lower edge medium brown, no monitor. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:NEC_PC-6001_no_brown_seat.jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "pc80",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE NEC PC-8001 computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: cream/off-white wide low keyboard computer, broad black key panel with grey keys, separate numeric keypad on right, slim rear raised deck with tiny NEC badge and dark horizontal accent; no monitor. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:NEC_PC-8001.png",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "tvc",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Videoton TV Computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: dark chocolate-brown low wedge keyboard computer, a broad dark-brown raised upper deck with narrow vertical ribs at left and tiny white Videoton TV Computer branding on right, cream keyboard keys set into a dark brown recess across the front, one small dark oval control at lower right; omit external power supply, cables and floor. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Videoton_TVC_01.JPG",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "beena",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sega Advanced Pico Beena educational console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: open blue and white clamshell educational console, upright open upper lid with pale blue cartridge at its upper right, lower white front deck containing a large green drawing tablet with a yellow lower strip, red round buttons at both front corners and small blue/yellow/green controls, curved white carry/stylus handle at right. Use abstract flat colour blocks on book, no game characters. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://consolevariations.com/collectibles/sega-pico-advanced-beena-console",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "gametank",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE GameTank homebrew game console sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: low bright blue rectangular console case with flat blue upper deck and narrow black cartridge slot on top, black lower front panel with two dark rectangular controller ports, small red and yellow top buttons near the front; no separate controller. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://swag.gametank.zone/products/the-gametank",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "rx78",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Bandai RX-78 Gundam home computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: beige/grey wedge keyboard computer, broad black raised rear deck with cartridge slot openings, pale grey keys with a few pastel pink/blue/yellow accent keys, small numeric keypad at right; a COMPUTER, not a Gundam robot. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://www.computinghistory.org.uk/det/66147/Bandai-RX-78-Gundam/",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "segaai",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE Sega AI Computer sprite for the existing EmulationStation Pixel theme. First image is a hardware reference only: discard its background. Images 2 and 3 are the original Pixel STYLE references. Match their small hand-placed isometric pixel-art style precisely: thin single dark-grey logical-pixel outline, flat limited 12-16 colours, broad simple planes and sparse tiny details. Hardware identity: wide flat cream computer base: large rectangular center membrane panel divided into pale blue, green and yellow groups of tiny Japanese-letter keys, black rectangular cassette/display area at upper left, grey narrow right panel with one dark circular area and three small black rectangles above it; include the detached compact grey keyboard in front as in photo. No monitor, museum signs or trailing cables. Reproduce this unusual flat console, not a generic wedge computer. Show a complete isolated device in three-quarter view from above, front edge sloping gently down to the right like the style samples. A native logical sprite about 125x96 pixels, exported exactly 8x nearest-neighbour. Do not create a detailed large illustration, smooth gradients, textures, anti-aliased edges, ground shadow, extra hardware or external text. Blank screens must be completely opaque dark grey/green, with no transparent holes. Genuine transparent background outside the device. Keep the hardware proportions and restrained shading of the original Pixel art.",
+    "hardwareReference": "https://commons.wikimedia.org/wiki/File:Sega_AI_Computer_(Computer_History_Museum).jpg",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Cropped to hard alpha, nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha; original artwork untouched."
+  },
+  {
+    "id": "fm7",
+    "mode": "built-in image_gen",
+    "prompt": "Create ONE new Fujitsu FM-7 computer sprite for the existing EmulationStation Pixel theme. Image 1 is the hardware reference (FM-7); images 2 and 3 are STYLE references (original Pixel theme Amiga and Commodore64 sprites). Match the style references precisely: very small hand-placed low resolution 1990s pixel art, single dark-grey one-logical-pixel contour, flat limited 12-16 colour palette, no anti-aliasing, no gradients, no photoreal texture, no extra controller or monitor, no shadow beneath the object. The FM-7 must be recognizable: beige integrated keyboard housing, darker keys with numeric keypad on right, gold/beige ridged rear panel, small rectangular dark insert at upper right, tiny understated FM-7 marking. The computer's front edge slopes down toward the right, left side recedes toward upper right: same three-quarter above-left camera and perspective as the Amiga/C64 style references. Important: picture is only a small 125x90 logical pixel sprite, enlarged by exactly 8x nearest neighbour for the supplied PNG; ALL visible edges must align to that single 8-pixel grid. It should look like a 125x90 original theme sprite, NOT a detailed illustration with a pixel filter. Keep object wholly within image, transparent background, crisp opaque pixels only, no soft alpha fringes. No labels outside the console. Produce a 1024x768 transparent canvas with the small logical sprite centered.\n",
+    "hardwareReference": "Stock Carbon FM-7 hardware image",
+    "styleReferences": [
+      "art/consoles/amiga.png",
+      "art/consoles/c64.png"
+    ],
+    "export": "Nearest-neighbour native grid up to 125x96, 20-colour palette, binary alpha."
+  }
+]

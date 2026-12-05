@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>41A6F6</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>TIC-80</systemLabel>
+    <systemDescription>TIC-80 is a free and open source fantasy computer released in 2017. It displays up to 240x136 pixels.</systemDescription>
+    <systemDescription240p>TIC-80
+2016</systemDescription240p>
+    <systemRelease>2017</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A6F6</helpAccent>
+  </variables>
+</theme>

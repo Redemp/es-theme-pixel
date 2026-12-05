@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>FF0000</themeColor>
+    <selectColor>800000</selectColor>
+    <select240pColor>280000</select240pColor>
+    <systemLabel>ECWolf</systemLabel>
+    <systemDescription>ECWolf - Ports - 2013</systemDescription>
+    <systemDescription240p>ECWolf
+2013</systemDescription240p>
+    <systemRelease>2013</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>FF8080</helpAccent>
+  </variables>
+</theme>

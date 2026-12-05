@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ACACAC</themeColor>
+    <selectColor>ffffff</selectColor>
+    <select240pColor>515151</select240pColor>
+    <systemLabel>GameCube</systemLabel>
+    <systemDescription>Nintendo Gamecube. 2001. Games packed on Mini-DVDs.</systemDescription>
+    <systemDescription240p>GameCube
+2001</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>ACACAC</helpAccent>
+  </variables>
+</theme>

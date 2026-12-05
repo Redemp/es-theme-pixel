@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>CRVISION</systemLabel>
+    <systemDescription>The CreatiVision released in 1982. It displays up to 256×192 pixels.</systemDescription>
+    <systemDescription240p>CRVISION</systemDescription240p>
+    <systemRelease>1982</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

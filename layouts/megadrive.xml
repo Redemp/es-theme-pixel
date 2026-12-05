@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>2e3cc9</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Mega Drive</systemLabel>
+    <systemDescription>Sega Mega Drive. Released in 1988. Displays 61 colors at 320x224 pixels.</systemDescription>
+    <systemDescription240p>Mega Drive
+1988</systemDescription240p>
+    <systemRelease>1988</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C9</helpAccent>
+  </variables>
+</theme>

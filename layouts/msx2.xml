@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>939497</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>MSX2</systemLabel>
+    <systemDescription>The MSX 2 released January 1, 1985. It displays up to 512×212 pixels.</systemDescription>
+    <systemDescription240p>MSX2
+1985</systemDescription240p>
+    <systemRelease>1985</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>939497</helpAccent>
+  </variables>
+</theme>

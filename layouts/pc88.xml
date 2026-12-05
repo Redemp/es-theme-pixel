@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4a47c4</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>PC-8800</systemLabel>
+    <systemDescription>The NEC PC-8800 released November 1981. It displays up to 640×400 pixels.</systemDescription>
+    <systemDescription240p>PC-8800
+1981</systemDescription240p>
+    <systemRelease>1981</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C4</helpAccent>
+  </variables>
+</theme>

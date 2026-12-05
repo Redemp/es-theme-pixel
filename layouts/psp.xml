@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>9c7baf</themeColor>
+    <selectColor>b73aff</selectColor>
+    <select240pColor>3A1251</select240pColor>
+    <systemLabel>PlayStation Portable</systemLabel>
+    <systemDescription>Playstation Portable. 2004. 24-bit color at 480x272 pixels.</systemDescription>
+    <systemDescription240p>PlayStation Portable
+2004</systemDescription240p>
+    <systemRelease>2004</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>9C80AF</helpAccent>
+  </variables>
+</theme>

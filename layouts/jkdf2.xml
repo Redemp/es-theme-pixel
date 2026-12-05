@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Jedi Knight - Dark Forces 2</systemLabel>
+    <systemDescription>Jedi Knight - Dark Forces 2 - Ports - 1993</systemDescription>
+    <systemDescription240p>Jedi Knight - Dark Forces 2
+1993</systemDescription240p>
+    <systemRelease>1993</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>
