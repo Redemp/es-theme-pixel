@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelConsole>${themePath}/art/consoles/variants/CRT-wood.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/variants/CRT-wood.png</pixelLogo>
+  </variables>
+</theme>

@@ -1,0 +1,8 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelGameFont>${pixelFont}</pixelGameFont>
+    <pixelGameFontSize>0.05 / ${pixelFontScale}</pixelGameFontSize>
+    <pixelGameLineSpacing>1.666667</pixelGameLineSpacing>
+  </variables>
+</theme>

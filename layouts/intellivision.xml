@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>878787</themeColor>
+    <selectColor>ffffff</selectColor>
+    <select240pColor>515151</select240pColor>
+    <systemLabel>Mattel Intellivision</systemLabel>
+    <systemDescription>Mattel Electronics Intellivision. 1980. 16 colors at 159x96 pixels.</systemDescription>
+    <systemDescription240p>Mattel Intellivision
+1979</systemDescription240p>
+    <systemRelease>1980</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>878787</helpAccent>
+  </variables>
+</theme>

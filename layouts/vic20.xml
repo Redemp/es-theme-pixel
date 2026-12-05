@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>495564</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>VIC20</systemLabel>
+    <systemDescription>The Commodore VIC-20 released June 1980. It displays up to 176×184 pixels.</systemDescription>
+    <systemDescription240p>VIC20</systemDescription240p>
+    <systemRelease>1980</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,338 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 6,
+  "sampledFrames": 1414,
+  "beforeOverflowFrames": 27,
+  "afterOverflowFrames": 0,
+  "onlyRuntimeFileChanged": [
+    "views/video.xml"
+  ],
+  "allOtherVideoSettingsPreserved": true,
+  "previewFallbackChecks": [
+    {
+      "height": 240,
+      "states": [
+        {
+          "state": "still",
+          "previewIdentical": true
+        },
+        {
+          "state": "missing-art",
+          "previewIdentical": true
+        },
+        {
+          "state": "no-video",
+          "previewIdentical": true
+        }
+      ]
+    },
+    {
+      "height": 720,
+      "states": [
+        {
+          "state": "still",
+          "previewIdentical": true
+        },
+        {
+          "state": "missing-art",
+          "previewIdentical": true
+        },
+        {
+          "state": "no-video",
+          "previewIdentical": true
+        }
+      ]
+    },
+    {
+      "height": 1080,
+      "states": [
+        {
+          "state": "still",
+          "previewIdentical": true
+        },
+        {
+          "state": "missing-art",
+          "previewIdentical": true
+        },
+        {
+          "state": "no-video",
+          "previewIdentical": true
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r5-before-240",
+      "stage": "before",
+      "resolution": [
+        320,
+        240
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "playingFrames": 31,
+          "overflowFrames": 2,
+          "worst": {
+            "frame": "standard-030.ppm",
+            "pixels": 1489
+          }
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "playingFrames": 31,
+          "overflowFrames": 2,
+          "worst": {
+            "frame": "wide-030.ppm",
+            "pixels": 166
+          }
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "playingFrames": 31,
+          "overflowFrames": 3,
+          "worst": {
+            "frame": "portrait-030.ppm",
+            "pixels": 304
+          }
+        },
+        {
+          "clip": "restart",
+          "samples": 60,
+          "playingFrames": 31,
+          "overflowFrames": 3,
+          "worst": {
+            "frame": "restart-030.ppm",
+            "pixels": 1628
+          }
+        }
+      ]
+    },
+    {
+      "case": "pixel-r5-before-720",
+      "stage": "before",
+      "resolution": [
+        1280,
+        720
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "playingFrames": 32,
+          "overflowFrames": 3,
+          "worst": {
+            "frame": "standard-029.ppm",
+            "pixels": 1826
+          }
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 2,
+          "worst": {
+            "frame": "wide-031.ppm",
+            "pixels": 133
+          }
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "playingFrames": 32,
+          "overflowFrames": 3,
+          "worst": {
+            "frame": "portrait-029.ppm",
+            "pixels": 358
+          }
+        },
+        {
+          "clip": "restart",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 3,
+          "worst": {
+            "frame": "restart-031.ppm",
+            "pixels": 1864
+          }
+        }
+      ]
+    },
+    {
+      "case": "pixel-r5-before-1080",
+      "stage": "before",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "playingFrames": 32,
+          "overflowFrames": 4,
+          "worst": {
+            "frame": "standard-030.ppm",
+            "pixels": 712
+          }
+        },
+        {
+          "clip": "wide",
+          "samples": 59,
+          "playingFrames": 30,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "playingFrames": 28,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "restart",
+          "samples": 45,
+          "playingFrames": 16,
+          "overflowFrames": 2,
+          "worst": {
+            "frame": "restart-029.ppm",
+            "pixels": 1914
+          }
+        }
+      ]
+    },
+    {
+      "case": "pixel-r5-after-240",
+      "stage": "after",
+      "resolution": [
+        320,
+        240
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "wide",
+          "samples": 58,
+          "playingFrames": 28,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "restart",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 0,
+          "worst": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r5-after-720",
+      "stage": "after",
+      "resolution": [
+        1280,
+        720
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "playingFrames": 30,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "playingFrames": 31,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "playingFrames": 29,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "restart",
+          "samples": 60,
+          "playingFrames": 29,
+          "overflowFrames": 0,
+          "worst": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r5-after-1080",
+      "stage": "after",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "cleanExit": true,
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 58,
+          "playingFrames": 29,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "playingFrames": 29,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "portrait",
+          "samples": 54,
+          "playingFrames": 31,
+          "overflowFrames": 0,
+          "worst": null
+        },
+        {
+          "clip": "restart",
+          "samples": 60,
+          "playingFrames": 28,
+          "overflowFrames": 0,
+          "worst": null
+        }
+      ]
+    }
+  ],
+  "cause": "The default bump animation exceeds scale 1 during video startup. effect=none retains the fitted dimensions and crossfade at every resolution."
+}

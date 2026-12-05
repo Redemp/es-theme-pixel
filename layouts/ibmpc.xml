@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4a47c4</themeColor>
+    <selectColor>bc14ff</selectColor>
+    <select240pColor>3C0651</select240pColor>
+    <systemLabel>IBMPC</systemLabel>
+    <systemDescription>Microsoft Disk Operating System. 1980-1995.</systemDescription>
+    <systemDescription240p>IBMPC</systemDescription240p>
+    <systemRelease>1980</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C4</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>a33a3a</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>PlayStation</systemLabel>
+    <systemDescription>Sony Playstation. 1994. 24-bit color at 640x480 pixels.</systemDescription>
+    <systemDescription240p>PlayStation
+1994</systemDescription240p>
+    <systemRelease>1994</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>A38080</helpAccent>
+  </variables>
+</theme>

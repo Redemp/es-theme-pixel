@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelConsole>${themePath}/art/consoles/variants/CRT-broadcast.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/variants/CRT-broadcast.png</pixelLogo>
+  </variables>
+</theme>

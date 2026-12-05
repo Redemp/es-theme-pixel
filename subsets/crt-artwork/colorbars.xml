@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelConsole>${themePath}/art/consoles/variants/CRT-colorbars.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/variants/CRT-colorbars.png</pixelLogo>
+  </variables>
+</theme>

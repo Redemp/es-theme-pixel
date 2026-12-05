@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>3443ff</themeColor>
+    <selectColor>3485ff</selectColor>
+    <select240pColor>102A51</select240pColor>
+    <systemLabel>MPLAYER</systemLabel>
+    <systemDescription>MPLAYER</systemDescription>
+    <systemDescription240p>MPLAYER</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080FF</helpAccent>
+  </variables>
+</theme>

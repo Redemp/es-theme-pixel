@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ECD04C</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Capcom CPS II</systemLabel>
+    <systemDescription>The CP System II released September 10, 1993. It displays up to 384×224 pixels.</systemDescription>
+    <systemDescription240p>Capcom CPS II</systemDescription240p>
+    <systemRelease>1993</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>ECD080</helpAccent>
+  </variables>
+</theme>

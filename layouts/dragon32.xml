@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffe0bb</themeColor>
+    <selectColor>b6e11d</selectColor>
+    <select240pColor>3A4809</select240pColor>
+    <systemLabel>DRAGON32</systemLabel>
+    <systemDescription>Dragon32/64. Released in 1982. Similar to TRS-80 CoCo.</systemDescription>
+    <systemDescription240p>DRAGON32</systemDescription240p>
+    <systemRelease>1982</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFE0BB</helpAccent>
+  </variables>
+</theme>

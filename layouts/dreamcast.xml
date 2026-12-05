@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>c0c0c0</themeColor>
+    <selectColor>f2873f</selectColor>
+    <select240pColor>4D2B14</select240pColor>
+    <systemLabel>Dreamcast</systemLabel>
+    <systemDescription>Sega Dreamcast. 1998. 24-bit color @ 640x480 pixels.</systemDescription>
+    <systemDescription240p>Dreamcast
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>C0C0C0</helpAccent>
+  </variables>
+</theme>

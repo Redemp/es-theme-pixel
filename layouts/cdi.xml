@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>797b78</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>CD-i</systemLabel>
+    <systemDescription>The Philips CD-i released December 3, 1991. It displays up to 768x560 pixels.</systemDescription>
+    <systemDescription240p>CD-i
+1990</systemDescription240p>
+    <systemRelease>1991</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

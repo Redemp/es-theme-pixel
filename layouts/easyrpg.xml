@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8f6250</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>EasyRPG</systemLabel>
+    <systemDescription>EasyRPG engine released in 2007 to create RPG games.</systemDescription>
+    <systemDescription240p>EasyRPG
+2000</systemDescription240p>
+    <systemRelease>2007</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8F8080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,115 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="detailed,video">
+    <image name="background" extra="true">
+      <path>${themePath}/art/background/background.png</path>
+      <size>1 1</size>
+      <color>${themeColor}</color>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>0</zIndex>
+    </image>
+    <image name="Border Overlay" extra="true">
+      <path>${themePath}/art/background/border.png</path>
+      <size>1 1</size>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>10</zIndex>
+    </image>
+    <text name="logoText">
+      <pos>0.274 0.114</pos>
+      <size>0.43 0.13</size>
+      <origin>0.5 0.5</origin>
+      <fontSize>0.03</fontSize>
+    </text>
+    <image name="logo">
+      <pos>0.274 0.114</pos>
+      <maxSize>0.43 0.13</maxSize>
+      <origin>0.5 0.5</origin>
+      <zIndex>20</zIndex>
+    </image>
+    <textlist name="gamelist">
+      <pos>0.045 0.258</pos>
+      <size>0.47 0.62</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>0.033</fontSize>
+      <alignment>left</alignment>
+      <primaryColor>FFFFFF</primaryColor>
+      <secondaryColor>BBBBBB</secondaryColor>
+      <selectedColor>${select240pColor}</selectedColor>
+      <selectorColor>FFFFFF</selectorColor>
+      <selectorHeight>0.055</selectorHeight>
+      <selectorOffsetY>0</selectorOffsetY>
+      <lineSpacing>1.5</lineSpacing>
+      <horizontalMargin>0.01</horizontalMargin>
+      <scrollSound />
+    </textlist>
+    <image name="md_image">
+      <linearSmooth>false</linearSmooth>
+      <default>${themePath}/art/consoles/_default.png</default>
+      <default>${pixelConsole}</default>
+      <pos>0.766 0.32</pos>
+      <maxSize>0.36 0.47</maxSize>
+      <origin>0.5 0.5</origin>
+      <zIndex>20</zIndex>
+    </image>
+    <image name="Bottom Console Image" extra="true">
+      <path>${themePath}/art/consoles/_default.png</path>
+      <path>${pixelConsole}</path>
+      <pos>0.902 0.78</pos>
+      <maxSize>0.13 0.2</maxSize>
+      <origin>0.5 0.5</origin>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>20</zIndex>
+    </image>
+    <text name="System_Desc" extra="true">
+      <text>${systemDescription}</text>
+      <pos>0.57 0.675</pos>
+      <size>0.26 0.2</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>0.025</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <zIndex>20</zIndex>
+    </text>
+    <text name="md_description">
+      <visible>false</visible>
+    </text>
+  </view>
+  <view name="detailed,video">
+    <control name="System_Desc,Bottom Console Image,pixel-release-year">
+      <visible>!(!empty({game:desc}) || !empty({game:genre}) || !empty({game:players}) || !empty({game:developer}) || !empty({game:publisher}) || !empty({game:releaseyear}) || {game:rating} &gt; 0)</visible>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </control>
+    <text name="pixel-game-details" extra="true">
+      <text>trim(trim(!empty({game:desc}) ? {game:desc} : "") + "
+" + trim(!empty({game:genre}) ? translate("GENRE") + ": " + {game:genre} : "") + "
+" + trim(!empty({game:players}) ? translate("PLAYERS") + ": " + {game:players} : "") + "
+" + trim(!empty({game:developer}) ? translate("DEVELOPER") + ": " + {game:developer} : "") + "
+" + trim(!empty({game:publisher}) ? translate("PUBLISHER") + ": " + {game:publisher} : "") + "
+" + trim(!empty({game:releaseyear}) ? translate("RELEASE YEAR") + ": " + {game:releaseyear} : "") + "
+" + trim({game:rating} &gt; 0 ? translate("RATING") + ": " + tointeger({game:rating} * 100) + "%" : ""))</text>
+      <visible>!empty({game:desc}) || !empty({game:genre}) || !empty({game:players}) || !empty({game:developer}) || !empty({game:publisher}) || !empty({game:releaseyear}) || {game:rating} &gt; 0</visible>
+      <pos>0.569 0.677</pos>
+      <size>0.38 0.204</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>0.025</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <multiLine>true</multiLine>
+      <emptyTextDefaults>false</emptyTextDefaults>
+      <lineSpacing>1</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <zIndex>30</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+  </view>
+</theme>

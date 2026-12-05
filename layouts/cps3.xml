@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ECD04C</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Capcom CPS III</systemLabel>
+    <systemDescription>The CP System III released November 11, 1996. It displays up to 496×224 pixels.</systemDescription>
+    <systemDescription240p>Capcom CPS III</systemDescription240p>
+    <systemRelease>1996</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>ECD080</helpAccent>
+  </variables>
+</theme>

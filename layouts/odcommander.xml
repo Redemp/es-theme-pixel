@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>OD-Commander</systemLabel>
+    <systemDescription>OD-Commander - Ports - 2022</systemDescription>
+    <systemDescription240p>OD-Commander
+2022</systemDescription240p>
+    <systemRelease>2022</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

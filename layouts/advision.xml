@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>957e74</themeColor>
+    <selectColor>43B407</selectColor>
+    <select240pColor>153902</select240pColor>
+    <systemLabel>Adventure Vision</systemLabel>
+    <systemDescription>Adventure Vision - Entex - 1982</systemDescription>
+    <systemDescription240p>Adventure Vision
+1982</systemDescription240p>
+    <systemRelease>1982</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>958080</helpAccent>
+  </variables>
+</theme>

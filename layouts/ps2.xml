@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>018a98</themeColor>
+    <selectColor>08D7E5</selectColor>
+    <select240pColor>024449</select240pColor>
+    <systemLabel>PlayStation 2</systemLabel>
+    <systemDescription>Sony Playstation 2. 2000. Variable resolutions up to 1080p.</systemDescription>
+    <systemDescription240p>PlayStation 2
+2000</systemDescription240p>
+    <systemRelease>2000</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808A98</helpAccent>
+  </variables>
+</theme>

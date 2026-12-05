@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>FFBC00</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Solarus</systemLabel>
+    <systemDescription>The Solarus engine released April 6, 2021 and was designed with cult 2D action-RPG classics in mind.</systemDescription>
+    <systemDescription240p>Solarus
+2011</systemDescription240p>
+    <systemRelease>2021</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>FFBC80</helpAccent>
+  </variables>
+</theme>

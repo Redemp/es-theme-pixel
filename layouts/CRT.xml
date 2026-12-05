@@ -1,0 +1,17 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>245A78</themeColor>
+    <selectColor>74D5E8</selectColor>
+    <select240pColor>25444A</select240pColor>
+    <helpAccent>84D5E8</helpAccent>
+    <systemLabel>CRT</systemLabel>
+    <systemDescription>CRT display tools</systemDescription>
+    <systemDescription240p>CRT display tools</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <pixelConsole>${themePath}/art/consoles/variants/CRT-twin.png</pixelConsole>
+    <pixelLogo>${themePath}/art/logos/variants/CRT-twin.png</pixelLogo>
+  </variables>
+  <include>${themePath}/subsets/crt-artwork.xml</include>
+</theme>

@@ -1,0 +1,25 @@
+<theme><formatVersion>7</formatVersion>
+  <view name="system,basic,detailed,video,grid">
+    <helpsystem name="help"><pos>0.025 0.955</pos><origin>0 0.5</origin><fontPath>:/ubuntu_condensed.ttf</fontPath><fontSize>0.026</fontSize><textColor>FFFFFF</textColor><iconColor>FFFFFF</iconColor></helpsystem>
+    <image name="logo"><path>${pixelLogo}</path><linearSmooth>false</linearSmooth></image>
+    <text name="logoText"><fontPath>${pixelFont}</fontPath><fontSize>0.045</fontSize><color>FFFFFF</color><alignment>center</alignment><autoScroll>horizontal</autoScroll></text>
+  </view>
+  <view name="screen">
+    <text name="clock"><fontPath>${pixelFont}</fontPath><fontSize>0.024</fontSize><pos>0.025 0.04</pos><size>0.2 0.035</size><origin>0 0</origin><alignment>left</alignment><color>FFFFFF</color></text>
+    <networkIcon name="pixel-network" extra="true"><pos>0.95 0.04</pos><size>0.025 0.03</size><path>${themePath}/art/icons/240p-wifi.svg</path><networkIcon>${themePath}/art/icons/240p-wifi.svg</networkIcon><color>FFFFFF</color><visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible><zIndex>900</zIndex></networkIcon>
+  </view>
+  <view name="menu">
+    <menuText name="menutitle"><fontPath>${pixelFont}</fontPath><fontSize>0.032</fontSize><color>FFFFFF</color></menuText>
+    <menuText name="menutext"><fontPath>${pixelFont}</fontPath><fontSize>0.025</fontSize><color>FFFFFF</color><selectorColor>666666</selectorColor><separatorColor>777777</separatorColor><selectedColor>FFFFFF</selectedColor></menuText>
+    <menuTextSmall name="menutextsmall"><fontPath>${pixelFont}</fontPath><fontSize>0.023</fontSize><color>FFFFFF</color></menuTextSmall>
+    <menuText name="menufooter"><fontPath>${pixelFont}</fontPath><fontSize>0.018</fontSize><color>CCCCCC</color></menuText>
+    <menuGroup name="menugroup"><fontPath>${pixelFont}</fontPath><fontSize>0.021</fontSize><color>FFFFFF</color><separatorColor>999999</separatorColor></menuGroup>
+    <menuBackground name="menubg"><color>242424</color></menuBackground>
+  </view>
+  <view name="basic,detailed,video,grid">
+    <image name="md_marquee,md_thumbnail,md_fanart,md_flag,md_manual,md_nomanual,md_savestate,md_nosavestate,md_cheevos,md_notcheevos,md_kidgame,md_notkidgame,md_hidden"><visible>false</visible></image>
+    <text name="md_lbl_rating,md_lbl_releasedate,md_lbl_developer,md_lbl_publisher,md_lbl_genre,md_lbl_players,md_lbl_lastplayed,md_lbl_playcount,md_name,md_developer,md_publisher,md_genre,md_players,md_playcount,md_gametime"><visible>false</visible></text>
+    <rating name="md_rating"><visible>false</visible></rating>
+    <datetime name="md_releasedate,md_lastplayed"><visible>false</visible></datetime>
+  </view>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>C51414</themeColor>
+    <selectColor>C51414</selectColor>
+    <select240pColor>3F0606</select240pColor>
+    <systemLabel>Atari 7800</systemLabel>
+    <systemDescription>Atari 7800. 1986. 24 colors @ 320x240 pixels.</systemDescription>
+    <systemDescription240p>Atari 7800
+1986</systemDescription240p>
+    <systemRelease>1986</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>C58080</helpAccent>
+  </variables>
+</theme>

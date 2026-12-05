@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8B2DB4</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Arduboy</systemLabel>
+    <systemDescription>The Arduboy released 2015. It displays 128x64 pixels.</systemDescription>
+    <systemDescription240p>Arduboy
+2015</systemDescription240p>
+    <systemRelease>2015</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8B80B4</helpAccent>
+  </variables>
+</theme>

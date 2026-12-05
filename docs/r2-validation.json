@@ -1,0 +1,197 @@
+{
+  "passed": true,
+  "errors": [],
+  "carbonCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+  "carbonLogoIds": 475,
+  "carbonConsoleNames": 365,
+  "missingCarbonLogoIds": [],
+  "missingCarbonConsoleIds": [],
+  "pixelThemeIds": 546,
+  "nativeCases": 26,
+  "nativeCaptures": 78,
+  "aliasChecks": 11,
+  "records": [
+    {
+      "case": "pixel-r2-240-apple2e",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "apple2e"
+    },
+    {
+      "case": "pixel-r2-720-apple2e",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "apple2e"
+    },
+    {
+      "case": "pixel-r2-240-lutris",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "lutris"
+    },
+    {
+      "case": "pixel-r2-720-lutris",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "lutris"
+    },
+    {
+      "case": "pixel-r2-240-neogeomini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "neogeomini"
+    },
+    {
+      "case": "pixel-r2-720-neogeomini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "neogeomini"
+    },
+    {
+      "case": "pixel-r2-240-neogeox",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "neogeox"
+    },
+    {
+      "case": "pixel-r2-720-neogeox",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "neogeox"
+    },
+    {
+      "case": "pixel-r2-240-nesmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "nesmini"
+    },
+    {
+      "case": "pixel-r2-720-nesmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "nesmini"
+    },
+    {
+      "case": "pixel-r2-240-pce-gt",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "pce-gt"
+    },
+    {
+      "case": "pixel-r2-720-pce-gt",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "pce-gt"
+    },
+    {
+      "case": "pixel-r2-240-pos",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "pos"
+    },
+    {
+      "case": "pixel-r2-720-pos",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "pos"
+    },
+    {
+      "case": "pixel-r2-240-psxmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "psxmini"
+    },
+    {
+      "case": "pixel-r2-720-psxmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "psxmini"
+    },
+    {
+      "case": "pixel-r2-240-retroachievements",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "retroachievements"
+    },
+    {
+      "case": "pixel-r2-720-retroachievements",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "retroachievements"
+    },
+    {
+      "case": "pixel-r2-240-snescd",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "snescd"
+    },
+    {
+      "case": "pixel-r2-720-snescd",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "snescd"
+    },
+    {
+      "case": "pixel-r2-240-snesmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "snesmini"
+    },
+    {
+      "case": "pixel-r2-720-snesmini",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "snesmini"
+    },
+    {
+      "case": "pixel-r2-240-windows",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "windows"
+    },
+    {
+      "case": "pixel-r2-720-windows",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "windows"
+    },
+    {
+      "case": "pixel-r2-240-uzebox",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "uzebox"
+    },
+    {
+      "case": "pixel-r2-720-uzebox",
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "selectedSystem": "uzebox"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelCompactAutoScale>1.0</pixelCompactAutoScale>
+    <pixelCompactAutoScale if="min(${screen.width}, ${screen.height}) &lt; 720">1.31</pixelCompactAutoScale>
+    <pixelCompactAutoScale if="min(${screen.width}, ${screen.height}) &lt; 320">1.5</pixelCompactAutoScale>
+    <pixelFontSetting>${settings.FontScale}</pixelFontSetting>
+    <pixelFontScale>${pixelCompactAutoScale}</pixelFontScale>
+    <pixelFontScale if="${pixelFontSetting} &gt;= '0' &amp;&amp; ${pixelFontSetting} &lt; '4'">${pixelFontSetting} * 1.0</pixelFontScale>
+    <pixelFontScale if="${pixelFontScale} &lt;= 0 || ${pixelFontScale} &gt;= 4">${pixelCompactAutoScale}</pixelFontScale>
+    <pixelMenuSetting>${settings.MenuFontScale}</pixelMenuSetting>
+    <pixelMenuScale>${pixelCompactAutoScale}</pixelMenuScale>
+    <pixelMenuScale if="${pixelMenuSetting} &gt;= '0' &amp;&amp; ${pixelMenuSetting} &lt; '4'">${pixelMenuSetting} * 1.0</pixelMenuScale>
+    <pixelMenuScale if="${pixelMenuScale} &lt;= 0 || ${pixelMenuScale} &gt;= 4">${pixelCompactAutoScale}</pixelMenuScale>
+    <pixelFontScale13000>0.054167 / ${pixelFontScale}</pixelFontScale13000>
+    <pixelFontScale12000>0.05 / ${pixelFontScale}</pixelFontScale12000>
+    <pixelFontScale11000>0.045833 / ${pixelFontScale}</pixelFontScale11000>
+    <pixelMenuScale15024>0.0626 / ${pixelMenuScale}</pixelMenuScale15024>
+    <pixelMenuScale16000>0.066667 / ${pixelMenuScale}</pixelMenuScale16000>
+    <pixelMenuScale14000>0.058334 / ${pixelMenuScale}</pixelMenuScale14000>
+    <pixelMenuScale12000>0.05 / ${pixelMenuScale}</pixelMenuScale12000>
+  </variables>
+  <variables>
+    <pixelGameFont>${themePath}/art/fonts/PixelOperator.ttf</pixelGameFont>
+    <pixelGameFontSize>0.06875 / ${pixelFontScale}</pixelGameFontSize>
+    <pixelGameLineSpacing>1.25</pixelGameLineSpacing>
+  </variables>
+  <subset name="240pgamefont" displayName="240p Game Font">
+    <include name="operator" displayName="C: Pixel Operator">./subsets/240p-game-font/operator.xml</include>
+    <include name="readable" displayName="A: Ubuntu Condensed">./subsets/240p-game-font/readable.xml</include>
+    <include name="pixelate" displayName="B: SF Pixelate">./subsets/240p-game-font/pixelate.xml</include>
+    <include name="operatorbold" displayName="D: Pixel Op. Bold">./subsets/240p-game-font/operatorbold.xml</include>
+  </subset>
+  <view name="system,basic,detailed,video,grid">
+    <helpsystem name="help">
+      <pos>0.025 0.954167</pos>
+      <origin>0 0.5</origin>
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelFontScale13000}</fontSize>
+      <textColor>FFFFFF</textColor>
+      <iconColor>FFFFFF</iconColor>
+      <iconStart>./art/buttons/240p-help-start.svg</iconStart>
+      <iconSelect>./art/buttons/240p-help-select.svg</iconSelect>
+      <iconA>./art/buttons/240p-help-a.svg</iconA>
+      <iconB>./art/buttons/240p-help-b.svg</iconB>
+      <iconX>./art/buttons/240p-help-x.svg</iconX>
+      <iconY>./art/buttons/240p-help-y.svg</iconY>
+      <iconA ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-circle.svg</iconA>
+      <iconB ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-cross.svg</iconB>
+      <iconX ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-triangle.svg</iconX>
+      <iconY ifSubset="helpsystem:psxbuttons">./art/buttons/240p-help-square.svg</iconY>
+      <iconUpDown>./art/buttons/240p-help-dpad-updown.svg</iconUpDown>
+      <iconLeftRight>./art/buttons/240p-help-dpad-leftright.svg</iconLeftRight>
+      <iconUpDownLeftRight>./art/buttons/240p-help-dpad-all.svg</iconUpDownLeftRight>
+    </helpsystem>
+  </view>
+  <view name="screen">
+    <text name="clock">
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <pos>0.025 0.0125</pos>
+      <size>0.25 0.058333</size>
+    </text>
+    <networkIcon name="pixel-network">
+      <pos>0.93125 0.020833</pos>
+      <size>0.04375 0.058333</size>
+    </networkIcon>
+  </view>
+  <view name="system">
+    <image name="pixel-bottom-fill" extra="true">
+      <path>./art/background/systemback.png</path>
+      <pos>0 0</pos>
+      <origin>0 0</origin>
+      <size>1 1</size>
+      <clipRect>0 0.882352941 1 0.117647059</clipRect>
+      <color>${themeColor}</color>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>1</zIndex>
+    </image>
+    <helpsystem name="help">
+      <fontSize>${pixelFontScale12000}</fontSize>
+    </helpsystem>
+    <carousel name="systemcarousel">
+      <logoSize>0.47 0.18</logoSize>
+      <logoScale>1.05</logoScale>
+      <maxLogoCount>2</maxLogoCount>
+    </carousel>
+    <image name="console_overlay">
+      <maxSize>0.48 0.45</maxSize>
+      <pos>0.5 0.31</pos>
+    </image>
+    <text name="systemInfo">
+      <pos>0.025 0.875</pos>
+      <size>0.95 0.05</size>
+      <fontSize>${pixelFontScale12000}</fontSize>
+    </text>
+    <text name="pixel-system-name" extra="static">
+      <text>{system:fullName}</text>
+      <pos>0.025 0.816667</pos>
+      <size>0.95 0.058333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <multiLine>false</multiLine>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <zIndex>60</zIndex>
+    </text>
+  </view>
+  <view name="basic">
+    <image name="Border Overlay">
+      <path>./art/background/240p-basic.svg</path>
+    </image>
+    <image name="logo">
+      <pos>0.5 0.095833</pos>
+      <maxSize>0.9 0.15</maxSize>
+    </image>
+    <textlist name="gamelist">
+      <pos>0.0375 0.20</pos>
+      <size>0.925 0.675</size>
+      <fontPath>${pixelGameFont}</fontPath>
+      <fontSize>${pixelGameFontSize}</fontSize>
+      <lineSpacing>${pixelGameLineSpacing}</lineSpacing>
+      <selectorHeight>0.083333</selectorHeight>
+      <selectedColor>${select240pColor}</selectedColor>
+      <horizontalMargin>0.0125</horizontalMargin>
+    </textlist>
+  </view>
+  <view name="detailed,video">
+    <image name="Border Overlay">
+      <path>./art/background/240p-detailed.svg</path>
+    </image>
+    <text name="logoText">
+      <pos>0.265625 0.170833</pos>
+      <size>0.4625 0.133333</size>
+      <origin>0.5 0.5</origin>
+      <fontSize>${pixelFontScale11000}</fontSize>
+    </text>
+    <image name="logo">
+      <pos>0.265625 0.170833</pos>
+      <maxSize>0.4625 0.133333</maxSize>
+    </image>
+    <textlist name="gamelist">
+      <pos>0.0375 0.275</pos>
+      <size>0.45625 0.60</size>
+      <fontPath>${pixelGameFont}</fontPath>
+      <fontSize>${pixelGameFontSize}</fontSize>
+      <lineSpacing>${pixelGameLineSpacing}</lineSpacing>
+      <selectorHeight>0.083333</selectorHeight>
+      <selectedColor>${select240pColor}</selectedColor>
+      <horizontalMargin>0.0125</horizontalMargin>
+    </textlist>
+    <image name="md_image">
+      <pos>0.7625 0.325</pos>
+      <maxSize>0.4 0.408333</maxSize>
+    </image>
+    <video name="md_video">
+      <pos>0.7625 0.325</pos>
+      <maxSize>0.4 0.408333</maxSize>
+      <clipRect>0.559375 0.116666667 0.40625 0.416666667</clipRect>
+    </video>
+    <text name="System_Desc">
+      <text>${systemLabel}</text>
+      <pos>0.5625 0.604167</pos>
+      <size>0.4 0.166667</size>
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <alignment>left</alignment>
+      <lineSpacing>1</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+    </text>
+    <text name="pixel-release-year" extra="true">
+      <text>${systemRelease}</text>
+      <pos>0.5625 0.8125</pos>
+      <size>0.19 0.058333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <color>FFFFFF</color>
+      <zIndex>30</zIndex>
+    </text>
+    <image name="Bottom Console Image">
+      <pos>0.903125 0.820833</pos>
+      <maxSize>0.125 0.10</maxSize>
+    </image>
+  </view>
+  <view name="grid">
+    <image name="Border Overlay">
+      <path>./art/background/240p-grid.svg</path>
+    </image>
+    <image name="logo">
+      <pos>0.5 0.095833</pos>
+      <maxSize>0.9 0.15</maxSize>
+    </image>
+    <imagegrid name="gamegrid">
+      <pos>0.0375 0.20</pos>
+      <size>0.925 0.60</size>
+      <autoLayout>3 2</autoLayout>
+      <margin>0.0125 0.016667</margin>
+    </imagegrid>
+    <text name="md_name">
+      <pos>0.0375 0.816667</pos>
+      <size>0.925 0.075</size>
+      <fontPath>${pixelGameFont}</fontPath>
+      <fontSize>${pixelGameFontSize}</fontSize>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+    </text>
+  </view>
+  <view name="video">
+    <image name="pixel-video-fallback">
+      <pos>0.7625 0.325</pos>
+      <maxSize>0.4 0.408333</maxSize>
+    </image>
+  </view>
+  <view name="system" ifSubset="systemview:vertical">
+    <carousel name="systemcarousel">
+      <pos>0.035 0.12</pos>
+      <size>0.48 0.7</size>
+      <logoSize>0.44 0.14</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>5</maxLogoCount>
+    </carousel>
+    <image name="console_overlay">
+      <pos>0.75 0.43</pos>
+      <maxSize>0.44 0.55</maxSize>
+    </image>
+  </view>
+  <view name="system" ifSubset="systemview:wheel">
+    <carousel name="systemcarousel">
+      <pos>0.035 0.12</pos>
+      <size>0.48 0.7</size>
+      <logoSize>0.44 0.14</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>5</maxLogoCount>
+    </carousel>
+    <image name="console_overlay">
+      <pos>0.75 0.43</pos>
+      <maxSize>0.44 0.55</maxSize>
+    </image>
+  </view>
+  <view name="system" ifSubset="systemview:textlist">
+    <carousel name="systemcarousel">
+      <pos>0.035 0.12</pos>
+      <size>0.48 0.7</size>
+      <logoSize>0.44 0.14</logoSize>
+      <logoScale>1.1</logoScale>
+      <maxLogoCount>5</maxLogoCount>
+    </carousel>
+    <image name="console_overlay">
+      <pos>0.75 0.43</pos>
+      <maxSize>0.44 0.55</maxSize>
+    </image>
+  </view>
+  <view name="system" ifSubset="systemview:grid">
+    <imagegrid name="imagegrid">
+      <pos>0.025 0.1125</pos>
+      <size>0.95 0.675</size>
+      <autoLayout>2 1</autoLayout>
+      <margin>0.025 0.025</margin>
+      <padding>0.0125 0.0125</padding>
+    </imagegrid>
+  </view>
+  <view name="system" ifSubset="systemview:horizontal">
+    <image name="system_front">
+      <pos>-0.125 0.083333333</pos>
+      <size>1.25 0.9</size>
+    </image>
+    <carousel name="systemcarousel">
+      <pos>0 0.65</pos>
+      <size>1 0.18</size>
+    </carousel>
+    <text name="systemInfo">
+      <pos>0.025 0.8875</pos>
+    </text>
+    <text name="pixel-system-name">
+      <pos>0.025 0.55</pos>
+    </text>
+  </view>
+  <view name="system" ifSubset="systemview:textlist">
+    <textlist name="textlist">
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <lineSpacing>1.45</lineSpacing>
+      <selectorHeight>0.0875</selectorHeight>
+      <itemTemplate>
+        <text name="name">
+          <text>{system:fullName}</text>
+          <fontPath>${pixelFont}</fontPath>
+          <fontSize>${pixelFontScale12000}</fontSize>
+          <color>FFFFFF</color>
+          <multiLine>false</multiLine>
+          <autoScroll>horizontal</autoScroll>
+          <size>0.95 1</size>
+          <pos>0.025 0</pos>
+          <verticalAlignment>center</verticalAlignment>
+        </text>
+      </itemTemplate>
+    </textlist>
+  </view>
+  <view name="menu">
+    <menuText name="menutitle">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelMenuScale15024}</fontSize>
+    </menuText>
+    <menuText name="menutext">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelMenuScale16000}</fontSize>
+    </menuText>
+    <menuTextSmall name="menutextsmall">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelMenuScale14000}</fontSize>
+    </menuTextSmall>
+    <menuText name="menufooter">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelMenuScale12000}</fontSize>
+    </menuText>
+    <menuGroup name="menugroup">
+      <fontPath>:/ubuntu_condensed.ttf</fontPath>
+      <fontSize>${pixelMenuScale14000}</fontSize>
+    </menuGroup>
+    <menuBackground name="menubg">
+      <path>./art/background/240p-menu.svg</path>
+      <fadePath>./art/background/240p-menu-fade.svg</fadePath>
+      <color>242424</color>
+      <cornerSize>16 16</cornerSize>
+    </menuBackground>
+  </view>
+  <view name="detailed,video">
+    <control name="System_Desc,Bottom Console Image,pixel-release-year">
+      <visible>!(!empty({game:desc}) || !empty({game:genre}) || !empty({game:players}) || !empty({game:developer}) || !empty({game:publisher}) || !empty({game:releaseyear}) || {game:rating} &gt; 0)</visible>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </control>
+    <text name="pixel-game-details" extra="true">
+      <text>trim(trim(!empty({game:desc}) ? {game:desc} : "") + "
+" + trim(!empty({game:genre}) ? translate("GENRE") + ": " + {game:genre} : "") + "
+" + trim(!empty({game:players}) ? translate("PLAYERS") + ": " + {game:players} : "") + "
+" + trim(!empty({game:developer}) ? translate("DEVELOPER") + ": " + {game:developer} : "") + "
+" + trim(!empty({game:publisher}) ? translate("PUBLISHER") + ": " + {game:publisher} : "") + "
+" + trim(!empty({game:releaseyear}) ? translate("RELEASE YEAR") + ": " + {game:releaseyear} : "") + "
+" + trim({game:rating} &gt; 0 ? translate("RATING") + ": " + tointeger({game:rating} * 100) + "%" : ""))</text>
+      <visible>!empty({game:desc}) || !empty({game:genre}) || !empty({game:players}) || !empty({game:developer}) || !empty({game:publisher}) || !empty({game:releaseyear}) || {game:rating} &gt; 0</visible>
+      <pos>0.5625 0.6125</pos>
+      <size>0.4 0.2625</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelFontScale12000}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <multiLine>true</multiLine>
+      <emptyTextDefaults>false</emptyTextDefaults>
+      <lineSpacing>1</lineSpacing>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <zIndex>30</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+  </view>
+</theme>

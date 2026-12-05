@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4a47c4</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Sharp X68000</systemLabel>
+    <systemDescription>The X68000 released March 1, 1987. It displays up to 1024×1024 pixels.</systemDescription>
+    <systemDescription240p>Sharp X68000
+1987</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C4</helpAccent>
+  </variables>
+</theme>

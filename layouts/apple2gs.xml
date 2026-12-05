@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffebb3</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Apple IIGS</systemLabel>
+    <systemDescription>The Apple IIGS released September 15, 1986. It displays up to 640×200 pixels.</systemDescription>
+    <systemDescription240p>Apple IIGS
+1986</systemDescription240p>
+    <systemRelease>1986</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFEBB3</helpAccent>
+  </variables>
+</theme>

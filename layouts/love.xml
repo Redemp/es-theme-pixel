@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>636363</themeColor>
+    <selectColor>B2D9F3</selectColor>
+    <select240pColor>38454D</select240pColor>
+    <systemLabel>LOVE</systemLabel>
+    <systemDescription>LOVE is an *awesome* framework you can use to make 2D games in Lua.</systemDescription>
+    <systemDescription240p>LOVE</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

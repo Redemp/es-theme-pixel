@@ -1,0 +1,8 @@
+<theme><formatVersion>7</formatVersion><view name="system">
+  <textlist name="textlist"><pos>0.035 0.12</pos><size>0.48 0.7</size><fontPath>${pixelFont}</fontPath><fontSize>0.025</fontSize><primaryColor>FFFFFF</primaryColor><selectedColor>FFFFFF</selectedColor><selectorColor>00000090</selectorColor><lineSpacing>1.4</lineSpacing><horizontalMargin>0.01</horizontalMargin>
+    <itemTemplate><text name="name"><text>{system:fullName}</text><fontPath>${pixelFont}</fontPath><fontSize>0.025</fontSize><color>FFFFFF</color><multiLine>false</multiLine><autoScroll>horizontal</autoScroll><size>0.95 1</size><pos>0.025 0</pos><verticalAlignment>center</verticalAlignment></text></itemTemplate>
+  </textlist>
+  <text name="logoText"><fontSize>0.025</fontSize><autoScroll>horizontal</autoScroll></text>
+  <image name="console_overlay"><pos>0.75 0.43</pos><maxSize>0.4 0.5</maxSize></image>
+  <image name="system_front"><visible>false</visible></image>
+</view></theme>

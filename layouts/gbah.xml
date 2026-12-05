@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8077e5</themeColor>
+    <selectColor>bc9fff</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>GBAH</systemLabel>
+    <systemDescription>GBAH</systemDescription>
+    <systemDescription240p>GBAH</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080E5</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Doom 3</systemLabel>
+    <systemDescription>Doom 3 - Ports - 2004</systemDescription>
+    <systemDescription240p>Doom 3
+2004</systemDescription240p>
+    <systemRelease>2004</systemRelease>
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

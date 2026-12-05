@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>b46ddf</themeColor>
+    <selectColor>A7ADFB</selectColor>
+    <select240pColor>353750</select240pColor>
+    <systemLabel>GBCH</systemLabel>
+    <systemDescription>GBCH</systemDescription>
+    <systemDescription240p>GBCH</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>B480DF</helpAccent>
+  </variables>
+</theme>

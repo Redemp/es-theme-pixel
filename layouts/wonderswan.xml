@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>6273B8</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>WonderSwan</systemLabel>
+    <systemDescription>Bandai Wonderswan. 1999. Monochrome at 224x144 pixels.</systemDescription>
+    <systemDescription240p>WonderSwan
+1999</systemDescription240p>
+    <systemRelease>1999</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B8</helpAccent>
+  </variables>
+</theme>

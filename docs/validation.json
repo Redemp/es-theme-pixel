@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "errors": [],
+  "originalAssetsVerified": 238,
+  "targetIds": 546,
+  "catalogEntries": 272,
+  "originalCatalogCoverage": 66,
+  "addedCatalogCoverage": 206,
+  "dedicatedNewIllustrations": 60,
+  "consoleStatuses": {
+    "dedicated Pixel artwork": 211,
+    "shared Pixel platform-family artwork": 169,
+    "shared Pixel arcade artwork": 69,
+    "new dedicated artwork": 60,
+    "shared Pixel collection artwork": 37
+  },
+  "logoStatuses": {
+    "existing Pixel logo": 231,
+    "Pixel typeface wordmark": 315
+  },
+  "matrixCases": 66,
+  "matrixCaptures": 455,
+  "coverageWalkIds": 546,
+  "statusMotionChecks": [
+    {
+      "view": "horizontal",
+      "frames": 10,
+      "clockAndNetworkStayedInPlace": true
+    },
+    {
+      "view": "vertical",
+      "frames": 10,
+      "clockAndNetworkStayedInPlace": true
+    }
+  ],
+  "expectedDiagnostic": "The deliberately unknown custom-system fixture has no layouts/unknownpixel.xml; shared defaults are exercised.",
+  "validationScope": "Native offscreen rendering and static asset checks; physical display testing remains to be done."
+}

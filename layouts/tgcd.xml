@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>f79226</themeColor>
+    <selectColor>d5e14d</selectColor>
+    <select240pColor>444818</select240pColor>
+    <systemLabel>TGCD</systemLabel>
+    <systemDescription>NEC Turbo Grafix CD. 1988. The first CD-based console system.</systemDescription>
+    <systemDescription240p>TGCD</systemDescription240p>
+    <systemRelease>1988</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>F79280</helpAccent>
+  </variables>
+</theme>

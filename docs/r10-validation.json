@@ -1,0 +1,753 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 77,
+  "captures": 176,
+  "defaultArtwork": "Twin TV",
+  "choices": [
+    "twin",
+    "beige",
+    "colorbars",
+    "broadcast",
+    "wood"
+  ],
+  "visibility": "Only while the CRT platform is selected",
+  "originalAssetsPreserved": 238,
+  "changedRuntimeFiles": [
+    "art/consoles/CRT.png",
+    "art/consoles/variants/CRT-beige.png",
+    "art/consoles/variants/CRT-broadcast.png",
+    "art/consoles/variants/CRT-colorbars.png",
+    "art/consoles/variants/CRT-twin.png",
+    "art/consoles/variants/CRT-wood.png",
+    "art/logos/CRT.png",
+    "art/logos/variants/CRT-beige.png",
+    "art/logos/variants/CRT-broadcast.png",
+    "art/logos/variants/CRT-colorbars.png",
+    "art/logos/variants/CRT-twin.png",
+    "art/logos/variants/CRT-wood.png",
+    "layouts/CRT.xml",
+    "subsets/crt-artwork.xml",
+    "subsets/crt-artwork/beige.xml",
+    "subsets/crt-artwork/broadcast.xml",
+    "subsets/crt-artwork/colorbars.xml",
+    "subsets/crt-artwork/twin.xml",
+    "subsets/crt-artwork/wood.xml",
+    "subsets/systemview/grid.xml",
+    "theme.xml",
+    "views/shared.xml"
+  ],
+  "pixelChecks": [
+    {
+      "check": "Approved artwork 240 twin system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 twin gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 beige system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 beige gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 colorbars system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 colorbars gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 broadcast system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 broadcast gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 wood system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 240 wood gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Other platform unchanged 240",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 twin system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 twin gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 beige system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 beige gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 colorbars system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 colorbars gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 broadcast system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 broadcast gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 wood system",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Approved artwork 720 wood gamelist",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Other platform unchanged 720",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Twin TV is the default",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Invalid saved choice falls back to Twin TV",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Per-platform grid override",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Absent platform ignores saved artwork",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Chooser hidden menu-absent",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Chooser hidden menu-other",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 240 beige",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 240 colorbars",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 240 broadcast",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 240 wood",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 240 twin",
+      "equal": true,
+      "expectedEqual": true
+    },
+    {
+      "check": "Menu applies 720 wood",
+      "equal": true,
+      "expectedEqual": true
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r10-menu-crt",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-menu-absent",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-grid-wood",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-beige-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-beige-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-beige-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-beige-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-beige-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-colorbars-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-colorbars-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-colorbars-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-colorbars-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-colorbars-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-broadcast-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-broadcast-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-broadcast-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-broadcast-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-broadcast-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-game-basic",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-game-video",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-twin-game-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-game-basic",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-game-video",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-wood-game-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-beige-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-beige-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-beige-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-beige-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-beige-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-colorbars-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-colorbars-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-colorbars-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-colorbars-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-colorbars-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-broadcast-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-broadcast-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-broadcast-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-broadcast-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-broadcast-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-horizontal",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-vertical",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-wheel",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-textlist",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-game-basic",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-game-video",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-twin-game-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-game-basic",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-game-video",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-wood-game-grid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-default",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-invalid",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-grid-override",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-grid-other",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-menu-other",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-grid-absent-default",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-grid-absent-saved",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-hd-menu-crt",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-240-other-unchanged",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-720-other-unchanged",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-live-240",
+      "captures": 15,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r10-live-720",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    }
+  ]
+}

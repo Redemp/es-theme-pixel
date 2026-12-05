@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>957e74</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Arcadia 2001</systemLabel>
+    <systemDescription>The Arcadia 2001 released May 1982. It displays up to 208x108 pixels.</systemDescription>
+    <systemDescription240p>Arcadia 2001
+1982</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>958080</helpAccent>
+  </variables>
+</theme>

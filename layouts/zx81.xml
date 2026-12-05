@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffffff</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>ZX81</systemLabel>
+    <systemDescription>The ZX81 released March 5, 1981. It displays up to 256x192 pixels.</systemDescription>
+    <systemDescription240p>ZX81
+1981</systemDescription240p>
+    <systemRelease>1981</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFFFFF</helpAccent>
+  </variables>
+</theme>

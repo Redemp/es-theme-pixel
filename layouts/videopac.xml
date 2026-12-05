@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>d3cdaa</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>VIDEOPAC</systemLabel>
+    <systemDescription>Phillips Videopac. 1978. 16 colors at 160x200.</systemDescription>
+    <systemDescription240p>VIDEOPAC</systemDescription240p>
+    <systemRelease>1978</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>D3CDAA</helpAccent>
+  </variables>
+</theme>

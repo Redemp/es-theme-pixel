@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>828282</themeColor>
+    <selectColor>dc3133</selectColor>
+    <select240pColor>460F10</select240pColor>
+    <systemLabel>Amstrad CPC</systemLabel>
+    <systemDescription>Amstrad CPC. Released in 1984. Cassette or 3 inch Disk storage.</systemDescription>
+    <systemDescription240p>Amstrad CPC
+1984</systemDescription240p>
+    <systemRelease>1984</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>828282</helpAccent>
+  </variables>
+</theme>

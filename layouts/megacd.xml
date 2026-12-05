@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>46729c</themeColor>
+    <selectColor>b1a772</selectColor>
+    <select240pColor>383524</select240pColor>
+    <systemLabel>Mega CD</systemLabel>
+    <systemDescription>Sega Mega-CD. 1991. Megadrive add-on enabling CD media.</systemDescription>
+    <systemDescription240p>Mega CD
+1991</systemDescription240p>
+    <systemRelease>1991</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80809C</helpAccent>
+  </variables>
+</theme>

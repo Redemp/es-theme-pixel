@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>ZX Spectrum</systemLabel>
+    <systemDescription>ZX Spectrum - Sinclair - 1982</systemDescription>
+    <systemDescription240p>ZX Spectrum
+1982</systemDescription240p>
+    <systemRelease>1982</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

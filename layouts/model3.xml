@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>2b98e1</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Model 3</systemLabel>
+    <systemDescription>The Sega Model 3 released January 1, 1996. It displays up to 496×384 pixels.</systemDescription>
+    <systemDescription240p>Model 3
+1996</systemDescription240p>
+    <systemRelease>1996</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8098E1</helpAccent>
+  </variables>
+</theme>

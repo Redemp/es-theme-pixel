@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ff0000</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>NESH</systemLabel>
+    <systemDescription>NESH</systemDescription>
+    <systemDescription240p>NESH</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF8080</helpAccent>
+  </variables>
+</theme>

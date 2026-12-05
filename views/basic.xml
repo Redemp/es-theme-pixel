@@ -1,0 +1,7 @@
+<theme><formatVersion>7</formatVersion><view name="basic">
+  <image name="background" extra="true"><path>${themePath}/art/background/systemback.png</path><size>1 1</size><color>${themeColor}</color><linearSmooth>false</linearSmooth><zIndex>0</zIndex></image>
+  <image name="Border Overlay" extra="true"><path>${themePath}/art/background/border_simple.png</path><size>1 1</size><linearSmooth>false</linearSmooth><zIndex>10</zIndex></image>
+  <image name="logo"><pos>0.5 0.115</pos><maxSize>0.4 0.13</maxSize><origin>0.5 0.5</origin><zIndex>20</zIndex></image>
+  <textlist name="gamelist"><pos>0.045 0.25</pos><size>0.91 0.62</size><fontPath>${pixelFont}</fontPath><fontSize>0.033</fontSize><alignment>left</alignment><primaryColor>FFFFFF</primaryColor><secondaryColor>BBBBBB</secondaryColor><selectedColor>${select240pColor}</selectedColor><selectorColor>FFFFFF</selectorColor><selectorHeight>0.055</selectorHeight><selectorOffsetY>0</selectorOffsetY><lineSpacing>1.5</lineSpacing><horizontalMargin>0.01</horizontalMargin><scrollSound/></textlist>
+  <text name="md_description"><visible>false</visible></text>
+</view></theme>

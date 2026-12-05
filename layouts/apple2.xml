@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffebb3</themeColor>
+    <selectColor>fecc00</selectColor>
+    <select240pColor>514100</select240pColor>
+    <systemLabel>Apple II</systemLabel>
+    <systemDescription>Apple II. First released in 1977. 320 x 200 pixels with 16 colors.</systemDescription>
+    <systemDescription240p>Apple II
+1977</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFEBB3</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,164 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 13,
+  "captures": 84,
+  "changedRuntimeFiles": [
+    "240p-320x240.xml"
+  ],
+  "originalAssetsPreserved": 238,
+  "compactGameSelectionFont": "Built-in Ubuntu Condensed, nominal 16px with 20px rows at 320x240",
+  "metadataTypographyUnchanged": true,
+  "hdPixelChecks": [
+    {
+      "height": 720,
+      "capture": "classic",
+      "unchanged": true
+    },
+    {
+      "height": 720,
+      "capture": "felix",
+      "unchanged": true
+    },
+    {
+      "height": 720,
+      "capture": "guncon",
+      "unchanged": true
+    },
+    {
+      "height": 720,
+      "capture": "santa",
+      "unchanged": true
+    },
+    {
+      "height": 720,
+      "capture": "characters",
+      "unchanged": true
+    },
+    {
+      "height": 1080,
+      "capture": "grid-start",
+      "unchanged": true
+    },
+    {
+      "height": 1080,
+      "capture": "grid-next",
+      "unchanged": true
+    }
+  ],
+  "metadataPixelChecks": [
+    {
+      "capture": "classic",
+      "unchanged": true
+    },
+    {
+      "capture": "felix",
+      "unchanged": true
+    },
+    {
+      "capture": "guncon",
+      "unchanged": true
+    },
+    {
+      "capture": "santa",
+      "unchanged": true
+    },
+    {
+      "capture": "characters",
+      "unchanged": true
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r7-after-basic",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-detailed",
+      "captures": 8,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-video",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-internal",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-font1",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-font3",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-explicit",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-before-detailed",
+      "captures": 8,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-before-720",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-720",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-before-1080",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r7-after-1080",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    }
+  ]
+}

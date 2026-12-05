@@ -1,0 +1,17 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="basic,detailed,video">
+    <textlist name="gamelist">
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>0.033</fontSize>
+      <lines>12</lines>
+      <selectorHeight>0.051667</selectorHeight>
+    </textlist>
+  </view>
+  <view name="grid">
+    <text name="md_name">
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>0.026</fontSize>
+    </text>
+  </view>
+</theme>

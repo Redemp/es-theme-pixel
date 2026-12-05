@@ -1,0 +1,389 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 10,
+  "sampledPreviewFrames": 1661,
+  "afterOverflowFrames": 0,
+  "scrollIntervalMs": 200,
+  "initialPauseMs": 8000,
+  "measuredScrollRates": [
+    {
+      "height": 240,
+      "stage": "before",
+      "pixelsPerSecond": 83.2859451728622
+    },
+    {
+      "height": 720,
+      "stage": "before",
+      "pixelsPerSecond": 92.80652226561043
+    },
+    {
+      "height": 1080,
+      "stage": "before",
+      "pixelsPerSecond": 88.57471241562212
+    },
+    {
+      "height": 240,
+      "stage": "after",
+      "pixelsPerSecond": 4.838521131176561
+    },
+    {
+      "height": 720,
+      "stage": "after",
+      "pixelsPerSecond": 4.962948118233698
+    },
+    {
+      "height": 1080,
+      "stage": "after",
+      "pixelsPerSecond": 4.80860894877319
+    }
+  ],
+  "originalAssetsPreserved": 238,
+  "changedRuntimeFiles": [
+    "240p-320x240.xml",
+    "views/detailed.xml",
+    "views/video.xml"
+  ],
+  "records": [
+    {
+      "case": "pixel-r6-before-240",
+      "stage": "before",
+      "stress": false,
+      "resolution": [
+        320,
+        240
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 18,
+        "elapsedSeconds": 0.21612290000000023,
+        "pixelsPerSecond": 83.2859451728622,
+        "matchingError": 0.0
+      },
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "markerFrames": 24,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 31,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-before-720",
+      "stage": "before",
+      "stress": false,
+      "resolution": [
+        1280,
+        720
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 21,
+        "elapsedSeconds": 0.22627720000000018,
+        "pixelsPerSecond": 92.80652226561043,
+        "matchingError": 0.003025302530253025
+      },
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 58,
+          "markerFrames": 30,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 30,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-before-1080",
+      "stage": "before",
+      "stress": false,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 25,
+        "elapsedSeconds": 0.28224760000000515,
+        "pixelsPerSecond": 88.57471241562212,
+        "matchingError": 0.0
+      },
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 37,
+          "markerFrames": 37,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 43,
+          "markerFrames": 17,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 53,
+          "markerFrames": 18,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-after-240",
+      "stage": "after",
+      "stress": false,
+      "resolution": [
+        320,
+        240
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 10,
+        "elapsedSeconds": 2.066747200000002,
+        "pixelsPerSecond": 4.838521131176561,
+        "matchingError": 0.0
+      },
+      "initialReadingPauseVerified": true,
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "markerFrames": 31,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 30,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-after-720",
+      "stage": "after",
+      "stress": false,
+      "resolution": [
+        1280,
+        720
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 10,
+        "elapsedSeconds": 2.014931400000002,
+        "pixelsPerSecond": 4.962948118233698,
+        "matchingError": 0.0014028524666822538
+      },
+      "initialReadingPauseVerified": true,
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "markerFrames": 41,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 35,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-after-1080",
+      "stage": "after",
+      "stress": false,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "diagnostics": [],
+      "scroll": {
+        "pixelsMoved": 10,
+        "elapsedSeconds": 2.0796034999999904,
+        "pixelsPerSecond": 4.80860894877319,
+        "matchingError": 0.0
+      },
+      "initialReadingPauseVerified": true,
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 30,
+          "markerFrames": 30,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 32,
+          "markerFrames": 12,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 39,
+          "markerFrames": 15,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-before-stress-240",
+      "stage": "before",
+      "stress": true,
+      "resolution": [
+        320,
+        240
+      ],
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 60
+        },
+        {
+          "clip": "wide",
+          "samples": 59,
+          "markerFrames": 30,
+          "overflowFrames": 30
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 30,
+          "overflowFrames": 30
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-before-stress-720",
+      "stage": "before",
+      "stress": true,
+      "resolution": [
+        1280,
+        720
+      ],
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 60,
+          "overflowFrames": 60
+        },
+        {
+          "clip": "wide",
+          "samples": 59,
+          "markerFrames": 30,
+          "overflowFrames": 30
+        },
+        {
+          "clip": "portrait",
+          "samples": 51,
+          "markerFrames": 21,
+          "overflowFrames": 21
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-after-stress-240",
+      "stage": "after",
+      "stress": true,
+      "resolution": [
+        320,
+        240
+      ],
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 28,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "markerFrames": 29,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 32,
+          "overflowFrames": 0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r6-after-stress-720",
+      "stage": "after",
+      "stress": true,
+      "resolution": [
+        1280,
+        720
+      ],
+      "diagnostics": [],
+      "clips": [
+        {
+          "clip": "standard",
+          "samples": 60,
+          "markerFrames": 31,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "wide",
+          "samples": 60,
+          "markerFrames": 31,
+          "overflowFrames": 0
+        },
+        {
+          "clip": "portrait",
+          "samples": 60,
+          "markerFrames": 31,
+          "overflowFrames": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Measured native scroll and preview bounds, including deliberately oversized still/video stress cases. ShareX shows a handoff overlap not reproduced by the previous bump-only test; target-device confirmation of that sequence remains necessary."
+}

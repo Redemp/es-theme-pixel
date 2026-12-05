@@ -1,0 +1,14 @@
+{
+  "checkedDate": "2026-12-05",
+  "passed": true,
+  "runtimeFilesIdenticalToRevision2": 1737,
+  "originalAssetsPreserved": 238,
+  "archiveImagesDecoded": 190,
+  "directArtistCredits": [
+    "3ds",
+    "ps3",
+    "wiiu"
+  ],
+  "newNativeRenderingRun": false,
+  "renderingEvidence": "Prior native rendering checks retained; every runtime image, font, SVG and XML is byte-identical to Revision 2."
+}

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>0C8CEB</themeColor>
+    <selectColor>FEC219</selectColor>
+    <select240pColor>513E08</select240pColor>
+    <systemLabel>WonderSwan Color</systemLabel>
+    <systemDescription>Bandai Wonderswan Color. 2000. 241 colors at 224x144 pixels.</systemDescription>
+    <systemDescription240p>WonderSwan Color
+2000</systemDescription240p>
+    <systemRelease>2000</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808CEB</helpAccent>
+  </variables>
+</theme>

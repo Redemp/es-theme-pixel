@@ -1,0 +1,9 @@
+<theme><formatVersion>7</formatVersion><view name="grid">
+  <image name="background" extra="true"><path>${themePath}/art/background/systemback.png</path><size>1 1</size><color>${themeColor}</color><linearSmooth>false</linearSmooth><zIndex>0</zIndex></image>
+  <image name="Border Overlay" extra="true"><path>${themePath}/art/background/border_simple.png</path><size>1 1</size><linearSmooth>false</linearSmooth><zIndex>10</zIndex></image>
+  <image name="logo"><pos>0.5 0.1</pos><maxSize>0.4 0.12</maxSize><origin>0.5 0.5</origin></image>
+  <imagegrid name="gamegrid"><pos>0.045 0.24</pos><size>0.91 0.60</size><autoLayout>5 2</autoLayout><margin>0.015 0.02</margin><padding>0.01 0.01</padding><scrollDirection>vertical</scrollDirection><animate>false</animate></imagegrid>
+  <gridtile name="default"><size>0.16 0.24</size><padding>0.01 0.01</padding><backgroundColor>151515</backgroundColor><selectionMode>full</selectionMode><imageColor>FFFFFF</imageColor></gridtile>
+  <text name="md_name"><visible>true</visible><pos>0.05 0.86</pos><size>0.9 0.045</size><fontPath>${pixelFont}</fontPath><fontSize>0.026</fontSize><color>FFFFFF</color><alignment>center</alignment><autoScroll>horizontal</autoScroll></text>
+  <text name="md_description"><visible>false</visible></text>
+</view></theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Commander X16</systemLabel>
+    <systemDescription>Commander X16 - The 8-Bit Guy - 2019</systemDescription>
+    <systemDescription240p>Commander X16
+2019</systemDescription240p>
+    <systemRelease>2019</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

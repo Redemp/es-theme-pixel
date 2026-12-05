@@ -1,0 +1,969 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 50,
+  "captures": 200,
+  "changedRuntimeFiles": [
+    "240p-320x240.xml",
+    "views/detailed.xml",
+    "views/system.xml"
+  ],
+  "originalAssetsPreserved": 238,
+  "hdPlacement": "Original inset at effective frontend font scale <= 1; previous roomier position when enlarged",
+  "automaticScaling": "Matches frontend defaults: 1.5 below 320px minimum dimension; 1.31 below 720px; otherwise 1",
+  "compactAppearanceUnchanged": true,
+  "comparisons": [
+    {
+      "case": "pixel-r11-after-720-horizontal",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-horizontal",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-horizontal",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-720-vertical",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-vertical",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-vertical",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-vertical",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-720-wheel",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-wheel",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-wheel",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-wheel",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-720-grid",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-grid",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-grid",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-grid",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-720-textlist",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-textlist",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-textlist",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-720-textlist",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-1080-horizontal",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-horizontal",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-horizontal",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-1080-vertical",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-vertical",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-vertical",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-vertical",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-1080-wheel",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-wheel",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-wheel",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-wheel",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-1080-grid",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-grid",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-grid",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-grid",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-1080-textlist",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-textlist",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-textlist",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-1080-textlist",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-horizontal",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-horizontal",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-horizontal",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-vertical",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-vertical",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-vertical",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-vertical",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-wheel",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-wheel",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-wheel",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-wheel",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-grid",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-grid",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-grid",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-grid",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-textlist",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-textlist",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-textlist",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-large-textlist",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-larger-horizontal",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-larger-horizontal",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-larger-horizontal",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-larger-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-explicit-normal-horizontal",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-explicit-normal-horizontal",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-explicit-normal-horizontal",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-explicit-normal-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto480-horizontal",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto480-horizontal",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto480-horizontal",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto480-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto576-horizontal",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto576-horizontal",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto576-horizontal",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-auto576-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-horizontal",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-horizontal",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-horizontal",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-vertical",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-vertical",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-vertical",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-vertical",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-wheel",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-wheel",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-wheel",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-wheel",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-grid",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-grid",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-grid",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-grid",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-textlist",
+      "state": "system",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-textlist",
+      "state": "next",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-textlist",
+      "state": "return",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-240p-textlist",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    },
+    {
+      "case": "pixel-r11-after-invalid-setting-horizontal",
+      "state": "system",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-invalid-setting-horizontal",
+      "state": "next",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-invalid-setting-horizontal",
+      "state": "return",
+      "changed": true,
+      "expectedChange": true
+    },
+    {
+      "case": "pixel-r11-after-invalid-setting-horizontal",
+      "state": "gamelist",
+      "changed": false,
+      "expectedChange": false
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r11-before-720-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-720-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-720-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-720-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-720-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-720-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-720-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-720-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-720-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-720-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-1080-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-1080-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-1080-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-1080-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-1080-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-1080-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-1080-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-1080-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-1080-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-1080-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-large-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-large-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-large-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-large-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-large-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-large-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-large-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-large-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-large-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-large-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-larger-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-larger-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-explicit-normal-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-explicit-normal-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-auto480-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-auto480-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-auto576-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-auto576-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-240p-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-240p-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-240p-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-240p-vertical",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-240p-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-240p-wheel",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-240p-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-240p-grid",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-240p-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-240p-textlist",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-before-invalid-setting-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r11-after-invalid-setting-horizontal",
+      "captures": 4,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    }
+  ]
+}

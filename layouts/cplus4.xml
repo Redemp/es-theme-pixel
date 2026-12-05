@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a0e8</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Commodore Plus4</systemLabel>
+    <systemDescription>The Commodore Plus/4 released in 1984. It displays up to 320×200 pixels.</systemDescription>
+    <systemDescription240p>Commodore Plus4
+1984</systemDescription240p>
+    <systemRelease>1984</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A0E8</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a0e8</themeColor>
+    <selectColor>54B9FF</selectColor>
+    <select240pColor>1A3B51</select240pColor>
+    <systemLabel>DESKTOP</systemLabel>
+    <systemDescription>Launch your desktop.</systemDescription>
+    <systemDescription240p>DESKTOP</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A0E8</helpAccent>
+  </variables>
+</theme>

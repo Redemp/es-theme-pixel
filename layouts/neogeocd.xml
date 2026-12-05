@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>695134</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Neo-Geo CD</systemLabel>
+    <systemDescription>The Neo Geo CD released September 9, 1994. It displays up to 304x224 pixels.</systemDescription>
+    <systemDescription240p>Neo-Geo CD
+1994</systemDescription240p>
+    <systemRelease>1994</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

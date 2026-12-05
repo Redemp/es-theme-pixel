@@ -1,0 +1,460 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 32,
+  "captures": 147,
+  "defaultFont": "C: Pixel Operator Regular",
+  "choices": {
+    "readable": "A: Ubuntu Condensed",
+    "pixelate": "B: SF Pixelate Regular",
+    "operator": "C: Pixel Operator Regular",
+    "operatorbold": "D: Pixel Operator Bold"
+  },
+  "changedRuntimeFiles": [
+    "240p-320x240.xml",
+    "art/fonts/PixelOperator-Bold.ttf",
+    "art/fonts/PixelOperator.ttf",
+    "subsets/240p-game-font/operator.xml",
+    "subsets/240p-game-font/operatorbold.xml",
+    "subsets/240p-game-font/pixelate.xml",
+    "subsets/240p-game-font/readable.xml"
+  ],
+  "originalAssetsPreserved": 238,
+  "fontSha256": {
+    "PixelOperator.ttf": "8d805274eaf227855147153182a96a86ff395ddbc7d2d378095af8831b764a3e",
+    "PixelOperator-Bold.ttf": "c1963fa21043a357212e0a9e8ae1986bc375c1759e68bd3533c4f71b164614b0"
+  },
+  "menuFinalSavedChoice": "default (C)",
+  "pixelChecks": [
+    {
+      "check": "A: Ubuntu Condensed matches approved preview",
+      "equal": true
+    },
+    {
+      "check": "B: SF Pixelate Regular matches approved preview",
+      "equal": true
+    },
+    {
+      "check": "C: Pixel Operator Regular matches approved preview",
+      "equal": true
+    },
+    {
+      "check": "D: Pixel Operator Bold matches approved preview",
+      "equal": true
+    },
+    {
+      "check": "Unset setting uses C",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate detailed classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate detailed guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate detailed santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate detailed characters",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate video classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate video guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate video santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata pixelate video characters",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator detailed classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator detailed guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator detailed santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator detailed characters",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator video classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator video guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator video santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata operator video characters",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold detailed classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold detailed guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold detailed santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold detailed characters",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold video classic",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold video guncon",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold video santa",
+      "equal": true
+    },
+    {
+      "check": "Metadata operatorbold video characters",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 720 classic",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 720 guncon",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 720 santa",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 720 characters",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 720 classic",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 720 guncon",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 720 santa",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 720 characters",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 720 classic",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 720 guncon",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 720 santa",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 720 characters",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 1080 grid-start",
+      "equal": true
+    },
+    {
+      "check": "HD ignores readable 1080 grid-next",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 1080 grid-start",
+      "equal": true
+    },
+    {
+      "check": "HD ignores pixelate 1080 grid-next",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 1080 grid-start",
+      "equal": true
+    },
+    {
+      "check": "HD ignores operatorbold 1080 grid-next",
+      "equal": true
+    },
+    {
+      "check": "Menu applies a",
+      "equal": true
+    },
+    {
+      "check": "Menu applies b",
+      "equal": true
+    },
+    {
+      "check": "Menu applies c",
+      "equal": true
+    },
+    {
+      "check": "Menu applies d",
+      "equal": true
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r8-default",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-menu",
+      "captures": 7,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-readable-basic",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-readable-detailed",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-readable-video",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-readable-grid",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-pixelate-basic",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-pixelate-detailed",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-pixelate-video",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-pixelate-grid",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operator-basic",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operator-detailed",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operator-video",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operator-grid",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operatorbold-basic",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operatorbold-detailed",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operatorbold-video",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-operatorbold-grid",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-internal",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-font1",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-font3",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-explicit",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd720-default",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd720-readable",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd720-pixelate",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd720-operatorbold",
+      "captures": 5,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd1080-default",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd1080-readable",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd1080-pixelate",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd1080-operatorbold",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-hd-menu",
+      "captures": 2,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r8-live-menu",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    }
+  ]
+}

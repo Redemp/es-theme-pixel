@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ae3f00</themeColor>
+    <selectColor>F9C801</selectColor>
+    <select240pColor>4F4000</select240pColor>
+    <systemLabel>O2EM</systemLabel>
+    <systemDescription>Magnavox Odyssey2. 1978. 160x200 screen resolution.</systemDescription>
+    <systemDescription240p>O2EM</systemDescription240p>
+    <systemRelease>1978</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>AE8080</helpAccent>
+  </variables>
+</theme>

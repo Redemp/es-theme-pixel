@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Namco System 246/256</systemLabel>
+    <systemDescription>Namco System 246/256 - Sony / Namco - 2000</systemDescription>
+    <systemDescription240p>Namco System 246/256
+2000</systemDescription240p>
+    <systemRelease>2000</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

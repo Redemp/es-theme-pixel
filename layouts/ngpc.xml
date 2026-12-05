@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>1ECCFF</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Neo-Geo Pocket Color</systemLabel>
+    <systemDescription>Neo Geo Pocket Color. 1999. Possible 146 colors at 160x152 pixels.</systemDescription>
+    <systemDescription240p>Neo-Geo Pocket Color
+1999</systemDescription240p>
+    <systemRelease>1999</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80CCFF</helpAccent>
+  </variables>
+</theme>

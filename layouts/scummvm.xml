@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ff9400</themeColor>
+    <selectColor>ff9400</selectColor>
+    <select240pColor>512F00</select240pColor>
+    <systemLabel>ScummVM</systemLabel>
+    <systemDescription>ScummVM. Lucas Arts (and similar) adventure game emulator.</systemDescription>
+    <systemDescription240p>ScummVM
+1987</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF9480</helpAccent>
+  </variables>
+</theme>

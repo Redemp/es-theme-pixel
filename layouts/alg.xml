@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>FF300C</themeColor>
+    <selectColor>A01C08</selectColor>
+    <select240pColor>330802</select240pColor>
+    <systemLabel>ALG</systemLabel>
+    <systemDescription>ALG</systemDescription>
+    <systemDescription240p>ALG</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF8080</helpAccent>
+  </variables>
+</theme>

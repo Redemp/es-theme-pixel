@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>5F89BB</themeColor>
+    <selectColor>86b4f0</selectColor>
+    <select240pColor>2A394C</select240pColor>
+    <systemLabel>AGS</systemLabel>
+    <systemDescription>Adventure Game Studio. An Adventure Game engine started in 1997.</systemDescription>
+    <systemDescription240p>AGS</systemDescription240p>
+    <systemRelease>1997</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8089BB</helpAccent>
+  </variables>
+</theme>

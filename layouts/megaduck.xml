@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>C41D00</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Mega Duck / Cougar Boy</systemLabel>
+    <systemDescription>The Mega Duck released in 1993. It displays up to 160×144 pixels.</systemDescription>
+    <systemDescription240p>Mega Duck / Cougar Boy
+1993</systemDescription240p>
+    <systemRelease>1993</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>C48080</helpAccent>
+  </variables>
+</theme>

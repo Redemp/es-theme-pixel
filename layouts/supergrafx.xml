@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>495564</themeColor>
+    <selectColor>00d0f5</selectColor>
+    <select240pColor>00424E</select240pColor>
+    <systemLabel>Supergrafx</systemLabel>
+    <systemDescription>NEC Super Grafx. Or PCE2. Only 7 games were made for the SuperGrafx.</systemDescription>
+    <systemDescription240p>Supergrafx
+1989</systemDescription240p>
+    <systemRelease>1989</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

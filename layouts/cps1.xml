@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ECD04C</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Capcom CPS I</systemLabel>
+    <systemDescription>The CP System I released May 13, 1988. It displays up to 384×224 pixels.</systemDescription>
+    <systemDescription240p>Capcom CPS I</systemDescription240p>
+    <systemRelease>1988</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>ECD080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>655d4d</themeColor>
+    <selectColor>dcc18e</selectColor>
+    <select240pColor>463D2D</select240pColor>
+    <systemLabel>SEGACD</systemLabel>
+    <systemDescription>Sega CD. 1991. Genesis add-on enabling CD media.</systemDescription>
+    <systemDescription240p>SEGACD</systemDescription240p>
+    <systemRelease>1991</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

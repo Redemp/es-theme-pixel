@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>b46ddf</themeColor>
+    <selectColor>A7ADFB</selectColor>
+    <select240pColor>353750</select240pColor>
+    <systemLabel>Game Boy Color (2 players)</systemLabel>
+    <systemDescription>Game Boy Color (2 players) - Nintendo - 1998</systemDescription>
+    <systemDescription240p>Game Boy Color (2 players)
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>B480DF</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>8f6250</themeColor>
+    <selectColor>ee0000</selectColor>
+    <select240pColor>4C0000</select240pColor>
+    <systemLabel>PCENGINECD</systemLabel>
+    <systemDescription>NEC PC Engine CD. 1988. The first CD-based console system.</systemDescription>
+    <systemDescription240p>PCENGINECD</systemDescription240p>
+    <systemRelease>1988</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8F8080</helpAccent>
+  </variables>
+</theme>

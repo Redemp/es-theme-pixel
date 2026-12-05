@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Satellaview</systemLabel>
+    <systemDescription>The Satellaview released April 23, 1995. It displays up to 256x224 pixels.</systemDescription>
+    <systemDescription240p>Satellaview
+1995</systemDescription240p>
+    <systemRelease>1995</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

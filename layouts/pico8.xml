@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7f4eb2</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Pico-8</systemLabel>
+    <systemDescription>The Pico-8 Fantasy Console released April 1, 2015. It displays up to 128x128 pixels.</systemDescription>
+    <systemDescription240p>Pico-8
+2015</systemDescription240p>
+    <systemRelease>2015</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B2</helpAccent>
+  </variables>
+</theme>

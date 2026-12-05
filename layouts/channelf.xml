@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>e8bb00</themeColor>
+    <selectColor>ffff00</selectColor>
+    <select240pColor>515100</select240pColor>
+    <systemLabel>Channel-F</systemLabel>
+    <systemDescription>Fairchild Channel F. The first ROM cartridge console, 1976.</systemDescription>
+    <systemDescription240p>Channel-F
+1976</systemDescription240p>
+    <systemRelease>1976</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>E8BB80</helpAccent>
+  </variables>
+</theme>

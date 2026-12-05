@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>c87af8</themeColor>
+    <selectColor>A7ADFB</selectColor>
+    <select240pColor>353750</select240pColor>
+    <systemLabel>Game Boy Color</systemLabel>
+    <systemDescription>Nintendo Game Boy Color. 1998. Up to 56 colors @ 160x144 pixels.</systemDescription>
+    <systemDescription240p>Game Boy Color
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>C880F8</helpAccent>
+  </variables>
+</theme>

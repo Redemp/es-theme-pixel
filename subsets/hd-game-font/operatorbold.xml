@@ -1,0 +1,17 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="basic,detailed,video">
+    <textlist name="gamelist">
+      <fontPath>${themePath}/art/fonts/PixelOperator-Bold.ttf</fontPath>
+      <fontSize>0.0445</fontSize>
+      <lines>12</lines>
+      <selectorHeight>0.051667</selectorHeight>
+    </textlist>
+  </view>
+  <view name="grid">
+    <text name="md_name">
+      <fontPath>${themePath}/art/fonts/PixelOperator-Bold.ttf</fontPath>
+      <fontSize>0.0334</fontSize>
+    </text>
+  </view>
+</theme>

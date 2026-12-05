@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Super Nintendo Entertainment System</systemLabel>
+    <systemDescription>Super Nintendo Entertainment System. 1991. 256 colors at 256x224 pixels.</systemDescription>
+    <systemDescription240p>Super Nintendo Entertainment System
+1990</systemDescription240p>
+    <systemRelease>1991</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

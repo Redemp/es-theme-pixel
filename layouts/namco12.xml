@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Namco System 12</systemLabel>
+    <systemDescription>Namco System 12 - Namco - 1997</systemDescription>
+    <systemDescription240p>Namco System 12
+1997</systemDescription240p>
+    <systemRelease>1997</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

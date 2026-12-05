@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>d46000</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Atari 2600</systemLabel>
+    <systemDescription>Atari 2600. Released in 1977. Displays ~128 colors at 160x192 pixels.</systemDescription>
+    <systemDescription240p>Atari 2600
+1977</systemDescription240p>
+    <systemRelease>1977</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>D48080</helpAccent>
+  </variables>
+</theme>

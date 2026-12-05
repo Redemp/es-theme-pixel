@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffffff</themeColor>
+    <selectColor>00c6ff</selectColor>
+    <select240pColor>003F51</select240pColor>
+    <systemLabel>PIPPLWARE</systemLabel>
+    <systemDescription>PIPPLWARE</systemDescription>
+    <systemDescription240p>PIPPLWARE</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>FFFFFF</helpAccent>
+  </variables>
+</theme>

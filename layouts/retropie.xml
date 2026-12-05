@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>0c85c4</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>RETROPIE</systemLabel>
+    <systemDescription>RETROPIE</systemDescription>
+    <systemDescription240p>RETROPIE</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>1</pixelShowGameDescription>
+    <helpAccent>8085C4</helpAccent>
+  </variables>
+</theme>

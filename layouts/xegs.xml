@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4595E6</themeColor>
+    <selectColor>4595E6</selectColor>
+    <select240pColor>162F49</select240pColor>
+    <systemLabel>Atari XE Game System</systemLabel>
+    <systemDescription>Atari XE Game System - Atari - 1987</systemDescription>
+    <systemDescription240p>Atari XE Game System
+1987</systemDescription240p>
+    <systemRelease>1987</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8095E6</helpAccent>
+  </variables>
+</theme>

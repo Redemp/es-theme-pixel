@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 4,
+  "captures": 36,
+  "initialPauseMs": 5000,
+  "scrollIntervalMs": 200,
+  "metadataDelayNodes": 4,
+  "changedRuntimeFiles": [
+    "240p-320x240.xml",
+    "views/detailed.xml",
+    "views/system.xml"
+  ],
+  "originalAssetsPreserved": 238,
+  "records": [
+    {
+      "case": "pixel-r11-scroll-240-detailed",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.8227703,
+        5.2285571
+      ],
+      "pixelsPerSecond": 4.989817528859734,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0066809999999986,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.0120317,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.417866799999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.8227703,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.2285571,
+          "pixelsMoved": 2,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.6330380999999985,
+          "pixelsMoved": 4,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.2379734,
+          "pixelsMoved": 7,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.242054699999999,
+          "pixelsMoved": 17,
+          "matchingError": 0.0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r11-scroll-240-video",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.822531600000001,
+        5.2277135
+      ],
+      "pixelsPerSecond": 4.984058240514804,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0063955,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.0111577,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.4169836,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.822531600000001,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.2277135,
+          "pixelsMoved": 2,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.642180700000001,
+          "pixelsMoved": 4,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.2460632,
+          "pixelsMoved": 7,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.2524603,
+          "pixelsMoved": 17,
+          "matchingError": 0.0
+        }
+      ]
+    },
+    {
+      "case": "pixel-r11-scroll-720-detailed",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.897224699999999,
+        5.322744799999999
+      ],
+      "pixelsPerSecond": 4.746509796416492,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0314365000000016,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.040675700000001,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.4749607000000005,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.897224699999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.322744799999999,
+          "pixelsMoved": 2,
+          "matchingError": 0.0028921023359288096
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.731019999999997,
+          "pixelsMoved": 4,
+          "matchingError": 0.002704530087897228
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.371155699999999,
+          "pixelsMoved": 8,
+          "matchingError": 0.0030423589983618066
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.477966900000002,
+          "pixelsMoved": 18,
+          "matchingError": 0.0025131942699170647
+        }
+      ]
+    },
+    {
+      "case": "pixel-r11-scroll-720-video",
+      "captures": 9,
+      "cleanExit": true,
+      "diagnostics": [],
+      "onsetBracketSeconds": [
+        4.898953699999996,
+        5.338146300000002
+      ],
+      "pixelsPerSecond": 4.829071629329739,
+      "measurements": [
+        {
+          "sample": "2",
+          "elapsedSeconds": 2.0127187999999983,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4",
+          "elapsedSeconds": 4.0460539,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.4",
+          "elapsedSeconds": 4.479790099999999,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "4.8",
+          "elapsedSeconds": 4.898953699999996,
+          "pixelsMoved": 0,
+          "matchingError": 0.0
+        },
+        {
+          "sample": "5.2",
+          "elapsedSeconds": 5.338146300000002,
+          "pixelsMoved": 2,
+          "matchingError": 0.0028921023359288096
+        },
+        {
+          "sample": "5.6",
+          "elapsedSeconds": 5.771601899999997,
+          "pixelsMoved": 5,
+          "matchingError": 0.0034059945504087193
+        },
+        {
+          "sample": "6.2",
+          "elapsedSeconds": 6.404775400000002,
+          "pixelsMoved": 8,
+          "matchingError": 0.0030423589983618066
+        },
+        {
+          "sample": "8.2",
+          "elapsedSeconds": 8.4755668,
+          "pixelsMoved": 18,
+          "matchingError": 0.0025131942699170647
+        }
+      ]
+    }
+  ],
+  "scope": "Native Detailed/Video metadata timing at 320x240 and 1280x720; count placement verified separately"
+}

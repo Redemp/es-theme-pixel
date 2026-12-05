@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>4a47c4</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Sharp X1</systemLabel>
+    <systemDescription>The X1 released in 1982. It displays up to 640x200 pixels.</systemDescription>
+    <systemDescription240p>Sharp X1
+1982</systemDescription240p>
+    <systemRelease>1982</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080C4</helpAccent>
+  </variables>
+</theme>

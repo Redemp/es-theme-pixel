@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>00a0e8</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Java 2 MicroEdition</systemLabel>
+    <systemDescription>Java 2 MicroEdition. Throughout the early 2000s. 32-bit color at 240x320 pixels (usually).</systemDescription>
+    <systemDescription240p>Java 2 MicroEdition
+2001</systemDescription240p>
+    <systemRelease>2001</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80A0E8</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ffffff</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Xbox 360</systemLabel>
+    <systemDescription>The Microsoft Xbox 360 released November 22, 2005. It displays up to 1920x1080 pixels.</systemDescription>
+    <systemDescription240p>Xbox 360
+2005</systemDescription240p>
+    <systemRelease>2005</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FFFFFF</helpAccent>
+  </variables>
+</theme>

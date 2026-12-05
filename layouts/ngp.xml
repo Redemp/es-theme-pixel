@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cdbace</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Neo-Geo Pocket</systemLabel>
+    <systemDescription>Neo Geo Pocket. 1998. 8 greyscale colors at 160x152 pixels.</systemDescription>
+    <systemDescription240p>Neo-Geo Pocket
+1998</systemDescription240p>
+    <systemRelease>1998</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CDBACE</helpAccent>
+  </variables>
+</theme>

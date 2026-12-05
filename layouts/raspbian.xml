@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>333333</themeColor>
+    <selectColor>FF0054</selectColor>
+    <select240pColor>51001A</select240pColor>
+    <systemLabel>RASPBIAN</systemLabel>
+    <systemDescription>Raspbian OS.</systemDescription>
+    <systemDescription240p>RASPBIAN</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>

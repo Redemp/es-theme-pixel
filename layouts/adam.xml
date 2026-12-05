@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>2892c7</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>ADAM</systemLabel>
+    <systemDescription>The Coleco Adam released October 1983. It displays up to 256x192 pixels.</systemDescription>
+    <systemDescription240p>ADAM
+1983</systemDescription240p>
+    <systemRelease>1983</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8092C7</helpAccent>
+  </variables>
+</theme>

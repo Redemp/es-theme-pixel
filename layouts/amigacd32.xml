@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>DD4637</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>Amiga CD32</systemLabel>
+    <systemDescription>The Amiga CD32 released September 17, 1993. It displays up to 1280×512 pixels.</systemDescription>
+    <systemDescription240p>Amiga CD32
+1994</systemDescription240p>
+    <systemRelease>1993</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>DD8080</helpAccent>
+  </variables>
+</theme>

@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>ff0000</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Nintendo Entertainment System</systemLabel>
+    <systemDescription>Nintendo Entertainment System. 1985. 25 colors at 256x240 pixels.</systemDescription>
+    <systemDescription240p>Nintendo Entertainment System
+1983</systemDescription240p>
+    <systemRelease>1985</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>FF8080</helpAccent>
+  </variables>
+</theme>

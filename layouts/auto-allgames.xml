@@ -1,0 +1,14 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>75C700</themeColor>
+    <selectColor>75C700</selectColor>
+    <select240pColor>253F00</select240pColor>
+    <systemLabel>All Games</systemLabel>
+    <systemDescription>All of your games in the same place.</systemDescription>
+    <systemDescription240p>All Games</systemDescription240p>
+    <systemRelease />
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>80C780</helpAccent>
+  </variables>
+</theme>

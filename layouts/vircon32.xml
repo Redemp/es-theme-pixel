@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>7050B0</themeColor>
+    <selectColor>BC9FFF</selectColor>
+    <select240pColor>3C3251</select240pColor>
+    <systemLabel>vircon32</systemLabel>
+    <systemDescription>vircon32 - Fantasy - 2022</systemDescription>
+    <systemDescription240p>vircon32
+2022</systemDescription240p>
+    <systemRelease>2022</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>8080B0</helpAccent>
+  </variables>
+</theme>

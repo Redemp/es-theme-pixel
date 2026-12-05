@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>cc1919</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Super Disc System (MSU1)</systemLabel>
+    <systemDescription>Super Disc System (MSU1) - Nintendo - 1991</systemDescription>
+    <systemDescription240p>Super Disc System (MSU1)
+1991</systemDescription240p>
+    <systemRelease>1991</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>CC8080</helpAccent>
+  </variables>
+</theme>

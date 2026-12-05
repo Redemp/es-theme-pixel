@@ -1,0 +1,15 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <themeColor>5C5C5C</themeColor>
+    <selectColor>ff0000</selectColor>
+    <select240pColor>510000</select240pColor>
+    <systemLabel>Nintendo DS</systemLabel>
+    <systemDescription>Nintendo DS -Dual Screen-. 2004. 18-bit color at 256x192 pixels x2</systemDescription>
+    <systemDescription240p>Nintendo DS
+2004</systemDescription240p>
+    <systemRelease>2004</systemRelease>
+    <pixelShowGameDescription>0</pixelShowGameDescription>
+    <helpAccent>808080</helpAccent>
+  </variables>
+</theme>
