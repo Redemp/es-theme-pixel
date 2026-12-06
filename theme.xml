@@ -41,4 +41,6 @@
   <include if="${layout240pEnabled} == 1">./240p-320x240.xml</include>
   <include if="${layout240pEnabled} == 0">./subsets/hd-game-font.xml</include>
   <include>./subsets/help.xml</include>
+  <include if="${layout240pEnabled} == 0">./subsets/hd-game-layout.xml</include>
+  <include if="${layout240pEnabled} == 1">./subsets/240p-game-layout.xml</include>
 </theme>

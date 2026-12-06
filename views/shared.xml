@@ -1,12 +1,29 @@
 <theme><formatVersion>7</formatVersion>
+  <variables>
+    <pixelStatusAutoScale>1</pixelStatusAutoScale>
+    <pixelStatusAutoScale if="min(${screen.width}, ${screen.height}) &lt; 720">1.31</pixelStatusAutoScale>
+    <pixelStatusAutoScale if="min(${screen.width}, ${screen.height}) &lt; 320">1.5</pixelStatusAutoScale>
+    <pixelStatusSetting>${settings.FontScale}</pixelStatusSetting>
+    <pixelStatusScale>${pixelStatusAutoScale}</pixelStatusScale>
+    <pixelStatusScale if="${pixelStatusSetting} &gt;= '0' &amp;&amp; ${pixelStatusSetting} &lt; '4'">${pixelStatusSetting} * 1.0</pixelStatusScale>
+    <pixelStatusScale if="${pixelStatusScale} &lt;= 0 || ${pixelStatusScale} &gt;= 4">${pixelStatusAutoScale}</pixelStatusScale>
+    <pixelStatusClockSize>0.024 / ${pixelStatusScale}</pixelStatusClockSize>
+  </variables>
   <view name="system,basic,detailed,video,grid">
     <helpsystem name="help"><pos>0.025 0.955</pos><origin>0 0.5</origin><fontPath>:/ubuntu_condensed.ttf</fontPath><fontSize>0.026</fontSize><textColor>FFFFFF</textColor><iconColor>FFFFFF</iconColor></helpsystem>
     <image name="logo"><path>${pixelLogo}</path><linearSmooth>false</linearSmooth></image>
     <text name="logoText"><fontPath>${pixelFont}</fontPath><fontSize>0.045</fontSize><color>FFFFFF</color><alignment>center</alignment><autoScroll>horizontal</autoScroll></text>
   </view>
   <view name="screen">
-    <text name="clock"><fontPath>${pixelFont}</fontPath><fontSize>0.024</fontSize><pos>0.025 0.04</pos><size>0.2 0.035</size><origin>0 0</origin><alignment>left</alignment><color>FFFFFF</color></text>
-    <networkIcon name="pixel-network" extra="true"><pos>0.95 0.04</pos><size>0.025 0.03</size><path>${themePath}/art/icons/240p-wifi.svg</path><networkIcon>${themePath}/art/icons/240p-wifi.svg</networkIcon><color>FFFFFF</color><visible>{settings:ShowNetworkIndicator} &amp;&amp; {global:network}</visible><zIndex>900</zIndex></networkIcon>
+    <!-- Use the theme's native clock element so time updates and the
+         Show Clock setting do not depend on Window's legacy label. -->
+    <!-- Window resets clock colour when changing themes; keep its
+         visibility true so another theme cannot inherit a hidden clock. -->
+    <text name="clock"><visible>true</visible><color>FFFFFF00</color><backgroundColor>00000000</backgroundColor></text>
+    <clock name="pixel-clock" extra="true"><fontPath>${pixelFont}</fontPath><fontSize>${pixelStatusClockSize}</fontSize><pos>0.04 0.022</pos><size>0.2 0.035</size><origin>0 0</origin><alignment>left</alignment><verticalAlignment>top</verticalAlignment><color>FFFFFF</color></clock>
+    <!-- The frontend status component already owns Wi-Fi and battery.
+         Style that single display rather than adding another icon. -->
+    <batteryIndicator name="batteryIndicator"><pos>0.825 0.0265</pos><size>0.135 0.025</size><horizontalAlignment>right</horizontalAlignment><networkIcon>${themePath}/art/icons/240p-wifi.svg</networkIcon><color>FFFFFF</color></batteryIndicator>
   </view>
   <view name="menu">
     <menuText name="menutitle"><fontPath>${pixelFont}</fontPath><fontSize>0.032</fontSize><color>FFFFFF</color></menuText>

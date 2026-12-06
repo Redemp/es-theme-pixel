@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <subset name="240pgamelayout" displayName="240p Game Layout">
+    <include name="artwork" displayName="Artwork" />
+    <include name="metadata" displayName="Metadata">./game-layout/240p-metadata.xml</include>
+  </subset>
+</theme>

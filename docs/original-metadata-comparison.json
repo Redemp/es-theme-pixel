@@ -1,0 +1,46 @@
+{
+  "currentHdSource": "https://github.com/Redemp/es-theme-pixel/blob/master/views/detailed.xml",
+  "currentHdBlob": "f40b490da03bec98b1fb99c1e173fd5bb2843fbb",
+  "originalPixelSource": "https://github.com/ehettervik/es-theme-pixel/blob/master/pixel.xml",
+  "originalPixelBlob": "013d02cce85a333be7d75ece069c8db25a79b733",
+  "metadataPixelSource": "https://github.com/ehettervik/es-theme-pixel-metadata/blob/master/pixel.xml",
+  "metadataPixelBlob": "8d47b55b384ea33c08a55f19b2b5b608bfcf4479",
+  "hdMetadataViews": [
+    "detailed",
+    "video"
+  ],
+  "currentFields": [
+    "description",
+    "genre",
+    "players",
+    "developer",
+    "publisher",
+    "release year",
+    "rating percentage"
+  ],
+  "currentFallback": "System/platform description and hardware illustration when no useful game metadata exists",
+  "currentDelayMs": 5000,
+  "metadataEditionDifferences": {
+    "presentation": "Fixed metadata fields plus a separate description area and smaller media preview",
+    "release": "Full release date instead of the current year-only display",
+    "rating": "Graphical star rating instead of the current percentage",
+    "fieldsNotCurrentlyDisplayed": [
+      "last played",
+      "play count"
+    ],
+    "videoMarquee": "Both original editions define md_marquee; the current shared Batocera view hides it"
+  },
+  "sourceArtworkComparison": {
+    "byteIdenticalImagesAndFonts": 216,
+    "differentOrAdditionalMetadataEditionAssets": 11,
+    "metadataOnlySystem": "wiiu",
+    "wiiuAlreadyCoveredByCurrentRewrite": true
+  },
+  "evidence": [
+    "r12-validation.json: pixel-r12-after-metadata-720-detailed and pixel-r12-after-metadata-720-video",
+    "r12-video-validation.json: pixel-r12-scroll-720-detailed and pixel-r12-scroll-720-video",
+    "r12-installed-validation.json: pixel-install-r12-after-metadata-720-video"
+  ],
+  "researchOnly": true,
+  "themeFilesChanged": false
+}

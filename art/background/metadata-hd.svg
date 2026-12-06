@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="272" viewBox="0 0 480 272" shape-rendering="crispEdges">
+<rect x="260" y="20" width="220" height="236" fill="#202020"/>
+<path d="M266 22H470V24H472V26H474V110H472V112H470V114H266V112H264V110H262V26H264V24H266Z" fill="#b0b0b0"/>
+<rect x="264" y="24" width="208" height="88" fill="#5d5d5d"/>
+<rect x="266" y="26" width="204" height="84" fill="#202020"/>
+<path d="M264 112H472V24" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+<path d="M266 118H470V120H472V122H474V201H472V203H470V205H266V203H264V201H262V122H264V120H266Z" fill="#b0b0b0"/>
+<rect x="264" y="120" width="208" height="83" fill="#5d5d5d"/>
+<rect x="266" y="122" width="204" height="79" fill="#202020"/>
+<path d="M264 203H472V120" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+<path d="M266 209H470V211H472V213H474V250H472V252H470V254H266V252H264V250H262V213H264V211H266Z" fill="#b0b0b0"/>
+<rect x="264" y="211" width="208" height="41" fill="#5d5d5d"/>
+<rect x="266" y="213" width="204" height="37" fill="#202020"/>
+<path d="M264 252H472V211" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+</svg>

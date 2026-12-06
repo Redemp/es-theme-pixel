@@ -1,0 +1,964 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 46,
+  "captures": 372,
+  "changedRuntimeFiles": [
+    "240p-320x240.xml",
+    "theme.xml",
+    "views/shared.xml"
+  ],
+  "newRuntimeFiles": [
+    "art/background/metadata-240p.svg",
+    "art/background/metadata-hd.svg",
+    "art/icons/pixel-rating-empty.svg",
+    "art/icons/pixel-rating-filled.svg",
+    "subsets/240p-game-layout.xml",
+    "subsets/game-layout/240p-metadata.xml",
+    "subsets/game-layout/hd-metadata.xml",
+    "subsets/hd-game-layout.xml"
+  ],
+  "removedRuntimeFiles": [],
+  "originalAssetsPreserved": 238,
+  "artworkControls": [
+    {
+      "case": "pixel-r13-after-control-240-detailed",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-240-detailed",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-240-detailed",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-240-video",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-240-video",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-240-video",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-detailed",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-detailed",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-detailed",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-video",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-video",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-control-720-video",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    }
+  ],
+  "basicGridControls": [
+    {
+      "case": "pixel-r13-after-inert-240-basic-metadata",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-240-basic-metadata",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-240-basic-metadata",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-240-grid-metadata",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-240-grid-metadata",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-240-grid-metadata",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-basic-metadata",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-basic-metadata",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-basic-metadata",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-grid-metadata",
+      "state": "system",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-grid-metadata",
+      "state": "full",
+      "pixelIdenticalBody": true
+    },
+    {
+      "case": "pixel-r13-after-inert-720-grid-metadata",
+      "state": "game-next",
+      "pixelIdenticalBody": true
+    }
+  ],
+  "fieldChecks": [
+    {
+      "case": "pixel-r13-after-240-horizontal-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-horizontal-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-grid-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-grid-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-grid-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-grid-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-detailed",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-video",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-1080-details",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-forced480",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-scaled-240",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    },
+    {
+      "case": "pixel-r13-after-scaled-720",
+      "restored": true,
+      "fullAndEmptyDiffer": true,
+      "dateOnlyMatchesFull": true,
+      "invalidDateMatchesUnknown": true,
+      "longFieldsScroll": true
+    }
+  ],
+  "preferenceChecks": [
+    {
+      "case": "pixel-r13-after-live-240",
+      "choice": "metadata",
+      "active": "metadata",
+      "inactive": "metadata",
+      "hdFont": "operatorbold",
+      "compactFont": "readable"
+    },
+    {
+      "case": "pixel-r13-after-live-240",
+      "choice": "artwork",
+      "active": "artwork",
+      "inactive": "metadata",
+      "hdFont": "operatorbold",
+      "compactFont": "readable"
+    },
+    {
+      "case": "pixel-r13-after-live-720",
+      "choice": "metadata",
+      "active": "metadata",
+      "inactive": "metadata",
+      "hdFont": "operatorbold",
+      "compactFont": "readable"
+    },
+    {
+      "case": "pixel-r13-after-live-720",
+      "choice": "artwork",
+      "active": "artwork",
+      "inactive": "metadata",
+      "hdFont": "operatorbold",
+      "compactFont": "readable"
+    }
+  ],
+  "scrollChecks": [
+    {
+      "case": "pixel-r13-after-scroll-240-detailed",
+      "initialPauseHeld": true,
+      "onsetAfterFirstCaptureSeconds": [
+        4.0829180000000065,
+        4.488386999999989
+      ],
+      "expectedDelayFromSelectionMs": 5000,
+      "matchingError": 0.26955307262569833,
+      "pixelsPerSecond": 4.980993028701745,
+      "fixedFieldsStable": true
+    },
+    {
+      "case": "pixel-r13-after-scroll-240-video",
+      "initialPauseHeld": true,
+      "onsetAfterFirstCaptureSeconds": [
+        4.015020300000003,
+        4.4281158000000005
+      ],
+      "expectedDelayFromSelectionMs": 5000,
+      "matchingError": 0.26955307262569833,
+      "pixelsPerSecond": 4.98811656051204,
+      "fixedFieldsStable": true
+    },
+    {
+      "case": "pixel-r13-after-scroll-720-detailed",
+      "initialPauseHeld": true,
+      "onsetAfterFirstCaptureSeconds": [
+        4.029989100000023,
+        4.467368000000022
+      ],
+      "expectedDelayFromSelectionMs": 5000,
+      "matchingError": 0.09588389245776827,
+      "pixelsPerSecond": 4.944906326167111,
+      "fixedFieldsStable": true
+    },
+    {
+      "case": "pixel-r13-after-scroll-720-video",
+      "initialPauseHeld": true,
+      "onsetAfterFirstCaptureSeconds": [
+        4.026664299999993,
+        4.460298099999989
+      ],
+      "expectedDelayFromSelectionMs": 5000,
+      "matchingError": 0.093519882179676,
+      "pixelsPerSecond": 4.935687498328131,
+      "fixedFieldsStable": true
+    }
+  ],
+  "sampledVideoFrames": 1140,
+  "videoOverflowFrames": 0,
+  "videoChecks": [
+    {
+      "case": "pixel-r13-after-240-horizontal-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-horizontal-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-horizontal-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 34,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 34,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-grid-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-grid-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-grid-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 34,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 26,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-grid-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-grid-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 34,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-grid-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-video",
+      "clip": 5,
+      "samples": 38,
+      "activeFrames": 31,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-video",
+      "clip": 6,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-video",
+      "clip": 7,
+      "samples": 38,
+      "activeFrames": 33,
+      "overflowFrames": 0
+    }
+  ],
+  "records": [
+    {
+      "case": "pixel-r13-before-control-240-detailed",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-control-240-detailed",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-before-control-240-video",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-control-240-video",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-240-basic-artwork",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-240-basic-metadata",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-240-grid-artwork",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-240-grid-metadata",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-horizontal-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-horizontal-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-vertical-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-wheel-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-grid-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-grid-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-240-textlist-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-live-240",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scroll-240-detailed",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scroll-240-video",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-before-control-720-detailed",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-control-720-detailed",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-before-control-720-video",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-control-720-video",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-720-basic-artwork",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-720-basic-metadata",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-720-grid-artwork",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-inert-720-grid-metadata",
+      "captures": 3,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-horizontal-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-vertical-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-wheel-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-grid-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-grid-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-detailed",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-720-textlist-video",
+      "captures": 13,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-live-720",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scroll-720-detailed",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scroll-720-video",
+      "captures": 9,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-1080-details",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-forced480",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scaled-240",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    },
+    {
+      "case": "pixel-r13-after-scaled-720",
+      "captures": 10,
+      "missing": [],
+      "cleanExit": true,
+      "diagnostics": []
+    }
+  ],
+  "scope": "Local offscreen Batocera frontend rendering with synthetic games. Status-overlay changes have a separate regression pass. No physical-display or emulator-launch claims."
+}
