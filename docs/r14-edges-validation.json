@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 15,
+  "captures": 97,
+  "sampledFrames": 753,
+  "records": [
+    {
+      "case": "pixel-r14-edge-240-basic-wide-clock",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            9,
+            7,
+            68,
+            15
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            9,
+            7,
+            68,
+            15
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-240-grid-wide-clock",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            9,
+            7,
+            68,
+            15
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            9,
+            7,
+            68,
+            15
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-720-basic-wide-clock",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            53,
+            22,
+            134,
+            33
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            53,
+            22,
+            134,
+            33
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-720-grid-wide-clock",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            53,
+            22,
+            134,
+            33
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            53,
+            22,
+            134,
+            33
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-320x240-1x1-override",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 108,
+      "activeFrames": 103,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-320x240-7x7-override-missing",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 108,
+      "activeFrames": 108,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-1280x720-1x1-override",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 108,
+      "activeFrames": 104,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-1280x720-7x7-override-missing",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 108,
+      "activeFrames": 108,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-1920x1080-1x1",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 107,
+      "activeFrames": 107,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-1280x800-3x3",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 108,
+      "activeFrames": 108,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-640x480-1x1-compact",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 7,
+      "sampledFrames": 106,
+      "activeFrames": 99,
+      "overflowFrames": 0,
+      "navigationMoved": true
+    },
+    {
+      "case": "pixel-r14-edge-240-basic-wide-clock-24h",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            9,
+            7,
+            39,
+            15
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            9,
+            7,
+            39,
+            15
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-240-basic-wide-clock-clock-off",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": []
+    },
+    {
+      "case": "pixel-r14-edge-240-grid-wide-clock-24h",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": [
+        {
+          "state": "game",
+          "bounds": [
+            9,
+            7,
+            39,
+            15
+          ],
+          "projectedLogosChecked": 547
+        },
+        {
+          "state": "game-next",
+          "bounds": [
+            9,
+            7,
+            39,
+            15
+          ],
+          "projectedLogosChecked": 547
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-edge-240-grid-wide-clock-clock-off",
+      "diagnostics": [],
+      "cleanExit": true,
+      "captures": 6,
+      "clockChecks": []
+    }
+  ],
+  "scope": "Wide Basic/Grid logos with an enlarged 12-hour clock; projected clearance for every bundled logo; per-system Grid sizes overriding contradictory global sizes; missing image fallbacks; 1080p, 16:10 and explicitly enabled compact layout at 640x480."
+}

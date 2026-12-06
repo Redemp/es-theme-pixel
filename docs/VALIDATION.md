@@ -1,17 +1,14 @@
 # Validation
 
-Pre-PR audit, 5 December 2026.
+Grid selection preview, 6 December 2026.
 
-- All 238 original image/font assets remain byte-identical after relocation.
-- All 546 catalog/reference IDs have case-correct layouts, logos and hardware artwork. Coverage matches the pinned current stock Carbon revision; localized/white Carbon logo variants are not separate platforms.
-- All XML, SVG, PNG and font assets parse/decode. Literal and per-system paths, documentation links, subset choices and author notices are checked.
-- 53 fresh native rendering cases produced 248 planned captures. They cover five system views, four game views, HD/240p, all seven help-icon profiles, slide/fade transitions, held/reversed navigation, settings and explicit 240p activation on larger displays.
-- A further 6 native checks produced 42 captures and 100 sampled video-startup frames, with no sampled overflow. Metadata remained still until approximately five seconds and retained its slow scrolling speed in Detailed and Video in both layouts.
-- Empty, invalid, date-only, description-only and complete metadata entries were checked in Detailed and Video in both layouts. Missing dates do not invent a 1970 date; valid dates show their release year. The five-second metadata delay and 200 ms scroll interval are retained.
-- All runtime images and fonts are unchanged from Revision 11. The changes are limited to the theme entry comment, compact scaling variables, metadata expressions and grid artwork fallback handling.
+- 20 before/after native cases produced 240 captures and 3973 scrolling samples. They cover 1×1, 1×2, 1×3, 4×4 and 7×7 at 320×240 and 1280×720, with forward, reverse and held navigation.
+- The reported selection fault was reproduced in both resolutions: the animated background/outline crossed neighbouring cards, partly covering their media and losing visible edges. The corrected in-viewport transitions have zero sampled selection-line pixels inside card interiors and zero changed artwork pixels. These checks go beyond the earlier outer-viewport test.
+- The corrected runs include 1986 sampled scrolling frames with 0 artwork overflows. The existing foreground frame and viewport geometry are unchanged.
+- Six settled selections in each corrected case compare pixel-identically with the previous layout below the live status region. The HD 1×1 comparison waits for cold artwork loading before capturing.
+- Only the game Grid animation property changes in two XML files. The compact override explicitly sets the same value. All images, fonts, the clock/status implementation and original artwork are byte-identical to Revision 14. The original-asset audit still preserves all 238 files and the pinned stock Carbon coverage.
+- The target-display tester confirmed the 1×1 viewport correction, the 1×2/1×3 selection-border correction, and Show Clock enabled/disabled behavior on 320×240 hardware. HD rendering was checked locally.
 
-Original authors and reused artwork sources are listed in [CREDITS.md](../CREDITS.md), with preserved readmes and license notices in [credits](credits/). This is a rewrite for the Batocera fork of EmulationStation, organized like stock Carbon.
+These are local offscreen frontend tests with synthetic game data. Archive CRC, safe extraction, byte equality and native loading of the packaged theme are checked separately after packaging. Earlier Metadata, status, font and viewport results remain available as historical coverage.
 
-These are local offscreen frontend checks using synthetic game data. They do not establish physical-display overscan, game launching or emulator compatibility. The installed archive is checked separately for CRC integrity, traversal-safe paths, byte equality with the working tree and fresh native loading.
-
-See [fresh native results](r12-validation.json), [video and timing checks](r12-video-validation.json), [asset/path/credit checks](r12-static-validation.json), [font preference checks](r9-validation.json) and [HD count placement](r11-validation.json).
+See [selection and motion checks](r15-selection-validation.json), [asset/path audit](r15-static-validation.json), and [earlier viewport/status validation](r14-validation-notes.md). Authors and artwork sources remain in [CREDITS.md](../CREDITS.md).

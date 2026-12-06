@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "counts": {
+    "xmlParsed": 581,
+    "subsets": 8,
+    "pathChecks": 1811,
+    "svgParsed": 39,
+    "imagesDecoded": 1169,
+    "fontsDecoded": 3,
+    "originalAssetsPreserved": 238,
+    "catalogThemeIds": 546,
+    "bundledLayoutIds": 547
+  },
+  "carbonCommit": "f58038ef7797d87904fea1ca2d8bdf5c52721a0b",
+  "carbonVariantArtworkExcluded": 265,
+  "missingCarbonIds": [],
+  "forkBase": "62f5734dc11deaaa4bc09f16c59acf9c214e2ebe"
+}

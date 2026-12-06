@@ -1,0 +1,7 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <subset name="hdgamelayout" displayName="HD Game Layout">
+    <include name="artwork" displayName="Artwork" />
+    <include name="metadata" displayName="Metadata">./game-layout/hd-metadata.xml</include>
+  </subset>
+</theme>

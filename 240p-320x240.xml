@@ -19,6 +19,8 @@
     <pixelMenuScale16000>0.066667 / ${pixelMenuScale}</pixelMenuScale16000>
     <pixelMenuScale14000>0.058334 / ${pixelMenuScale}</pixelMenuScale14000>
     <pixelMenuScale12000>0.05 / ${pixelMenuScale}</pixelMenuScale12000>
+    <pixelGridCompactPadX>0.00625 * ${screen.width}</pixelGridCompactPadX>
+    <pixelGridCompactPadY>0.008333334 * ${screen.height}</pixelGridCompactPadY>
   </variables>
   <variables>
     <pixelGameFont>${themePath}/art/fonts/PixelOperator.ttf</pixelGameFont>
@@ -55,15 +57,15 @@
     </helpsystem>
   </view>
   <view name="screen">
-    <text name="clock">
+    <clock name="pixel-clock">
       <fontSize>${pixelFontScale12000}</fontSize>
       <pos>0.025 0.0125</pos>
       <size>0.25 0.058333</size>
-    </text>
-    <networkIcon name="pixel-network">
-      <pos>0.93125 0.020833</pos>
-      <size>0.04375 0.058333</size>
-    </networkIcon>
+    </clock>
+    <batteryIndicator name="batteryIndicator">
+      <pos>0.78 0.020833</pos>
+      <size>0.195 0.058333</size>
+    </batteryIndicator>
   </view>
   <view name="system">
     <image name="pixel-bottom-fill" extra="true">
@@ -113,7 +115,7 @@
     </image>
     <image name="logo">
       <pos>0.5 0.095833</pos>
-      <maxSize>0.9 0.15</maxSize>
+      <maxSize>0.55 0.15</maxSize>
     </image>
     <textlist name="gamelist">
       <pos>0.0375 0.20</pos>
@@ -189,13 +191,14 @@
     </image>
     <image name="logo">
       <pos>0.5 0.095833</pos>
-      <maxSize>0.9 0.15</maxSize>
+      <maxSize>0.55 0.15</maxSize>
     </image>
     <imagegrid name="gamegrid">
-      <pos>0.0375 0.20</pos>
-      <size>0.925 0.60</size>
+      <pos>0.0475 0.21</pos>
+      <size>0.905 0.58</size>
       <autoLayout>3 2</autoLayout>
       <margin>0.0125 0.016667</margin>
+      <animateSelection>false</animateSelection>
     </imagegrid>
     <text name="md_name">
       <pos>0.0375 0.816667</pos>
@@ -205,6 +208,17 @@
       <multiLine>false</multiLine>
       <verticalAlignment>center</verticalAlignment>
     </text>
+    <gridtile name="default">
+      <backgroundCornerSize>2 2</backgroundCornerSize>
+      <padding>${pixelGridCompactPadX} ${pixelGridCompactPadY} ${pixelGridCompactPadX} ${pixelGridCompactPadY}</padding>
+    </gridtile>
+    <image name="pixel-grid-viewport-frame" extra="true">
+      <path>${themePath}/art/background/grid-viewport-240p.svg</path>
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>80</zIndex>
+    </image>
   </view>
   <view name="video">
     <image name="pixel-video-fallback">

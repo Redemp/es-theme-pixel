@@ -1,0 +1,344 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <pixelCompactMetadataFontSize>0.05 / ${pixelFontScale}</pixelCompactMetadataFontSize>
+    <pixelCompactMetadataTitleFontSize>0.045833333 / ${pixelFontScale}</pixelCompactMetadataTitleFontSize>
+  </variables>
+  <view name="detailed,video">
+    <text name="pixel-game-details">
+      <visible>false</visible>
+    </text>
+    <image name="Bottom Console Image">
+      <visible>false</visible>
+    </image>
+    <text name="pixel-release-year">
+      <visible>false</visible>
+    </text>
+    <image name="Border Overlay">
+      <path>${themePath}/art/background/metadata-240p.svg</path>
+    </image>
+    <textlist name="gamelist">
+      <pos>0.037500000 0.275000000</pos>
+      <size>0.456250000 0.375000000</size>
+      <lines>5</lines>
+      <selectorHeight>0.075</selectorHeight>
+    </textlist>
+    <text name="pixel-metadata-title" extra="true">
+      <text>{game:name}</text>
+      <visible>!exists({game:marquee}) &amp;&amp; !exists({game:wheel})</visible>
+      <pos>0.562500000 0.108333333</pos>
+      <size>0.400000000 0.050000000</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataTitleFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>center</alignment>
+      <verticalAlignment>center</verticalAlignment>
+      <multiLine>false</multiLine>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <emptyTextDefaults>false</emptyTextDefaults>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <image name="md_marquee">
+      <visible>true</visible>
+      <pos>0.762500000 0.133333333</pos>
+      <origin>0.5 0.5</origin>
+      <maxSize>0.400000000 0.050000000</maxSize>
+      <linearSmooth>false</linearSmooth>
+      <zIndex>36</zIndex>
+    </image>
+    <image name="md_image">
+      <pos>0.762500000 0.316666667</pos>
+      <maxSize>0.393750000 0.258333333</maxSize>
+      <origin>0.5 0.5</origin>
+    </image>
+    <video name="md_video">
+      <pos>0.762500000 0.316666667</pos>
+      <maxSize>0.393750000 0.258333333</maxSize>
+      <origin>0.5 0.5</origin>
+      <clipRect>0.556250000 0.170833333 0.412500000 0.279166667</clipRect>
+      <effect>none</effect>
+    </video>
+    <image name="pixel-video-fallback">
+      <pos>0.762500000 0.316666667</pos>
+      <maxSize>0.393750000 0.258333333</maxSize>
+      <origin>0.5 0.5</origin>
+    </image>
+    <text name="pixel-metadata-description" extra="true">
+      <text>{game:desc}</text>
+      <visible>!empty({game:desc})</visible>
+      <pos>0.037500000 0.720833333</pos>
+      <size>0.456250000 0.158333333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <lineSpacing>1</lineSpacing>
+      <multiLine>true</multiLine>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <emptyTextDefaults>false</emptyTextDefaults>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="System_Desc">
+      <visible>empty({game:desc})</visible>
+      <pos>0.037500000 0.720833333</pos>
+      <size>0.456250000 0.158333333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <lineSpacing>1</lineSpacing>
+      <multiLine>true</multiLine>
+      <autoScroll>vertical</autoScroll>
+      <autoScrollDelay>5000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <emptyTextDefaults>false</emptyTextDefaults>
+      <zIndex>35</zIndex>
+    </text>
+    <text name="pixel-metadata-label-genre" extra="true">
+      <text>Genre</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.508333333</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="md_genre">
+      <visible>true</visible>
+      <pos>0.712500000 0.508333333</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <lineSpacing>1</lineSpacing>
+    </text>
+    <text name="pixel-metadata-label-players" extra="true">
+      <text>Players</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.554166667</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="md_players">
+      <visible>true</visible>
+      <pos>0.712500000 0.554166667</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <lineSpacing>1</lineSpacing>
+    </text>
+    <text name="pixel-metadata-label-developer" extra="true">
+      <text>Dev.</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.600000000</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="md_developer">
+      <visible>true</visible>
+      <pos>0.712500000 0.600000000</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <lineSpacing>1</lineSpacing>
+    </text>
+    <text name="pixel-metadata-label-publisher" extra="true">
+      <text>Pub.</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.645833333</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="md_publisher">
+      <visible>true</visible>
+      <pos>0.712500000 0.645833333</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <lineSpacing>1</lineSpacing>
+    </text>
+    <text name="pixel-metadata-label-releasedate" extra="true">
+      <text>Release</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.691666667</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <datetime name="md_releasedate">
+      <visible>true</visible>
+      <pos>0.712500000 0.691666667</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <format>%Y-%m-%d</format>
+      <displayRelative>false</displayRelative>
+    </datetime>
+    <text name="pixel-metadata-label-lastplayed" extra="true">
+      <text>Last</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.737500000</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <datetime name="md_lastplayed">
+      <visible>true</visible>
+      <pos>0.712500000 0.737500000</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <format>%Y-%m-%d</format>
+      <displayRelative>false</displayRelative>
+    </datetime>
+    <text name="pixel-metadata-label-playcount" extra="true">
+      <text>Plays</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.783333333</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <text name="md_playcount">
+      <visible>true</visible>
+      <pos>0.712500000 0.783333333</pos>
+      <size>0.250000000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>FFFFFF</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <alignment>left</alignment>
+      <autoScroll>horizontal</autoScroll>
+      <autoScrollDelay>3000</autoScrollDelay>
+      <autoScrollSpeed>200</autoScrollSpeed>
+      <lineSpacing>1</lineSpacing>
+    </text>
+    <text name="pixel-metadata-label-rating" extra="true">
+      <text>Rating</text>
+      <visible>true</visible>
+      <pos>0.562500000 0.829166667</pos>
+      <size>0.140625000 0.045833333</size>
+      <fontPath>${pixelFont}</fontPath>
+      <fontSize>${pixelCompactMetadataFontSize}</fontSize>
+      <color>CCCCCC</color>
+      <multiLine>false</multiLine>
+      <verticalAlignment>center</verticalAlignment>
+      <zIndex>35</zIndex>
+      <storyboard event="activate">
+        <animation property="opacity" to="1" duration="0" />
+      </storyboard>
+    </text>
+    <rating name="md_rating">
+      <visible>true</visible>
+      <pos>0.712500000 0.833333333</pos>
+      <size>0.000000000 0.037500000</size>
+      <color>FFFFFF</color>
+      <unfilledColor>888888</unfilledColor>
+      <filledPath>${themePath}/art/icons/pixel-rating-filled.svg</filledPath>
+      <unfilledPath>${themePath}/art/icons/pixel-rating-empty.svg</unfilledPath>
+      <zIndex>35</zIndex>
+    </rating>
+  </view>
+</theme>

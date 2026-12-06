@@ -1,0 +1,2248 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 29,
+  "captures": 174,
+  "singleNativeNetworkIndicator": true,
+  "controllerActivityUntouched": true,
+  "batterySupportRetained": true,
+  "records": [
+    {
+      "case": "pixel-r14-release-status-240-artwork-basic-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-artwork-detailed-vertical-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-artwork-video-wheel-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-artwork-grid-grid-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-basic-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-vertical-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-video-wheel-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-grid-grid-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-textlist-110",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-horizontal-011",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-horizontal-101",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": null,
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": null,
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": null,
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": null,
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": null,
+          "clockBounds": [
+            3,
+            5,
+            28,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-horizontal-001",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "next-system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "return-system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "game",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "game-next",
+          "networkBounds": null,
+          "clockBounds": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-artwork-basic-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-artwork-detailed-vertical-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-artwork-video-wheel-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-artwork-grid-grid-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-basic-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-vertical-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-video-wheel-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-grid-grid-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-textlist-110",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-horizontal-011",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": null
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-horizontal-101",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": null,
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": null,
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": null,
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": null,
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": null,
+          "clockBounds": [
+            8,
+            1,
+            50,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-horizontal-001",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "next-system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "return-system",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "game",
+          "networkBounds": null,
+          "clockBounds": null
+        },
+        {
+          "state": "game-next",
+          "networkBounds": null,
+          "clockBounds": null
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-1080-metadata-detailed-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            19,
+            0,
+            41,
+            21
+          ],
+          "clockBounds": [
+            13,
+            1,
+            77,
+            19
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            19,
+            0,
+            41,
+            21
+          ],
+          "clockBounds": [
+            13,
+            1,
+            77,
+            19
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            19,
+            0,
+            41,
+            21
+          ],
+          "clockBounds": [
+            13,
+            1,
+            77,
+            19
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            19,
+            0,
+            41,
+            21
+          ],
+          "clockBounds": [
+            13,
+            1,
+            77,
+            19
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            19,
+            0,
+            41,
+            21
+          ],
+          "clockBounds": [
+            13,
+            1,
+            77,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-480-metadata-detailed-horizontal-111",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            9,
+            13,
+            31,
+            35
+          ],
+          "clockBounds": [
+            5,
+            12,
+            63,
+            28
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            9,
+            13,
+            31,
+            35
+          ],
+          "clockBounds": [
+            5,
+            12,
+            63,
+            28
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            9,
+            13,
+            31,
+            35
+          ],
+          "clockBounds": [
+            5,
+            12,
+            63,
+            28
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            9,
+            13,
+            31,
+            35
+          ],
+          "clockBounds": [
+            5,
+            12,
+            63,
+            28
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            9,
+            13,
+            31,
+            35
+          ],
+          "clockBounds": [
+            5,
+            12,
+            63,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-metadata-detailed-horizontal-111-large-clock",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-720-artwork-detailed-horizontal-111-large-clock",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            13,
+            0,
+            27,
+            14
+          ],
+          "clockBounds": [
+            8,
+            1,
+            89,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-release-status-240-metadata-detailed-horizontal-111-large-clock",
+      "captures": 6,
+      "missing": [],
+      "diagnostics": [],
+      "cleanExit": true,
+      "statusChecks": [
+        {
+          "state": "system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            6,
+            55,
+            14
+          ]
+        },
+        {
+          "state": "next-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            6,
+            55,
+            14
+          ]
+        },
+        {
+          "state": "return-system",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            6,
+            55,
+            14
+          ]
+        },
+        {
+          "state": "game",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            6,
+            55,
+            14
+          ]
+        },
+        {
+          "state": "game-next",
+          "networkBounds": [
+            5,
+            7,
+            17,
+            18
+          ],
+          "clockBounds": [
+            3,
+            6,
+            55,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Offscreen rendering with network connected, clock/network/controller settings on and off, both layouts, five system views and four game views. Host has no battery, so native battery preservation is checked in theme configuration and frontend source rather than a hardware simulation."
+}

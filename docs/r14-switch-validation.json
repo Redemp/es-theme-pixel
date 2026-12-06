@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "errors": [],
+  "cases": 4,
+  "captures": 28,
+  "records": [
+    {
+      "case": "pixel-r14-switch-240-1",
+      "clockRequested": true,
+      "cleanExit": true,
+      "diagnostics": [],
+      "states": [
+        {
+          "theme": "es-theme-pixel-probe",
+          "clockVisible": true
+        },
+        {
+          "theme": "es-theme-pixel",
+          "clockVisible": true
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-switch-240-0",
+      "clockRequested": false,
+      "cleanExit": true,
+      "diagnostics": [],
+      "states": [
+        {
+          "theme": "es-theme-pixel-probe",
+          "clockVisible": false
+        },
+        {
+          "theme": "es-theme-pixel",
+          "clockVisible": false
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-switch-720-1",
+      "clockRequested": true,
+      "cleanExit": true,
+      "diagnostics": [],
+      "states": [
+        {
+          "theme": "es-theme-pixel-probe",
+          "clockVisible": true
+        },
+        {
+          "theme": "es-theme-pixel",
+          "clockVisible": true
+        }
+      ]
+    },
+    {
+      "case": "pixel-r14-switch-720-0",
+      "clockRequested": false,
+      "cleanExit": true,
+      "diagnostics": [],
+      "states": [
+        {
+          "theme": "es-theme-pixel-probe",
+          "clockVisible": false
+        },
+        {
+          "theme": "es-theme-pixel",
+          "clockVisible": false
+        }
+      ]
+    }
+  ],
+  "scope": "Live UI changes from Pixel to a temporary theme without clock styling and back, with Show Clock on and off in both resolutions. This checks visibility inheritance; the unskinned frontend clock has its own default sizing."
+}

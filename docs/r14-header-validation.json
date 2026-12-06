@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "errors": [],
+  "changes": [
+    {
+      "view": "basic",
+      "before": "0.65 0.15",
+      "after": "0.55 0.15"
+    },
+    {
+      "view": "grid",
+      "before": "0.65 0.15",
+      "after": "0.55 0.15"
+    }
+  ],
+  "matrixCasesWithUnchangedLogoGeometry": 54,
+  "allOtherRuntimeFilesUnchanged": true,
+  "followup": "Six native Basic/Grid cases check 12-hour, 24-hour and disabled clocks. Permanent width reservation also covers changing settings without a theme reload.",
+  "matrixRuntimeSha256": "53f1847a8ad72611bdbcc7cf3bc11396725f33d38eed547028ec31e7ba884352",
+  "finalRuntimeSha256": "8b4ce0b07cfad6f5c9e2cdad210e80f20e122aca1566cb21bca4081e2dc54bdc"
+}

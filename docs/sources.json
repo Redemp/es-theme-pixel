@@ -67,5 +67,12 @@
       "PixelOperator.ttf": "8d805274eaf227855147153182a96a86ff395ddbc7d2d378095af8831b764a3e",
       "PixelOperator-Bold.ttf": "c1963fa21043a357212e0a9e8ae1986bc375c1759e68bd3533c4f71b164614b0"
     }
+  },
+  {
+    "repository": "ehettervik/es-theme-pixel-metadata",
+    "url": "https://github.com/ehettervik/es-theme-pixel-metadata",
+    "reviewedXmlBlob": "8d47b55b384ea33c08a55f19b2b5b608bfcf4479",
+    "artist": "Eric Hettervik (Rookervik)",
+    "role": "Design reference for optional fixed-field Metadata presentation; no additional code or assets imported"
   }
 ]
